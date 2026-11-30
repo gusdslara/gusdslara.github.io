@@ -284,6 +284,48 @@ export const myApps: MyApp[] = [
         ]
     },
     {
+        // Antes "Meutube" / KidsTV (mesmo app, pacote com.kidstv.app).
+        // Origem: portfolio/texts/kidtube.md, portfolio/screens/kidtube/ e portfolio/builds/kidtube/.
+        id: 10,
+        name: 'KidTube',
+        category: 'software',
+        categories: ['software'],
+        icon: '/assets/img/apps/kidtube-icon.webp',
+        image: '/assets/img/apps/kidtube-tv-inicio.webp',
+        caption: 'Vídeos escolhidos pelos pais, para Android TV, Fire TV e celular, em Kotlin e Jetpack Compose',
+        role: 'Criador Solo & Desenvolvedor Android (Kotlin / Compose / Android TV)',
+        year: '2026',
+        myRole:
+            '<p>Desenvolvi sozinho o app em <strong>Kotlin e Jetpack Compose</strong>, com interface de toque para celular e tablet e interface de 10 pés para Android TV e Fire TV no mesmo APK.</p><p><strong>Player próprio sem anúncios:</strong> o KidTube extrai os streams com NewPipeExtractor e um cliente SABR próprio, com PO token gerado no aparelho para vídeos "feito para crianças", e toca no <strong>Media3/ExoPlayer</strong> até 1080p. Os downloads rodam em segundo plano com WorkManager e retomam de onde pararam.</p><p><strong>TV configurada pelo celular:</strong> o celular acha a TV no Wi-Fi por NSD/mDNS e copia vídeos, canais e curtidas depois da senha dos pais da TV. Sem o app, um QR Code abre uma página servida pela própria TV (NanoHTTPD + ZXing) para buscar no YouTube e colar links.</p><p><strong>Controle dos pais:</strong> senha com PBKDF2 e bloqueio por tentativas, trava de tela para a criança e recomendações calculadas no aparelho, sem servidor.</p>',
+        description:
+            'App de vídeos em que os pais escolhem cada vídeo: a criança não vê busca, recomendações, comentários nem anúncios do YouTube. Os pais montam canais numerados, como TV a cabo, que retomam de onde a criança parou. Os vídeos tocam no player próprio do KidTube, sem anúncios, e podem ser baixados para ver sem internet. Na TV, os pais copiam a biblioteca do celular da criança pelo Wi-Fi ou abrem uma página pelo QR Code para adicionar vídeos de qualquer celular. Tudo que muda o catálogo fica atrás da senha dos pais.',
+        technologies: ['Kotlin', 'Jetpack Compose', 'Android', 'Room'],
+        features: [
+            'Canais como TV a cabo: numerados, com Canal +/-, número digitado e guia; cada canal retoma de onde a criança parou',
+            'Player próprio sem anúncios (Media3) até 1080p, incluindo vídeos "feito para crianças" via SABR, e downloads em segundo plano que retomam',
+            'Configurar a TV pelo celular (2.2): copia vídeos, canais, curtidas e, se quiser, a mesma senha pelo Wi-Fi, com descoberta automática da TV',
+            'QR Code na TV abre uma página para buscar no YouTube, colar vários links de uma vez e montar canais de qualquer celular',
+            'Área dos pais com senha (PBKDF2 e bloqueio por tentativas), trava de tela para a criança e painel do que a criança curte',
+            'Recomendações no próprio aparelho a partir de curtidas, vídeos assistidos e pulados, sem enviar nada a servidor',
+            'Um único APK para celular, tablet, Android TV e Fire TV (Android 8.0+); o celular também vira controle da TV'
+        ],
+        background: '#E6F6FD',
+        githubUrl: 'https://github.com/gusdslara/kidtube',
+        // APK 2.2.0 universal, o mesmo da release v2.2.0. SHA-256 734e1747…79e4
+        apkUrl: '/assets/downloads/kidtube.apk',
+        apkSize: '4.2 MB',
+        additionalImages: [
+            '/assets/img/apps/kidtube-tv-inicio.webp',
+            '/assets/img/apps/kidtube-tv-configurar-celular.webp'
+        ],
+        phoneImages: [
+            '/assets/img/apps/kidtube-mobile-inicio.webp',
+            '/assets/img/apps/kidtube-mobile-levar-tv.webp',
+            '/assets/img/apps/kidtube-mobile-copiar-biblioteca.webp',
+            '/assets/img/apps/kidtube-mobile-pagina-qr.webp'
+        ]
+    },
+    {
         id: 3,
         name: 'Crash Team Racing Native (Wear OS)',
         category: 'games',
@@ -622,27 +664,6 @@ export const moreProjects: ProjectData[] = [
             'Design responsivo e acessível'
         ],
         link: 'https://tropicaliacraft.gustavolara.pro/'
-    },
-    {
-        id: 'm3',
-        name: 'Meutube',
-        openSource: true,
-        category: 'software',
-        // Capturas reais do APK debug (C:\dev\tv\KidsTV) rodando em emulador Android, 1080x2340.
-        image: '/assets/img/apps/meutube-mobile-home.webp',
-        additionalImages: [
-            '/assets/img/apps/meutube-mobile-home.webp',
-            '/assets/img/apps/meutube-mobile-channels.webp',
-            '/assets/img/apps/meutube-mobile-playlists.webp',
-            '/assets/img/apps/meutube-mobile-parents.webp'
-        ],
-        color: '#E1F0FF',
-        role: 'Desenvolvedor Android',
-        year: '2026',
-        myRole: '<p>Desenvolvi o aplicativo Android em <strong>Kotlin e Jetpack Compose</strong>, com interfaces próprias para celular e Android TV. Implementei canais e playlists de vídeos do YouTube e arquivos locais, persistência com Room e reprodução local com Media3.</p><p>Criei o portal web na rede local para configurar a TV pelo celular via QR Code, a comunicação entre dispositivos e os controles parentais com PIN. Adaptei a navegação ao controle remoto e implementei o guia de programação e a retomada de vídeos.</p>',
-        description: 'Canais de desenhos, vídeos locais e YouTube no celular e na TV, com controle dos pais.',
-        technologies: ['Kotlin', 'Jetpack Compose', 'Android', 'Room', 'Media3'],
-        features: ['Canais e playlists com vídeos do YouTube e arquivos locais', 'Configuração da TV pelo celular com QR Code na rede local', 'Controle parental com PIN e trava da TV', 'Guia de programação, histórico e retomada de vídeos']
     },
     {
         id: 'homestream',

@@ -24,6 +24,7 @@ Languages: Portuguese (native), English, Spanish. Education: Technology degree i
 - [Meu Tempero! — Cuiabá](https://meutempero.gustavolara.pro/)
 - [Deadly BiteZ (Bitez)](https://bitez.gustavolara.pro/)
 - [Tropicalia Launcher](https://tropicaliacraft.gustavolara.pro/downloads)
+- [KidTube](https://github.com/gusdslara/kidtube): kid-safe video app for Android TV, Fire TV and phones where parents pick every video
 - Crash Team Racing Native (Wear OS)
 - Super Mario World (Wear OS)
 - Pokémon FireRed (Wear OS)

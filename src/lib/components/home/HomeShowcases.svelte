@@ -214,7 +214,7 @@
 			: translatedMoreProjects.filter((p) => hasCategory(p, selectedTab));
 
 	/** Small projects promoted into the main grid, in this order (others keep their data order). */
-	const FEATURED_SMALL = ['m3', 'memorycard', 'homestream', 'm0', 'm10'];
+	const FEATURED_SMALL = ['memorycard', 'homestream', 'm0', 'm10'];
 	/** Row rhythm on the 4-column grid: B = big card (2 cols), s = small square (1 col). */
 	const ROW_PATTERN = ['BB', 'Bss', 'BB', 'ssB'];
 
