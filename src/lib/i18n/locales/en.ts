@@ -365,7 +365,20 @@ export const en = {
                 'Responsive and accessible design'
             ]
         },
-        "m3": {"description": "Cartoon channels, local videos and YouTube on phones and TVs, with parental controls.", "features": ["YouTube and local-video channels and playlists", "Configure the TV from a phone via QR code on the local network", "Parental PIN controls and TV lock", "Program guide, watch history and playback resume"]},
+        '10_my': {
+            name: "KidTube",
+            caption: "Parent-picked videos for Android TV, Fire TV and phones, built with Kotlin and Jetpack Compose",
+            description: "A video app where parents choose every video: the child never sees YouTube search, recommendations, comments or ads. Parents build numbered channels, like cable TV, that resume where the child stopped. Videos play in KidTube's own ad-free player and can be downloaded for offline use. On the TV, parents can copy the child's whole library from their phone over Wi-Fi, or scan a QR code to add videos from any phone's browser. Everything that changes the catalog is behind a parents' PIN.",
+            features: [
+                "Cable-TV channels for kids: numbered, with Channel +/-, a typed channel number and a guide; each channel resumes where the child stopped",
+                "Own ad-free player (Media3) up to 1080p, including \"made for kids\" videos over SABR, plus background downloads that resume",
+                "Set up the TV from a phone (2.2): copy videos, channels, likes and optionally the same PIN over Wi-Fi, with automatic TV discovery",
+                "A QR code on the TV opens a web page to search YouTube, paste several links at once and build channels from any phone",
+                "Parents' area behind a PIN (PBKDF2 with lockout), a child screen lock and a \"what the child likes\" panel",
+                "On-device recommendations from likes, finished and skipped videos; nothing goes to a server",
+                "One APK for phones, tablets, Android TV and Fire TV (Android 8.0+); the phone also works as a TV remote"
+            ]
+        },
         "homestream": {"description": "A personal video, music and photo server for your home network.", "features": ["Local video, music and photo library with collections", "Profiles and access permissions by genre and collection", "Direct playback and FFmpeg compatibility conversion", "PIN and QR pairing; TV clients in development"]},
         'm10': {
             description: 'AWS infrastructure (EC2 & EBS), GeyserMC cross-play, and SQLite SSO',

@@ -167,7 +167,7 @@ export const techUsage: Record<string, TechUsage[]> = {
 			)
 		},
 		{
-			project: 'Meutube',
+			project: 'KidTube',
 			how: l(
 				'App Android e Android TV com Jetpack Compose, Room e Media3.',
 				'Android and Android TV app with Jetpack Compose, Room and Media3.',
@@ -518,7 +518,7 @@ export const techUsage: Record<string, TechUsage[]> = {
 			)
 		},
 		{
-			project: 'Meutube',
+			project: 'KidTube',
 			how: l(
 				'App nativo para celular e Android TV, com controle dos pais.',
 				'Native app for phones and Android TV, with parental controls.',
@@ -544,7 +544,7 @@ export const techUsage: Record<string, TechUsage[]> = {
 	],
 	'Jetpack Compose': [
 		{
-			project: 'Meutube',
+			project: 'KidTube',
 			how: l(
 				'Interface adaptada a toque no celular e a controle remoto na TV.',
 				'UI adapted to touch on phones and to the remote on TV.',
@@ -1226,7 +1226,7 @@ export const techUsage: Record<string, TechUsage[]> = {
 			)
 		},
 		{
-			project: 'Meutube',
+			project: 'KidTube',
 			how: l(
 				'Build do app Android com Kotlin DSL e version catalogs.',
 				'Android app build with Kotlin DSL and version catalogs.',

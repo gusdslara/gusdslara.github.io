@@ -365,7 +365,20 @@ export const pt = {
                 'Design responsivo e acessível'
             ]
         },
-        "m3": {"description": "Canais de desenhos, vídeos locais e YouTube no celular e na TV, com controle dos pais.", "features": ["Canais e playlists com vídeos do YouTube e arquivos locais", "Configuração da TV pelo celular com QR Code na rede local", "Controle parental com PIN e trava da TV", "Guia de programação, histórico e retomada de vídeos"]},
+        '10_my': {
+            name: "KidTube",
+            caption: "Vídeos escolhidos pelos pais, para Android TV, Fire TV e celular, em Kotlin e Jetpack Compose",
+            description: "App de vídeos em que os pais escolhem cada vídeo: a criança não vê busca, recomendações, comentários nem anúncios do YouTube. Os pais montam canais numerados, como TV a cabo, que retomam de onde a criança parou. Os vídeos tocam no player próprio do KidTube, sem anúncios, e podem ser baixados para ver sem internet. Na TV, os pais copiam a biblioteca do celular da criança pelo Wi-Fi ou abrem uma página pelo QR Code para adicionar vídeos de qualquer celular. Tudo que muda o catálogo fica atrás da senha dos pais.",
+            features: [
+                "Canais como TV a cabo: numerados, com Canal +/-, número digitado e guia; cada canal retoma de onde a criança parou",
+                "Player próprio sem anúncios (Media3) até 1080p, incluindo vídeos \"feito para crianças\" via SABR, e downloads em segundo plano que retomam",
+                "Configurar a TV pelo celular (2.2): copia vídeos, canais, curtidas e, se quiser, a mesma senha pelo Wi-Fi, com descoberta automática da TV",
+                "QR Code na TV abre uma página para buscar no YouTube, colar vários links de uma vez e montar canais de qualquer celular",
+                "Área dos pais com senha (PBKDF2 e bloqueio por tentativas), trava de tela para a criança e painel do que a criança curte",
+                "Recomendações no próprio aparelho a partir de curtidas, vídeos assistidos e pulados, sem enviar nada a servidor",
+                "Um único APK para celular, tablet, Android TV e Fire TV (Android 8.0+); o celular também vira controle da TV"
+            ]
+        },
         "homestream": {"description": "Servidor pessoal de vídeos, músicas e fotos para assistir em casa, na rede local.", "features": ["Biblioteca local de vídeos, músicas e fotos com coleções", "Perfis e permissões de acesso por gênero e coleção", "Reprodução direta e conversão compatível via FFmpeg", "Pareamento por PIN e QR Code; clientes TV em desenvolvimento"]},
         'm10': {
             description: 'Infraestrutura AWS (EC2 & EBS), Cross-play GeyserMC e SSO SQLite',
