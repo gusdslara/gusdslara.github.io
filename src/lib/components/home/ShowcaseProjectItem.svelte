@@ -53,6 +53,17 @@
 							<span>{$t(`projects.${categoryTab.id}`)}</span>
 						</div>
 					{/each}
+					{#if app.autoUpdate}
+						<div class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-lg bg-emerald-600/90 text-white shadow-sm text-xs font-semibold" title="apps.gustavolara.pro">
+							<!-- lucide: refresh-cw -->
+							<svg class="w-3.5 h-3.5 flex-shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12a9 9 0 0 1 9-9 9.75 9.75 0 0 1 6.74 2.74L21 8" /><path d="M21 3v5h-5" /><path d="M21 12a9 9 0 0 1-9 9 9.75 9.75 0 0 1-6.74-2.74L3 16" /><path d="M8 16H3v5" /></svg>
+							<span>{$t('common.modal.autoUpdateBadge')}</span>
+						</div>
+					{:else if app.noDownload}
+						<div class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-lg bg-black/70 text-white shadow-sm text-xs font-semibold">
+							<span>{$t('common.modal.noDownloadBadge')}</span>
+						</div>
+					{/if}
 				</div>
 			{/if}
 
@@ -214,8 +225,8 @@
 							<path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.2" d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-4l-4 4m0 0l-4-4m4 4V4" />
 						</svg>
 						<span>Baixar APK</span>
-						{#if app.apkSize}
-							<span class="text-[10px] bg-emerald-800/80 px-1.5 py-0.5 rounded-full font-mono">{app.apkSize}</span>
+						{#if app.apkVersion || app.apkSize}
+							<span class="text-[10px] bg-emerald-800/80 px-1.5 py-0.5 rounded-full font-mono">{[app.apkVersion && `v${app.apkVersion}`, app.apkSize].filter(Boolean).join(' · ')}</span>
 						{/if}
 					</a>
 				{/if}

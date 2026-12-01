@@ -20,6 +20,13 @@
 		apkSize?: string;
 		companionApkUrl?: string;
 		companionApkSize?: string;
+		apkVersion?: string;
+		companionApkVersion?: string;
+		autoUpdate?: boolean;
+		extraDownloads?: { label: string; url: string; size?: string; kind?: string }[];
+		noDownload?: boolean;
+		categories?: string[];
+		category?: string | string[];
 		isWearOS?: boolean;
 		icon?: string;
 		wearosImages?: string[];
@@ -48,6 +55,10 @@
 	// Shared layout of the APK download buttons (primary watch APK + optional phone companion).
 	const downloadBtn =
 		'flex-1 min-w-[200px] px-6 py-3 rounded-xl font-semibold text-center transition-all flex items-center justify-center gap-2 no-underline shadow-md active:scale-98';
+
+	// Recomp/port games get the "bring your own ROM" note; other Wear OS apps (AI Wear) don't.
+	$: isGame =
+		(project.categories ?? (Array.isArray(project.category) ? project.category : [project.category])).includes('games');
 
 	// Carousel state
 	let currentSlide = 0;
@@ -520,12 +531,34 @@
 					</div>
 				{/if}
 
-				{#if project.isWearOS && project.apkUrl}
-					<p class="mt-6 mb-0 flex items-start gap-2 text-xs sm:text-sm text-gray-600 bg-gray-50 border border-gray-200/80 rounded-xl px-3 py-2.5">
+				{#if project.autoUpdate}
+					<div class="mt-6 mb-0 flex items-start gap-2.5 text-xs sm:text-sm text-emerald-900 bg-emerald-50 border border-emerald-200/80 rounded-xl px-3 py-2.5">
+						<!-- lucide: refresh-cw -->
+						<svg class="w-4 h-4 mt-0.5 flex-shrink-0 text-emerald-600" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12a9 9 0 0 1 9-9 9.75 9.75 0 0 1 6.74 2.74L21 8" /><path d="M21 3v5h-5" /><path d="M21 12a9 9 0 0 1-9 9 9.75 9.75 0 0 1-6.74-2.74L3 16" /><path d="M8 16H3v5" /></svg>
+						<span>
+							<strong class="font-semibold">{$t('common.modal.autoUpdate')}
+								<a href="https://apps.gustavolara.pro/" target="_blank" rel="noopener noreferrer" class="text-emerald-700 underline underline-offset-2 hover:text-emerald-600 focus-visible:outline-2 focus-visible:outline-emerald-600 rounded">apps.gustavolara.pro</a></strong>.
+							{$t('common.modal.autoUpdateHint')}
+						</span>
+					</div>
+				{/if}
+
+				{#if project.noDownload}
+					<p class="mt-6 mb-0 flex items-start gap-2 text-xs sm:text-sm text-gray-700 bg-gray-50 border border-gray-200/80 rounded-xl px-3 py-2.5">
+						<!-- lucide: hammer -->
+						<svg class="w-4 h-4 mt-0.5 flex-shrink-0 text-gray-500" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 12-8.373 8.373a1 1 0 1 1-3-3L12 9" /><path d="m18 15 4-4" /><path d="m21.5 11.5-1.914-1.914A2 2 0 0 1 19 8.172V7l-2.26-1.13a6 6 0 0 0-2.686-.62H11.5l.9.9a2 2 0 0 1 .586 1.414v1.172l1.914 1.914" /></svg>
+						<span>{$t('common.modal.noDownload')}</span>
+					</p>
+				{/if}
+
+				{#if isGame && project.isWearOS && (project.apkUrl || project.noDownload)}
+					<p class="mt-2 mb-0 flex items-start gap-2 text-xs sm:text-sm text-gray-600 bg-gray-50 border border-gray-200/80 rounded-xl px-3 py-2.5">
 						<!-- lucide: qr-code -->
 						<svg class="w-4 h-4 mt-0.5 flex-shrink-0 text-emerald-600" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="5" height="5" x="3" y="3" rx="1" /><rect width="5" height="5" x="16" y="3" rx="1" /><rect width="5" height="5" x="3" y="16" rx="1" /><path d="M21 16h-3a2 2 0 0 0-2 2v3" /><path d="M21 21v.01" /><path d="M12 7v3a2 2 0 0 1-2 2H7" /><path d="M3 12h.01" /><path d="M12 3h.01" /><path d="M12 16v.01" /><path d="M16 12h1" /><path d="M21 12v.01" /><path d="M12 21v-1" /></svg>
 						<span>{$t('common.modal.romNote')}</span>
 					</p>
+				{/if}
+				{#if isGame && project.isWearOS && project.apkUrl}
 					<p class="mt-2 mb-0 flex items-start gap-2 text-xs sm:text-sm text-amber-900 bg-amber-50 border border-amber-200/80 rounded-xl px-3 py-2.5">
 						<!-- lucide: triangle-alert -->
 						<svg class="w-4 h-4 mt-0.5 flex-shrink-0 text-amber-600" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m21.73 18-8-14a2 2 0 0 0-3.48 0l-8 14A2 2 0 0 0 4 21h16a2 2 0 0 0 1.73-3" /><path d="M12 9v4" /><path d="M12 17h.01" /></svg>
@@ -550,8 +583,8 @@
 								/>
 							</svg>
 							<span>{$t(project.isWearOS ? 'common.modal.downloadApk' : 'common.modal.downloadApkAndroid')}</span>
-							{#if project.apkSize}
-								<span class="text-xs bg-emerald-800/80 px-2 py-0.5 rounded-full font-mono">{project.apkSize}</span>
+							{#if project.apkVersion || project.apkSize}
+								<span class="text-xs bg-emerald-800/80 px-2 py-0.5 rounded-full font-mono whitespace-nowrap">{[project.apkVersion && `v${project.apkVersion}`, project.apkSize].filter(Boolean).join(' · ')}</span>
 							{/if}
 						</a>
 					{/if}
@@ -564,11 +597,26 @@
 							<!-- lucide: smartphone -->
 							<svg class="w-5 h-5 flex-shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="14" height="20" x="5" y="2" rx="2" ry="2" /><path d="M12 18h.01" /></svg>
 							<span>{$t('common.modal.downloadCompanion')}</span>
-							{#if project.companionApkSize}
-								<span class="text-xs bg-emerald-100 text-emerald-800 px-2 py-0.5 rounded-full font-mono">{project.companionApkSize}</span>
+							{#if project.companionApkVersion || project.companionApkSize}
+								<span class="text-xs bg-emerald-100 text-emerald-800 px-2 py-0.5 rounded-full font-mono whitespace-nowrap">{[project.companionApkVersion && `v${project.companionApkVersion}`, project.companionApkSize].filter(Boolean).join(' · ')}</span>
 							{/if}
 						</a>
 					{/if}
+					{#each project.extraDownloads ?? [] as dl}
+						<a
+							href={dl.url}
+							target="_blank"
+							rel="noopener noreferrer"
+							class="{downloadBtn} bg-white hover:bg-emerald-50 text-emerald-700 border border-emerald-600"
+						>
+							<!-- lucide: monitor -->
+							<svg class="w-5 h-5 flex-shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="20" height="14" x="2" y="3" rx="2" /><line x1="8" x2="16" y1="21" y2="21" /><line x1="12" x2="12" y1="17" y2="21" /></svg>
+							<span>{dl.label}</span>
+							{#if dl.size}
+								<span class="text-xs bg-emerald-100 text-emerald-800 px-2 py-0.5 rounded-full font-mono">{dl.size}</span>
+							{/if}
+						</a>
+					{/each}
 					{#if project.link}
 						<a
 							href={project.link}

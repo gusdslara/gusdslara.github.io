@@ -24,13 +24,17 @@ Languages: Portuguese (native), English, Spanish. Education: Technology degree i
 - [Meu Tempero! — Cuiabá](https://meutempero.gustavolara.pro/)
 - [Deadly BiteZ (Bitez)](https://bitez.gustavolara.pro/)
 - [Tropicalia Launcher](https://tropicaliacraft.gustavolara.pro/downloads)
+- [WhatsCenter](https://github.com/gusdslara/whatscenter): a second WhatsApp on Android with anti-ban bulk campaigns, ManyChat-style automations and a Go core, no server
+- [AI Wear](https://github.com/gusdslara/wearos-ai-tool): Gemini, ChatGPT and Perplexity on Wear OS, with real-time voice calls, images, video and deep research
 - [KidTube](https://github.com/gusdslara/kidtube): kid-safe video app for Android TV, Fire TV and phones where parents pick every video
-- Crash Team Racing Native (Wear OS)
-- Super Mario World (Wear OS)
-- Pokémon FireRed (Wear OS)
-- Metal Gear Solid (Wear OS)
-- Final Fantasy Tactics Advance (Wear OS)
-- Super Monkey Ball Jr. (Wear OS)
+- [apps.gustavolara.pro](https://apps.gustavolara.pro/): self-hosted update server; every app above updates itself from it (SHA-256, package and signing key checked before installing), no Play Store or Firebase
+- Wear OS game ports, all "bring your own ROM" (no file ships game data or code; the ROM goes to the watch over Wi-Fi with a QR code or from the phone companion, and is picked from a file on phone/desktop):
+  - [Crash Team Racing Native (Wear OS)](https://github.com/gusdslara/ctr-wearos)
+  - [Super Mario World (Wear OS)](https://github.com/gusdslara/smw-wearos)
+  - [Pokémon FireRed (Wear OS)](https://github.com/gusdslara/gen1recomp-wearos)
+  - [Final Fantasy Tactics Advance (Wear OS)](https://github.com/gusdslara/FFTARecomp-wearOS)
+  - [Super Monkey Ball Jr. (Wear OS)](https://github.com/gusdslara/supermonkeyballjr-recomp)
+  - Metal Gear Solid (Wear OS): in development, no download
 
 ## Core skills
 

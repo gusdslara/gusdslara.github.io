@@ -284,6 +284,106 @@ export const myApps: MyApp[] = [
         ]
     },
     {
+        // Origem: portfolio/texts/whatscenter.md, portfolio/screens/whatscenter/phone/ e portfolio/builds/whatscenter/.
+        id: 11,
+        name: 'WhatsCenter',
+        category: 'software',
+        categories: ['software'],
+        openSource: true,
+        icon: '/assets/img/apps/whatscenter-icon.webp',
+        image: '/assets/img/apps/whatscenter-mobile-disparos.webp',
+        caption: 'Um segundo WhatsApp no Android com disparos anti-ban, automações e núcleo Go, sem servidor',
+        role: 'Criador Solo & Desenvolvedor Android (Kotlin / Compose / Go)',
+        year: '2026',
+        myRole:
+            '<p>Desenvolvi sozinho o app em <strong>Kotlin e Jetpack Compose</strong> com um núcleo de WhatsApp em <strong>Go (whatsmeow)</strong> compilado com gomobile, rodando dentro do app como dispositivo conectado, igual ao WhatsApp Web.</p><p><strong>Disparos anti-ban:</strong> intervalos aleatórios, lotes com pausa, limite diário por campanha e por conta, janela de horário comercial, digitação simulada, checagem de número e descadastro automático, com pausa sozinha depois de falhas seguidas.</p><p><strong>Automação estilo ManyChat:</strong> regras por palavra-chave, regex, primeira mensagem e fora do horário, com atraso, cooldown e etiquetas. Um único worker em Go agenda tudo a partir do <strong>SQLite (WAL)</strong> e retoma depois de reiniciar.</p><p><strong>Paridade com o Evolution Go:</strong> grupos, privacidade, perfil, status, reações, edição, enquetes e webhook JSON para n8n, Make ou Zapier, tudo no celular.</p>',
+        description:
+            'Um segundo WhatsApp em qualquer Android que faz disparos em massa em ritmo humano, agenda mensagens e responde sozinho, sem servidor. Conecta à sua conta como dispositivo, igual ao WhatsApp Web, com um núcleo Go dentro do app. Regras por palavra-chave, boas-vindas e ausência respondem e etiquetam contatos, como um ManyChat no bolso.',
+        technologies: ['Kotlin', 'Jetpack Compose', 'Go', 'Android', 'SQLite'],
+        features: [
+            'Se atualiza sozinho por apps.gustavolara.pro, conferindo SHA-256, pacote e assinatura antes de instalar',
+            'Disparos anti-ban: público de conversas, etiquetas, grupos ou lista colada, spintax {Oi|Olá} e {{primeiro_nome}} com prévia ao vivo',
+            'Presets Seguro, Equilibrado e Rápido, limite de 24 h por campanha e por conta e pausa automática após falhas',
+            'Automação estilo ManyChat: palavra-chave, exata, regex, primeira mensagem e fora do horário, com atraso, digitação e etiquetas',
+            'Agendamentos únicos ou recorrentes e respostas rápidas com atalho /',
+            'Cliente completo: responder, reagir, editar, apagar para todos, áudio Opus, localização, contato, enquetes e busca',
+            'Paridade com o Evolution Go: grupos, privacidade, bloqueados, perfil, status, canais, sempre online, recusar chamadas e webhook',
+            'Sem servidor: sessão, mensagens e mídia ficam no armazenamento privado do app'
+        ],
+        background: '#E6F7F2',
+        githubUrl: 'https://github.com/gusdslara/whatscenter',
+        // v2.1.0 (portfolio/builds/whatscenter). SHA-256 1981b351…03ee
+        apkUrl: '/assets/downloads/whatscenter-2.1.0.apk',
+        apkSize: '35.3 MB',
+        apkVersion: '2.1.0',
+        autoUpdate: true,
+        additionalImages: [
+            '/assets/img/apps/whatscenter-mobile-disparos.webp',
+            '/assets/img/apps/whatscenter-mobile-novo-disparo.webp',
+            '/assets/img/apps/whatscenter-mobile-cadencia.webp',
+            '/assets/img/apps/whatscenter-mobile-automacao.webp',
+            '/assets/img/apps/whatscenter-mobile-regra-boas-vindas.webp',
+            '/assets/img/apps/whatscenter-mobile-pareamento.webp',
+            '/assets/img/apps/whatscenter-mobile-conta.webp',
+            '/assets/img/apps/whatscenter-mobile-comportamento.webp'
+        ]
+    },
+    {
+        // Origem: portfolio/texts/wearai.md, portfolio/screens/wearai/ e portfolio/builds/wearai/.
+        id: 12,
+        name: 'AI Wear (Wear OS)',
+        category: 'software',
+        categories: ['software'],
+        openSource: true,
+        isWearOS: true,
+        icon: '/assets/img/apps/wearos/icons/wearai.webp',
+        image: '/assets/img/apps/wearos/wearai-09-live-call-speaking.webp',
+        caption: 'Gemini, ChatGPT e Perplexity no relógio, com chamada de voz em tempo real, imagem, vídeo e pesquisa profunda',
+        role: 'Criador Solo & Desenvolvedor Wear OS (Kotlin / Compose for Wear OS)',
+        year: '2026',
+        myRole:
+            '<p>Desenvolvi sozinho um cliente nativo de <strong>Wear OS</strong> em <strong>Kotlin e Compose for Wear OS</strong> para Gemini, ChatGPT e Perplexity, com interface própria para a tela redonda, em vez de um site encolhido.</p><p><strong>Voz em tempo real:</strong> chamadas pelo Gemini Live e pelo OpenAI Realtime via WebSocket, microfone de 16 kHz com cancelamento de eco, áudio de 24 kHz e um orbe que reage à voz com transcrição ao vivo.</p><p><strong>Criações em segundo plano:</strong> imagem, vídeo e pesquisa profunda rodam como jobs com WorkManager e avisam quando ficam prontos.</p><p><strong>Login e segurança:</strong> chaves enviadas pelo app do celular (Wear Data Layer), por uma página de QR Code servida pelo relógio no Wi-Fi ou digitadas no relógio, guardadas com AES-GCM no Android Keystore.</p>',
+        description:
+            'Cliente nativo de Wear OS para Gemini, ChatGPT e Perplexity com interface própria para tela redonda. Toque no microfone e fale, ou abra uma chamada de voz em tempo real. Gera imagens e vídeos de 6 segundos e manda pesquisas profundas que avisam quando ficam prontas. As chaves de API entram pelo celular via Bluetooth, por QR Code ou digitadas no relógio.',
+        technologies: ['Kotlin', 'Jetpack Compose', 'Android', 'Wear OS'],
+        features: [
+            'Se atualiza sozinho por apps.gustavolara.pro, conferindo SHA-256, pacote e assinatura antes de instalar',
+            'Chamada de voz em tempo real (Gemini Live e OpenAI Realtime) com orbe animado e transcrição ao vivo',
+            'Chat por voz com detecção de silêncio, respostas em markdown e fontes que abrem no celular',
+            'Criações: imagens (Nano Banana, GPT Image), vídeo (Gemini Omni) e pesquisa profunda com aviso ao terminar',
+            'Três formas de login: app do celular via Bluetooth, QR Code no Wi-Fi ou digitando no relógio',
+            'Chaves criptografadas com AES-GCM no Android Keystore, fora dos backups',
+            'Tema preto AMOLED, rolagem pela coroa e botão de falar com um toque na tela inicial'
+        ],
+        background: '#E8F7F1',
+        githubUrl: 'https://github.com/gusdslara/wearos-ai-tool',
+        // v2.1 (portfolio/builds/wearai). SHA-256 relógio b32599ea…9fbe, celular d1a8902e…c474
+        apkUrl: '/assets/downloads/ai-wear-watch-2.1.apk',
+        apkSize: '3.2 MB',
+        apkVersion: '2.1',
+        companionApkUrl: '/assets/downloads/ai-wear-companion-2.1.apk',
+        companionApkSize: '1.8 MB',
+        companionApkVersion: '2.1',
+        autoUpdate: true,
+        wearosImages: [
+            '/assets/img/apps/wearos/wearai-01-home.webp',
+            '/assets/img/apps/wearos/wearai-09-live-call-speaking.webp',
+            '/assets/img/apps/wearos/wearai-02-home-talk-button.webp',
+            '/assets/img/apps/wearos/wearai-03-assistant-menu.webp',
+            '/assets/img/apps/wearos/wearai-06-chat-question.webp',
+            '/assets/img/apps/wearos/wearai-07-chat-answer.webp',
+            '/assets/img/apps/wearos/wearai-11-create-image.webp',
+            '/assets/img/apps/wearos/wearai-13-image-result.webp',
+            '/assets/img/apps/wearos/wearai-15-research-report.webp',
+            '/assets/img/apps/wearos/wearai-18-video-generating.webp',
+            '/assets/img/apps/wearos/wearai-19-settings.webp'
+        ],
+        phoneImages: [
+            '/assets/img/apps/wearai-mobile-companion-paired.webp',
+            '/assets/img/apps/wearai-mobile-companion-send.webp'
+        ]
+    },
+    {
         // Antes "Meutube" / KidsTV (mesmo app, pacote com.kidstv.app).
         // Origem: portfolio/texts/kidtube.md, portfolio/screens/kidtube/ e portfolio/builds/kidtube/.
         id: 10,
@@ -311,9 +411,11 @@ export const myApps: MyApp[] = [
         ],
         background: '#E6F6FD',
         githubUrl: 'https://github.com/gusdslara/kidtube',
-        // APK 2.2.0 universal, o mesmo da release v2.2.0. SHA-256 734e1747…79e4
-        apkUrl: '/assets/downloads/kidtube.apk',
+        // APK 2.2.1 universal, o mesmo da release v2.2.1 (portfolio/builds/kidtube). SHA-256 6a7c0199…a37b
+        apkUrl: '/assets/downloads/kidtube-2.2.1.apk',
         apkSize: '4.2 MB',
+        apkVersion: '2.2.1',
+        autoUpdate: true,
         additionalImages: [
             '/assets/img/apps/kidtube-tv-inicio.webp',
             '/assets/img/apps/kidtube-tv-configurar-celular.webp'
@@ -351,10 +453,14 @@ export const myApps: MyApp[] = [
         ],
         background: '#FFF2EB',
         githubUrl: 'https://github.com/gusdslara/ctr-wearos',
+        // v0.1.0-beta.7.4 (portfolio/builds/ctr), bring your own ROM. SHA-256 relógio 7b5c482e…5854, celular 0b15b179…2093
         apkUrl: '/assets/downloads/ctr-wearos.apk',
-        apkSize: '17.2 MB',
+        apkSize: '9.2 MB',
+        apkVersion: '0.1.0-beta.7.4',
         companionApkUrl: '/assets/downloads/ctr-wearos-celular.apk',
-        companionApkSize: '1.7 MB',
+        companionApkSize: '1.5 MB',
+        companionApkVersion: '0.1.0-beta.7.4',
+        autoUpdate: true,
         wearosImages: [
             '/assets/img/apps/wearos/ctr-round-controls.png',
             '/assets/img/apps/wearos/ctr-round-cove.png',
@@ -402,10 +508,14 @@ export const myApps: MyApp[] = [
         ],
         background: '#E8F8EE',
         githubUrl: 'https://github.com/gusdslara/smw-wearos',
+        // v1.0.4 (portfolio/builds/smw), bring your own ROM. SHA-256 relógio 51911949…ed7d, celular 5cddef3b…db6a
         apkUrl: '/assets/downloads/smw-wearos.apk',
-        apkSize: '27.4 MB',
+        apkSize: '19.9 MB',
+        apkVersion: '1.0.4',
         companionApkUrl: '/assets/downloads/smw-wearos-celular.apk',
-        companionApkSize: '1.7 MB',
+        companionApkSize: '1.4 MB',
+        companionApkVersion: '1.0.4',
+        autoUpdate: true,
         wearosImages: [
             '/assets/img/apps/wearos/smw-round-controls.png',
             '/assets/img/apps/wearos/smw-round-1.png',
@@ -450,10 +560,14 @@ export const myApps: MyApp[] = [
         ],
         background: '#FFF0F0',
         githubUrl: 'https://github.com/gusdslara/gen1recomp-wearos',
+        // v1.0.2 (portfolio/builds/firered), bring your own ROM. SHA-256 relógio 03da558c…863d, celular 12076d8e…54ff
         apkUrl: '/assets/downloads/firered-wearos.apk',
-        apkSize: '84.3 MB',
+        apkSize: '35.3 MB',
+        apkVersion: '1.0.2',
         companionApkUrl: '/assets/downloads/firered-wearos-celular.apk',
-        companionApkSize: '1.8 MB',
+        companionApkSize: '1.5 MB',
+        companionApkVersion: '1.0.2',
+        autoUpdate: true,
         wearosImages: [
             '/assets/img/apps/wearos/pkmn-round-controls.png',
             '/assets/img/apps/wearos/pkmn-round-pokecenter.png',
@@ -483,14 +597,13 @@ export const myApps: MyApp[] = [
             'Overlay tátil PlayStation minimalista de alta precisão adaptado para telas circulares de 432x432 px',
             'Atalhos táteis de acesso rápido ao inventário (L) e armamento (R) na curvatura superior',
             'Botão dedicado CODEC no topo para comunicações táticas via rádio',
-            'Sua própria ROM (.bin + .cue ou .chd) enviada por Wi-Fi com QR Code, pela rede do próprio relógio ou pelo app do celular via Bluetooth, sem internet'
+            'Em desenvolvimento, sem download: a próxima versão recompila o jogo no próprio aparelho a partir do seu disco, sem trazer nenhum código do jogo'
         ],
         background: '#EEF3EA',
         githubUrl: 'https://github.com/gusdslara/mgsone-recomp-wearos',
-        apkUrl: '/assets/downloads/mgs-wearos.apk',
-        apkSize: '40.3 MB',
-        companionApkUrl: '/assets/downloads/mgs-wearos-celular.apk',
-        companionApkSize: '1.8 MB',
+        // Builds retirados em 01/12/2026 (portfolio/builds/mgs/README.md): os APKs v0.1.0–v0.1.2 traziam
+        // a tradução recompilada do executável do jogo. Volta quando recompilar no aparelho a partir do disco do usuário.
+        noDownload: true,
         wearosImages: [
             '/assets/img/apps/wearos/mgs-round-controls.png',
             '/assets/img/apps/wearos/mgs-round-circular.png',
@@ -524,10 +637,14 @@ export const myApps: MyApp[] = [
             'Auto-resume do estado; ROM enviada por Wi-Fi com QR Code, rede do próprio relógio ou app do celular via Bluetooth, sem internet'
         ],
         background: '#FBF4E4',
+        // v3.1-wear.4 (portfolio/builds/ffta), bring your own ROM. SHA-256 relógio fca52dae…07b3, celular 2a8ad473…42e2
         apkUrl: '/assets/downloads/ffta-wearos.apk',
-        apkSize: '12.0 MB',
+        apkSize: '9.6 MB',
+        apkVersion: '3.1-wear.4',
         companionApkUrl: '/assets/downloads/ffta-wearos-celular.apk',
-        companionApkSize: '1.8 MB',
+        companionApkSize: '1.5 MB',
+        companionApkVersion: '3.1-wear.4',
+        autoUpdate: true,
         wearosImages: [
             '/assets/img/apps/wearos/ffta-wear-05-story.webp',
             '/assets/img/apps/wearos/ffta-wear-07-battle-move.webp',
@@ -562,10 +679,14 @@ export const myApps: MyApp[] = [
             'Coroa ajusta a força da lente; ROM enviada por Wi-Fi com QR Code, rede do relógio ou app do celular via Bluetooth'
         ],
         background: '#EEF8E6',
+        // v1.0.3 (portfolio/builds/smbjr), bring your own ROM. SHA-256 relógio 695a3a51…7def, celular 3070e018…7e94
         apkUrl: '/assets/downloads/smbjr-wearos.apk',
-        apkSize: '6.4 MB',
+        apkSize: '5.5 MB',
+        apkVersion: '1.0.3',
         companionApkUrl: '/assets/downloads/smbjr-wearos-celular.apk',
-        companionApkSize: '1.9 MB',
+        companionApkSize: '1.6 MB',
+        companionApkVersion: '1.0.3',
+        autoUpdate: true,
         wearosImages: [
             '/assets/img/apps/wearos/smbjr-wear-02-title.webp',
             '/assets/img/apps/wearos/smbjr-wear-12-rolling.webp',
@@ -632,13 +753,19 @@ export const moreProjects: ProjectData[] = [
             'Hub integrado de Recomps & Decomps nativos com instalação em 1 clique por plataforma',
             'Backend em Go (Fiber) containerizado em Docker com autenticação JWT e armazenamento em nuvem',
             'Cliente multiplataforma leve construído com Svelte 5, SvelteKit e Tauri v2 (Rust)',
-            'Novo na 0.1.6 (Android): página Ferramentas por console, cofre de chaves/BIOS/firmware, requisitos de cada port exibidos antes de instalar e pastas de save do port ligadas ao backup'
+            'Novo na 0.1.6 (Android): página Ferramentas por console, cofre de chaves/BIOS/firmware, requisitos de cada port exibidos antes de instalar e pastas de save do port ligadas ao backup',
+            'Na 0.1.7: se atualiza sozinho por apps.gustavolara.pro e recebe avisos de jogos novos com o app fechado'
         ],
         githubUrl: 'https://github.com/gustavodslara/svelte-memorycarddigital-landingpage',
         link: 'https://memorycard.cloud/',
-        // APK 0.1.6 (Android 7.0+, universal). Origem: portfolio/builds/memorycard/. SHA-256 f7d7add7…31a9
-        apkUrl: '/assets/downloads/memorycard.apk',
-        apkSize: '79,8 MB'
+        // v0.1.7 (portfolio/builds/memorycard). SHA-256 APK cad138d3…87de; Windows 0caf27d7…bccf; Linux 8a5d505e…fb04
+        apkUrl: '/assets/downloads/memorycard-0.1.7-android.apk',
+        apkSize: '77.1 MB',
+        apkVersion: '0.1.7',
+        autoUpdate: true,
+        extraDownloads: [
+            { label: 'Windows · Linux (release v0.1.7)', url: 'https://github.com/gusdslara/memorycardcloud-launcher/releases/tag/v0.1.7', kind: 'monitor' }
+        ]
     },
     {
         id: 'm0',
@@ -664,6 +791,32 @@ export const moreProjects: ProjectData[] = [
             'Design responsivo e acessível'
         ],
         link: 'https://tropicaliacraft.gustavolara.pro/'
+    },
+    {
+        // Origem: portfolio/texts/apps-hub.md (sem capturas: imagens tiradas da página pública do hub).
+        id: 'apps-hub',
+        name: 'Apps Hub',
+        category: 'software',
+        categories: ['software'],
+        image: '/assets/img/apps/apps-hub-desktop.webp',
+        phoneImages: ['/assets/img/apps/apps-hub-mobile.webp'],
+        color: '#E4F2EC',
+        role: 'Criador Solo & Engenheiro de Infraestrutura',
+        year: '2026',
+        myRole:
+            '<p>Criei um servidor próprio de atualização para todos os meus apps, um "backend de loja" estático na VPS (Caddy com HTTPS), sem Play Store e sem Firebase.</p><p><strong>Publicação:</strong> um único comando em <strong>Python</strong> (<code>publish.py android|tauri|desktop|feed</code>) lê a versão do APK com aapt2, escreve os manifestos JSON, guarda os arquivos de cada versão sem sobrescrever e sincroniza com a VPS.</p><p><strong>Android, Wear OS e TV:</strong> um módulo em <strong>Java puro</strong> (sem AndroidX) que se liga sozinho por ContentProvider, confere o feed ao abrir e de hora em hora e só instala se SHA-256, pacote e certificado baterem, com PackageInstaller silencioso quando o Android permite.</p><p><strong>Desktop:</strong> updater assinado do Tauri ou um helper em <strong>C</strong> (também gerado para Lua/LÖVE e Dart/Flutter) que troca o AppImage ou a pasta do app quando ele fecha. O mesmo feed manda avisos (push) com o app fechado, via JobScheduler.</p>',
+        description:
+            'Servidor próprio de atualização para todos os meus apps: Android, Wear OS, Android TV e desktop. WhatsCenter, KidTube, Ultratube, AI Wear, os ports de Wear OS, MemoryCard, Sonam e Project OTG conferem apps.gustavolara.pro ao abrir e de hora em hora, baixam, validam SHA-256, pacote e assinatura e se instalam sozinhos.',
+        technologies: ['Python', 'Android', 'C', 'Tauri', 'Lua', 'Dart', 'Docker'],
+        features: [
+            'Um comando de publicação: lê a versão do APK (aapt2), escreve os manifestos JSON e mantém um arquivo imutável por versão',
+            'Seguro por padrão: só instala se o SHA-256 bater e o APK tiver o mesmo pacote e a mesma chave de assinatura do app instalado',
+            'Silencioso quando o Android permite (PackageInstaller com USER_ACTION_NOT_REQUIRED, Android 12+/14+); senão, o aviso do sistema',
+            'Desktop sem framework: helper em C (e Lua/Dart) aplica a atualização depois que o app fecha, inclusive AppImage e builds 32-bit',
+            'Push sem Firebase: JobScheduler consulta um feed por app e mostra avisos com o app fechado, como os jogos novos do MemoryCard',
+            'Também distribui Ultratube (celular, relógio e desktop), Sonam (servidor Android e TV) e Project OTG (celular e relógio)'
+        ],
+        link: 'https://apps.gustavolara.pro/'
     },
     {
         id: 'homestream',

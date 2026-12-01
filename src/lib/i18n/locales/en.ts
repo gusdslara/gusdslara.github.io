@@ -84,7 +84,14 @@ export const en = {
             viewCode: 'View Code',
             downloadApk: 'Download APK (Wear OS)',
             downloadApkAndroid: 'Download APK (Android)',
-            romNote: 'No APK includes any ROM/ISO: you send your own copy, no internet needed. On first launch the watch shows a QR code to send it over Wi-Fi (same network or the watch\'s own network), or use the phone app, which sends over Wi-Fi or Bluetooth.',
+            romNote: 'Bring your own ROM: no file ships any game data or code. You use your own copy, no internet needed: the watch shows a QR code to send it over Wi-Fi (same network or the watch\'s own network), or the phone app sends it over Wi-Fi or Bluetooth. On phone and desktop you just pick the file.',
+            autoUpdate: 'Updates itself from',
+            autoUpdateHint: 'On start and about once an hour the app checks apps.gustavolara.pro, downloads the new build and installs it only if SHA-256, package and signing key match.',
+            noDownload: 'In development, no download. The old builds shipped recompiled game code and were withdrawn; the next version recompiles on your own device from your disc.',
+            version: 'version',
+            autoUpdateBadge: 'Updates itself',
+            noDownloadBadge: 'In development',
+            otherDownloads: 'Other platforms',
             reinstallNote: 'Have an older version installed? Uninstall it first: the APK signature changed.',
             downloadCompanion: 'Phone app (optional)'
         },
@@ -309,7 +316,7 @@ export const en = {
                 'Minimalist PlayStation touch overlay tailored for 432x432 px circular displays',
                 'Quick-access inventory (L) and weapon (R) touch shortcuts along upper bezel arc',
                 'Dedicated CODEC button on top bezel for instant radio communication',
-                'Bring your own ROM (.bin + .cue or .chd), sent over Wi-Fi via QR code, the watch\'s own network or the phone app over Bluetooth, no internet needed'
+                'In development, no download: the next version recompiles the game on your own device from your disc, shipping no game code'
             ]
         },
         '8_my': {
@@ -352,7 +359,8 @@ export const en = {
                 'Integrated hub of native Recomps & Decomps with 1-click platform installation',
                 'Containerized Go (Fiber) backend with Docker, JWT authentication, and cloud storage',
                 'Lightweight cross-platform client built with Svelte 5, SvelteKit, and Tauri v2 (Rust)',
-                'New in 0.1.6 (Android): per-console Tools page, keys/BIOS/firmware vault, each port\'s requirements shown before install, and port save folders linked to backup'
+                'New in 0.1.6 (Android): per-console Tools page, keys/BIOS/firmware vault, each port\'s requirements shown before install, and port save folders linked to backup',
+                'In 0.1.7: updates itself from apps.gustavolara.pro and gets new-game notifications with the app closed'
             ]
         },
         'm0': {
@@ -363,6 +371,47 @@ export const en = {
                 'Server-Side Generation (SSG)',
                 'RESTful API integration in Go',
                 'Responsive and accessible design'
+            ]
+        },
+        '11_my': {
+            name: 'WhatsCenter',
+            caption: 'A second WhatsApp on Android with anti-ban campaigns, automations and a Go core, no server',
+            description: 'A second WhatsApp on any Android phone that sends bulk campaigns at a human pace, schedules messages and answers customers on its own, with no server. It links to your account as a companion device, like WhatsApp Web, and runs a Go WhatsApp core inside the app. Keyword, welcome and away rules reply and tag contacts, like a ManyChat in your pocket.',
+            features: [
+                'Updates itself from apps.gustavolara.pro, checking SHA-256, package and signing key before installing',
+                'Anti-ban campaigns: audience from chats, tags, group members or a pasted list, spintax {Hi|Hello} and {{first_name}} with live preview',
+                'Safe, Balanced and Fast presets, 24 h limits per campaign and per account, and automatic pause after repeated failures',
+                'ManyChat-style automation: keyword, exact, regex, first-message and out-of-hours triggers with delay, simulated typing and tags',
+                'One-off or recurring scheduled messages and /shortcut quick replies',
+                'Full client: reply, react, edit, delete for everyone, Opus voice notes, location, contact, polls and search',
+                'Evolution Go parity: groups, privacy, blocklist, profile, status, channels, always-online, call rejection and webhook',
+                'No server: session, messages and media stay in the app\'s private storage'
+            ]
+        },
+        '12_my': {
+            name: 'AI Wear (Wear OS)',
+            caption: 'Gemini, ChatGPT and Perplexity on the watch, with real-time voice calls, images, video and deep research',
+            description: 'A native Wear OS client for Gemini, ChatGPT and Perplexity with its own UI for the round screen. Tap the mic and speak, or start a real-time voice call. Generate images and 6-second videos, or send off a deep-research report that pings you when it is ready. API keys come from the phone over Bluetooth, from a QR code, or typed on the watch.',
+            features: [
+                'Updates itself from apps.gustavolara.pro, checking SHA-256, package and signing key before installing',
+                'Real-time voice calls (Gemini Live and OpenAI Realtime) with an animated orb and live transcript',
+                'Voice chat with silence detection, markdown answers and sources that open on the phone',
+                'Creations: images (Nano Banana, GPT Image), video (Gemini Omni) and deep research that notifies when done',
+                'Three ways to log in: phone app over Bluetooth, QR code on Wi-Fi, or typing on the watch',
+                'Keys encrypted with AES-GCM in the Android Keystore and kept out of backups',
+                'True-black AMOLED theme, crown scrolling and a one-tap talk button on the home screen'
+            ]
+        },
+        'apps-hub': {
+            name: 'Apps Hub',
+            description: 'My own update server for every app I ship: Android, Wear OS, Android TV and desktop. WhatsCenter, KidTube, Ultratube, AI Wear, the Wear OS ports, MemoryCard, Sonam and Project OTG check apps.gustavolara.pro on start and about once an hour, download, verify SHA-256, package and signing key, and install themselves.',
+            features: [
+                'One publish command: reads the APK version (aapt2), writes the JSON manifests and keeps one immutable file per version',
+                'Safe by design: installs only if the SHA-256 matches and the APK has the same package and signing key as the installed app',
+                'Silent where Android allows it (PackageInstaller with USER_ACTION_NOT_REQUIRED, Android 12+/14+); otherwise the system prompt',
+                'Desktop without a framework: a C (and Lua/Dart) helper applies the update after the app exits, including AppImages and 32-bit builds',
+                'Push without Firebase: JobScheduler polls a per-app feed and shows notifications with the app closed, like new games in MemoryCard',
+                'Also ships Ultratube (phone, watch and desktop), Sonam (Android server and TV) and Project OTG (phone and watch)'
             ]
         },
         '10_my': {
