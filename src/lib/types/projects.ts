@@ -1,3 +1,11 @@
+export interface ExtraDownload {
+    label: string;
+    url: string;
+    size?: string;
+    /** Lucide icon name hint: 'monitor' | 'tv' | 'external'. */
+    kind?: 'monitor' | 'tv' | 'external' | 'smartphone' | 'watch';
+}
+
 export interface ClientApp {
     id: string;
     name: string;
@@ -44,6 +52,15 @@ export interface MyApp {
     /** Optional phone companion APK (Wear OS ports: sends the ROM over Wi-Fi/Bluetooth). */
     companionApkUrl?: string;
     companionApkSize?: string;
+    /** Version shown next to the download buttons (from portfolio/builds/<app>/README.md). */
+    apkVersion?: string;
+    companionApkVersion?: string;
+    /** The installed app updates itself from apps.gustavolara.pro. */
+    autoUpdate?: boolean;
+    /** Other builds (desktop, TV, external release pages). */
+    extraDownloads?: ExtraDownload[];
+    /** No public build right now (e.g. MGS: in development, no download). */
+    noDownload?: boolean;
     isWearOS?: boolean;
     /** App icon (round watch-style icon for the Wear OS ports). */
     icon?: string;
@@ -89,6 +106,15 @@ export interface ProjectData {
     /** Optional phone companion APK (Wear OS ports: sends the ROM over Wi-Fi/Bluetooth). */
     companionApkUrl?: string;
     companionApkSize?: string;
+    /** Version shown next to the download buttons (from portfolio/builds/<app>/README.md). */
+    apkVersion?: string;
+    companionApkVersion?: string;
+    /** The installed app updates itself from apps.gustavolara.pro. */
+    autoUpdate?: boolean;
+    /** Other builds (desktop, TV, external release pages). */
+    extraDownloads?: ExtraDownload[];
+    /** No public build right now (e.g. MGS: in development, no download). */
+    noDownload?: boolean;
     isWearOS?: boolean;
     wearosImages?: string[];
     additionalImages?: string[];

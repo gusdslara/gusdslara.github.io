@@ -59,7 +59,7 @@
 ### Prerequisites
 
 - [Node.js](https://nodejs.org/) (v18 or higher)
-- [npm](https://www.npmjs.com/) or [yarn](https://yarnpkg.com/)
+- [Bun](https://bun.sh/)
 
 ### Installation
 
@@ -69,21 +69,21 @@
    ```
 2. Install dependencies:
    ```bash
-   npm install
+   bun install
    ```
 
 ### Development
 
 Run the development server with HMR:
 ```bash
-npm run dev
+bun run dev
 ```
 
 ### Build
 
 Compile the project for production:
 ```bash
-npm run build
+bun run build
 ```
 The static assets will be generated in the `/docs` directory, ready for deployment.
 
@@ -109,7 +109,7 @@ This project is configured to deploy automatically to GitHub Pages via **GitHub 
 
 ### Deployment Workflow:
 1. **Trigger**: Push to the `main` branch.
-2. **Build**: Runs `npm run build` using SvelteKit's `@sveltejs/adapter-static`.
+2. **Build**: Runs `bun run build` using SvelteKit's `@sveltejs/adapter-static`.
 3. **Output**: Generates static files into the `/docs` folder.
 4. **Deploy**: GitHub Pages is configured to serve content from the `/docs` folder.
 
