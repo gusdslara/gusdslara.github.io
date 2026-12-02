@@ -34,7 +34,7 @@ Languages: Portuguese (native), English, Spanish. Education: Technology degree i
   - [Pokémon FireRed (Wear OS)](https://github.com/gusdslara/gen1recomp-wearos)
   - [Final Fantasy Tactics Advance (Wear OS)](https://github.com/gusdslara/FFTARecomp-wearOS)
   - [Super Monkey Ball Jr. (Wear OS)](https://github.com/gusdslara/supermonkeyballjr-recomp)
-  - Metal Gear Solid (Wear OS): in development, no download
+  - Metal Gear Solid (Wear OS) 0.2.0: recompiled on the watch with TinyCC from your own disc (bring your own ROM), watch + phone APKs
 
 ## Core skills
 

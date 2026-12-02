@@ -308,15 +308,17 @@ export const en = {
         },
         '7_my': {
             name: 'Metal Gear Solid (Wear OS)',
-            caption: 'Native recompilation of Metal Gear Solid 1 (PS1) with tactical stealth controls and wrist gyro aiming',
-            description: 'Native port and recompilation of Metal Gear Solid 1 for Wear OS smartwatches based on <a href="https://github.com/coccofresco/mgsone-recomp" target="_blank" rel="noopener noreferrer" class="text-emerald-600 underline font-medium hover:text-emerald-500">mgsone-recomp</a>. Features authentic 4:3 circular rendering, precision touch overlay with dynamic stealth analog stick, first-person wrist gyroscope aiming, and CODEC radio communications.',
+            caption: 'Metal Gear Solid 1 (PS1) recompiled on the watch itself from your own disc, with stealth controls and wrist gyro aiming',
+            description: 'Native port and recompilation of Metal Gear Solid 1 for Wear OS smartwatches based on <a href="https://github.com/coccofresco/mgsone-recomp" target="_blank" rel="noopener noreferrer" class="text-emerald-600 underline font-medium hover:text-emerald-500">mgsone-recomp</a>. Features authentic 4:3 circular rendering, precision touch overlay with dynamic stealth analog stick, first-person wrist gyroscope aiming, and CODEC radio communications. No game code ships in the app: on first launch the watch recompiles the game from the player disc with TinyCC.',
             features: [
                 'Dynamic Stealth Stick: soft tilt for silent walking on grates and full tilt for escape sprinting',
                 '1st Person Gyro Aiming: natural wrist tilt precision view when entering FPP (△)',
                 'Minimalist PlayStation touch overlay tailored for 432x432 px circular displays',
                 'Quick-access inventory (L) and weapon (R) touch shortcuts along upper bezel arc',
                 'Dedicated CODEC button on top bezel for instant radio communication',
-                'In development, no download: the next version recompiles the game on your own device from your disc, shipping no game code'
+                'Bring your own ROM, for real: the watch translates your disc 1 executable to C and compiles it with TinyCC on the wrist; no APK carries game code or data',
+                '"Preparing the game" only on first launch: under a minute on a Galaxy Watch 7, then it opens in ~1 s from a SHA-256 sealed cache',
+                'Discs sent from the phone app or from a page the watch serves behind a QR code; temporary files are deleted after compiling'
             ]
         },
         '8_my': {

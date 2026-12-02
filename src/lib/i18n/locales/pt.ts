@@ -308,15 +308,17 @@ export const pt = {
         },
         '7_my': {
             name: 'Metal Gear Solid (Wear OS)',
-            caption: 'Recompilação nativa de Metal Gear Solid 1 (PS1) com controles táteis furtivos e mira por giroscópio no pulso',
-            description: 'Port e recompilação nativa de Metal Gear Solid 1 para smartwatches Wear OS baseada no projeto <a href="https://github.com/coccofresco/mgsone-recomp" target="_blank" rel="noopener noreferrer" class="text-emerald-600 underline font-medium hover:text-emerald-500">mgsone-recomp</a>. Roda com renderização 4:3 circular autêntica, overlay tátil de alta precisão com analógico furtivo dinâmico, mira em primeira pessoa com giroscópio do relógio e sintonia de rádio CODEC.',
+            caption: 'Metal Gear Solid 1 (PS1) recompilado no próprio relógio a partir do seu disco, com controles furtivos e mira por giroscópio',
+            description: 'Port e recompilação nativa de Metal Gear Solid 1 para smartwatches Wear OS baseada no projeto <a href="https://github.com/coccofresco/mgsone-recomp" target="_blank" rel="noopener noreferrer" class="text-emerald-600 underline font-medium hover:text-emerald-500">mgsone-recomp</a>. Roda com renderização 4:3 circular autêntica, overlay tátil de alta precisão com analógico furtivo dinâmico, mira em primeira pessoa com giroscópio do relógio e sintonia de rádio CODEC. Nenhum código do jogo vem no app: na primeira abertura o relógio recompila o jogo a partir do disco do jogador com TinyCC.',
             features: [
                 'Dynamic Stealth Stick com toque dinâmico: passos suaves sem barulho e corrida',
                 'Mira em 1ª pessoa com giroscópio do relógio ao acionar FPP (△)',
                 'Overlay tátil PlayStation minimalista de alta precisão adaptado para telas circulares de 432x432 px',
                 'Atalhos táteis de acesso rápido ao inventário (L) e armamento (R) na curvatura superior',
                 'Botão dedicado CODEC no topo para comunicações táticas via rádio',
-                'Em desenvolvimento, sem download: a próxima versão recompila o jogo no próprio aparelho a partir do seu disco, sem trazer nenhum código do jogo'
+                'Bring your own ROM de verdade: o relógio traduz o executável do seu disco 1 para C e compila com TinyCC no próprio pulso; nenhum APK traz código ou dado do jogo',
+                '"Preparando o jogo" só na primeira vez: menos de um minuto no Galaxy Watch 7, depois abre em ~1 s a partir de um cache selado por SHA-256',
+                'Discos enviados pelo app do celular ou por uma página que o relógio serve via QR Code; os temporários são apagados após compilar'
             ]
         },
         '8_my': {
