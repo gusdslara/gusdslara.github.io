@@ -583,32 +583,42 @@ export const myApps: MyApp[] = [
         isWearOS: true,
         icon: '/assets/img/apps/wearos/icons/mgs.webp',
         image: '/assets/img/apps/wearos/mgs-round-circular.png',
-        caption: 'Recompilação nativa de Metal Gear Solid 1 (PS1) com controles táteis furtivos e mira por giroscópio no pulso',
+        caption: 'Metal Gear Solid 1 (PS1) recompilado no próprio relógio a partir do seu disco, com controles furtivos e mira por giroscópio',
         role: 'Engenheiro de Porting & Sistemas Embarcados (C / C++ / NDK / Wear OS)',
         year: '2025 - 2026',
         myRole:
             '<p>Portei e compilei nativamente o código de recompilação estática de <strong>Metal Gear Solid 1 (SLUS-005.94)</strong> em <strong>C / C++</strong> com Android NDK para smartwatches Wear OS (Samsung Galaxy Watch e Google Pixel Watch), integrando aceleração de hardware e otimizando o consumo energético.</p><p><strong>Dynamic Stealth Stick & Giroscópio:</strong> Implementei um analógico virtual flutuante com sensibilidade dinâmica (inclinação suave para caminhada furtiva silenciosa em grades metálicas e inclinação total para corrida de escape). Adicionei suporte a mira em 1ª pessoa via giroscópio do pulso (FPP com △).</p><p><strong>Interface Tátil Circular & CODEC:</strong> Projetei os botões clássicos de PlayStation (□ atirar/imobilizar, ○ socos/ações, ✕ agachar/rastejar, △ visão 1ª pessoa) ao longo do arco da tela circular, atalhos rápidos de inventário (L) e armas (R) na borda superior, e acesso instantâneo ao rádio CODEC no topo.</p>',
         description:
-            'Port e recompilação nativa de Metal Gear Solid 1 para smartwatches Wear OS. Roda com renderização 4:3 circular autêntica, overlay tátil de alta precisão com analógico furtivo dinâmico, mira em primeira pessoa com giroscópio do relógio e sintonia de rádio CODEC.',
-        technologies: ['C', 'C++', 'Android', 'Wear OS'],
+            'Port e recompilação nativa de Metal Gear Solid 1 para smartwatches Wear OS. Roda com renderização 4:3 circular autêntica, overlay tátil de alta precisão com analógico furtivo dinâmico, mira em primeira pessoa com giroscópio do relógio e sintonia de rádio CODEC. Nenhum código do jogo vem no app: na primeira abertura o relógio recompila o jogo a partir do disco do jogador com TinyCC.',
+        technologies: ['C', 'C++', 'TinyCC', 'Android', 'Wear OS'],
         features: [
             'Dynamic Stealth Stick com toque dinâmico: passos suaves sem barulho e corrida',
             'Mira em 1ª pessoa com giroscópio do relógio ao acionar FPP (△)',
             'Overlay tátil PlayStation minimalista de alta precisão adaptado para telas circulares de 432x432 px',
             'Atalhos táteis de acesso rápido ao inventário (L) e armamento (R) na curvatura superior',
             'Botão dedicado CODEC no topo para comunicações táticas via rádio',
-            'Em desenvolvimento, sem download: a próxima versão recompila o jogo no próprio aparelho a partir do seu disco, sem trazer nenhum código do jogo'
+            'Bring your own ROM de verdade: o relógio traduz o executável do seu disco 1 para C e compila com TinyCC no próprio pulso; nenhum APK traz código ou dado do jogo',
+            '"Preparando o jogo" só na primeira vez: menos de um minuto no Galaxy Watch 7, depois abre em ~1 s a partir de um cache selado por SHA-256',
+            'Discos enviados pelo app do celular ou por uma página que o relógio serve via QR Code; os temporários são apagados após compilar'
         ],
         background: '#EEF3EA',
         githubUrl: 'https://github.com/gusdslara/mgsone-recomp-wearos',
-        // Builds retirados em 01/12/2026 (portfolio/builds/mgs/README.md): os APKs v0.1.0–v0.1.2 traziam
-        // a tradução recompilada do executável do jogo. Volta quando recompilar no aparelho a partir do disco do usuário.
-        noDownload: true,
+        // v0.2.0 (portfolio/builds/mgs), bring your own ROM: recompila no relógio com TinyCC a partir do disco do usuário.
+        // SHA-256 relógio 6a33cd64…7cde, celular d08ac390…7348. Os APKs v0.1.x (traziam a tradução do jogo) não voltam.
+        apkUrl: '/assets/downloads/mgs-wearos.apk',
+        apkSize: '14.9 MB',
+        apkVersion: '0.2.0',
+        companionApkUrl: '/assets/downloads/mgs-wearos-celular.apk',
+        companionApkSize: '1.5 MB',
+        companionApkVersion: '0.2.0',
+        autoUpdate: true,
         wearosImages: [
             '/assets/img/apps/wearos/mgs-round-controls.png',
             '/assets/img/apps/wearos/mgs-round-circular.png',
             '/assets/img/apps/wearos/mgs-round-stealth.png',
-            '/assets/img/apps/wearos/mgs-round-raw.png'
+            '/assets/img/apps/wearos/mgs-round-raw.png',
+            '/assets/img/apps/wearos/mgs-round-preparing-translate.png',
+            '/assets/img/apps/wearos/mgs-round-preparing-compile.png'
         ]
     },
     {
