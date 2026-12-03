@@ -25,11 +25,16 @@
 	<link rel="sitemap" type="application/xml" href="/sitemap.xml" />
 	<link rel="alternate" type="text/plain" title="LLM summary" href="/llms.txt" />
 
-	<link href="/_app/immutable/entry/start.DNkTRiMc.js" rel="modulepreload">
-		<link href="/_app/immutable/chunks/B7ni6frd.js" rel="modulepreload">
+	<!-- Aviso de versão nova (apps-hub/web/gl-web-update.js). Cada rota pré-renderizada tem preloads
+	     próprios, então a versão vem do _app/version.json que o SvelteKit gera a cada build. -->
+	<meta name="gl-version-url" content="/_app/version.json" />
+	<script src="/gl-web-update.js" defer></script>
+
+	<link href="/_app/immutable/entry/start.D3lvSHrQ.js" rel="modulepreload">
+		<link href="/_app/immutable/chunks/BKTGkPX2.js" rel="modulepreload">
 		<link href="/_app/immutable/chunks/DEK9WoQ2.js" rel="modulepreload">
 		<link href="/_app/immutable/chunks/BfN-Z8L-.js" rel="modulepreload">
-		<link href="/_app/immutable/entry/app.BnCY511X.js" rel="modulepreload">
+		<link href="/_app/immutable/entry/app.BPktLl72.js" rel="modulepreload">
 		<link href="/_app/immutable/chunks/CmsKOCeN.js" rel="modulepreload">
 		<link href="/_app/immutable/chunks/Cu8YugRk.js" rel="modulepreload">
 		<link href="/_app/immutable/nodes/0.C24miAZj.js" rel="modulepreload">
@@ -41,15 +46,15 @@
 	<div style="display: contents">
 			<script>
 				{
-					__sveltekit_1w7iwwo = {
+					__sveltekit_1qxl8k1 = {
 						base: ""
 					};
 
 					const element = document.currentScript.parentElement;
 
 					Promise.all([
-						import("/_app/immutable/entry/start.DNkTRiMc.js"),
-						import("/_app/immutable/entry/app.BnCY511X.js")
+						import("/_app/immutable/entry/start.D3lvSHrQ.js"),
+						import("/_app/immutable/entry/app.BPktLl72.js")
 					]).then(([kit, app]) => {
 						kit.start(app, element);
 					});
