@@ -25,6 +25,11 @@
 	<link rel="sitemap" type="application/xml" href="/sitemap.xml" />
 	<link rel="alternate" type="text/plain" title="LLM summary" href="/llms.txt" />
 
+	<!-- Aviso de versão nova (apps-hub/web/gl-web-update.js). Cada rota pré-renderizada tem preloads
+	     próprios, então a versão vem do _app/version.json que o SvelteKit gera a cada build. -->
+	<meta name="gl-version-url" content="/_app/version.json" />
+	<script src="/gl-web-update.js" defer></script>
+
 	%sveltekit.head%
 </head>
 
