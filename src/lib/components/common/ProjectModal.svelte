@@ -24,6 +24,7 @@
 		companionApkVersion?: string;
 		extraDownloads?: { label: string; url: string; size?: string; kind?: string }[];
 		noDownload?: boolean;
+		playStoreSoon?: boolean;
 		categories?: string[];
 		category?: string | string[];
 		isWearOS?: boolean;
@@ -572,6 +573,13 @@
 
 				<!-- Action Buttons (Bottom) -->
 				<div class="flex flex-wrap gap-3 pt-5 border-t border-gray-100 mt-6">
+					{#if project.playStoreSoon}
+						<p class="m-0 flex items-center gap-2 px-4 py-3 rounded-xl bg-emerald-50 border border-emerald-200/80 text-sm font-semibold text-emerald-900">
+							<!-- lucide: clock -->
+							<svg class="w-4 h-4 flex-shrink-0 text-emerald-600" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10" /><path d="M12 6v6l4 2" /></svg>
+							{$t('common.modal.playStoreSoon')}
+						</p>
+					{/if}
 					{#if project.apkUrl}
 						<a
 							href={project.apkUrl}

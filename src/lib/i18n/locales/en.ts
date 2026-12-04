@@ -57,7 +57,9 @@ export const en = {
         },
         platforms: {
             unrenderDesc: 'Game studio specialized in VR games and immersive virtual reality experiences. Creating next-generation VR entertainment.',
-            unrenderBtn: 'OUR PROJECTS'
+            unrenderBtn: 'OUR PROJECTS',
+            whatscenterDesc: 'A second WhatsApp on Android for sales and support: bulk campaigns at a human pace, ManyChat-style automations, scheduling and labels, with no server. Everything runs on the phone, with a Go core inside the app.',
+            whatscenterBtn: 'SEE THE APP'
         },
         contact: {
             title: 'Looking for the Software Architect?',
@@ -91,6 +93,7 @@ export const en = {
             otherDownloads: 'Other platforms',
             appsHub: 'Updates from my own server,',
             appsHubHint: 'When it opens, the app checks for a new version and asks before installing it; while it is closed, it only sends a notification. An update is installed only if its SHA-256, package and signature match the installed app, with no Play Store and no Firebase.',
+            playStoreSoon: 'Coming soon to Google Play',
             reinstallNote: 'Have an older version installed? Uninstall it first: the APK signature changed.',
             downloadCompanion: 'Phone app (optional)'
         },

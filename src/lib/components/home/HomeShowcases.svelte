@@ -155,7 +155,7 @@
 	}
 
 	import { getToolIcon } from '$lib/config/toolIcons';
-	import { clientApps, myApps, tabs, moreProjects } from '$lib/data/projects';
+	import { clientApps, myApps, platformApps, tabs, moreProjects } from '$lib/data/projects';
 
 	let selectedTab = 'all';
 
@@ -168,18 +168,22 @@
 		features: $t(`projects.${app.id}.features`, { default: app.features })
 	}));
 
-	$: translatedMyApps = myApps.map(app => {
-		const trFeatures = $t(`projects.${app.id}_my.features`, { default: null });
+	const translateMyApp = (app: any, tr: typeof $t, loc: string) => {
+		const trFeatures = tr(`projects.${app.id}_my.features`, { default: null });
 		return {
 			...app,
 			slug: projectSlug(app.name),
-			name: $t(`projects.${app.id}_my.name`, { default: app.name }),
-			caption: $t(`projects.${app.id}_my.caption`, { default: app.caption }),
-			description: $t(`projects.${app.id}_my.description`, { default: app.description }),
-			myRole: projectRoles[$locale]?.[`${app.id}_my`] || app.myRole,
+			name: tr(`projects.${app.id}_my.name`, { default: app.name }),
+			caption: tr(`projects.${app.id}_my.caption`, { default: app.caption }),
+			description: tr(`projects.${app.id}_my.description`, { default: app.description }),
+			myRole: projectRoles[loc]?.[`${app.id}_my`] || app.myRole,
 			features: Array.isArray(trFeatures) ? trFeatures : app.features
 		};
-	});
+	};
+
+	$: translatedPlatformApps = platformApps.map((app) => translateMyApp(app, $t, $locale));
+
+	$: translatedMyApps = myApps.map((app) => translateMyApp(app, $t, $locale));
 
 	$: translatedMoreProjects = moreProjects.map(app => {
 		const trFeatures = $t(`projects.${app.id}.features`, { default: null });
@@ -253,6 +257,7 @@
 	$: projectCategories = [
 		{ id: 'clients', label: $t('home.showcases.clients'), projects: translatedClientApps, icon: 'M20 6h-4V4c0-1.11-.89-2-2-2h-4c-1.11 0-2 .89-2 2v2H4c-1.11 0-1.99.89-1.99 2L2 19c0 1.11.89 2 2 2h16c1.11 0 2-.89 2-2V8c0-1.11-.89-2-2-2zm-6 0h-4V4h4v2z' },
 		{ id: 'personal', label: $t('home.showcases.personal'), projects: translatedMyApps, icon: 'M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z' },
+		{ id: 'platforms', label: $t('nav.platforms'), projects: translatedPlatformApps, icon: 'M4 8h4V4H4v4zm6 12h4v-4h-4v4zm-6 0h4v-4H4v4zm0-6h4v-4H4v4zm6 0h4v-4h-4v4zm6-10v4h4V4h-4zm-6 4h4V4h-4v4zm6 6h4v-4h-4v4zm0 6h4v-4h-4v4z' },
 		...tabs
 			.filter((tab) => tab.id !== 'all')
 			.map((tab) => ({
@@ -289,7 +294,7 @@
 	onMount(() => {
 		const followUrl = () => {
 			const slug = new URL(window.location.href).searchParams.get('project');
-			const project = [...translatedClientApps, ...translatedMyApps, ...translatedMoreProjects]
+			const project = [...translatedClientApps, ...translatedMyApps, ...translatedPlatformApps, ...translatedMoreProjects]
 				.find((project) => project.slug === slug);
 			if (project) openProjectModal(project, false);
 			else isModalOpen = false;

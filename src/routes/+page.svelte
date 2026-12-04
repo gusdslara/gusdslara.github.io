@@ -8,7 +8,7 @@
 	import HomeContact from '$lib/components/home/HomeContact.svelte';
 	import Footer from '$lib/components/common/Footer.svelte';
 	import { locale } from '$lib/i18n';
-	import { clientApps, myApps } from '$lib/data/projects';
+	import { clientApps, myApps, platformApps } from '$lib/data/projects';
 
 	const SITE = 'https://gustavolara.pro/';
 	const OG_IMAGE = `${SITE}og-image.png`;
@@ -67,7 +67,7 @@
 			...(p.year ? { dateCreated: String(p.year) } : {}),
 			contributor: { '@id': `${SITE}#person` }
 		})),
-		...myApps.map((p: any) => ({
+		...[...platformApps, ...myApps].map((p: any) => ({
 			'@type': 'SoftwareApplication',
 			name: p.name,
 			...(p.link ? { url: p.link } : {}),

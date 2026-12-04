@@ -286,49 +286,6 @@ export const myApps: MyApp[] = [
         ]
     },
     {
-        // Origem: portfolio/texts/whatscenter.md, portfolio/screens/whatscenter/phone/ e portfolio/builds/whatscenter/.
-        id: 11,
-        name: 'WhatsCenter',
-        category: 'software',
-        categories: ['software'],
-        openSource: true,
-        icon: '/assets/img/apps/whatscenter-icon.webp',
-        image: '/assets/img/apps/whatscenter-mobile-disparos.webp',
-        caption: 'Um segundo WhatsApp no Android com disparos anti-ban, automações e núcleo Go, sem servidor',
-        role: 'Criador Solo & Desenvolvedor Android (Kotlin / Compose / Go)',
-        year: '2026',
-        myRole:
-            '<p>Desenvolvi sozinho o app em <strong>Kotlin e Jetpack Compose</strong> com um núcleo de WhatsApp em <strong>Go (whatsmeow)</strong> compilado com gomobile, rodando dentro do app como dispositivo conectado, igual ao WhatsApp Web.</p><p><strong>Disparos anti-ban:</strong> intervalos aleatórios, lotes com pausa, limite diário por campanha e por conta, janela de horário comercial, digitação simulada, checagem de número e descadastro automático, com pausa sozinha depois de falhas seguidas.</p><p><strong>Automação estilo ManyChat:</strong> regras por palavra-chave, regex, primeira mensagem e fora do horário, com atraso, cooldown e etiquetas. Um único worker em Go agenda tudo a partir do <strong>SQLite (WAL)</strong> e retoma depois de reiniciar.</p><p><strong>Paridade com o Evolution Go:</strong> grupos, privacidade, perfil, status, reações, edição, enquetes e webhook JSON para n8n, Make ou Zapier, tudo no celular.</p>',
-        description:
-            'Um segundo WhatsApp em qualquer Android que faz disparos em massa em ritmo humano, agenda mensagens e responde sozinho, sem servidor. Conecta à sua conta como dispositivo, igual ao WhatsApp Web, com um núcleo Go dentro do app. Regras por palavra-chave, boas-vindas e ausência respondem e etiquetam contatos, como um ManyChat no bolso.',
-        technologies: ['Kotlin', 'Jetpack Compose', 'Go', 'Android', 'SQLite'],
-        features: [
-            'Disparos anti-ban: público de conversas, etiquetas, grupos ou lista colada, spintax {Oi|Olá} e {{primeiro_nome}} com prévia ao vivo',
-            'Presets Seguro, Equilibrado e Rápido, limite de 24 h por campanha e por conta e pausa automática após falhas',
-            'Automação estilo ManyChat: palavra-chave, exata, regex, primeira mensagem e fora do horário, com atraso, digitação e etiquetas',
-            'Agendamentos únicos ou recorrentes e respostas rápidas com atalho /',
-            'Cliente completo: responder, reagir, editar, apagar para todos, áudio Opus, localização, contato, enquetes e busca',
-            'Paridade com o Evolution Go: grupos, privacidade, bloqueados, perfil, status, canais, sempre online, recusar chamadas e webhook',
-            'Sem servidor: sessão, mensagens e mídia ficam no armazenamento privado do app'
-        ],
-        background: '#E6F7F2',
-        githubUrl: 'https://github.com/gusdslara/whatscenter',
-        // v2.1.0 (portfolio/builds/whatscenter). SHA-256 1981b351…03ee
-        apkUrl: 'https://apps.gustavolara.pro/v1/whatscenter/latest-android.apk',
-        apkSize: '44.4 MB',
-        apkVersion: '3.3.1',
-        additionalImages: [
-            '/assets/img/apps/whatscenter-mobile-disparos.webp',
-            '/assets/img/apps/whatscenter-mobile-novo-disparo.webp',
-            '/assets/img/apps/whatscenter-mobile-cadencia.webp',
-            '/assets/img/apps/whatscenter-mobile-automacao.webp',
-            '/assets/img/apps/whatscenter-mobile-regra-boas-vindas.webp',
-            '/assets/img/apps/whatscenter-mobile-pareamento.webp',
-            '/assets/img/apps/whatscenter-mobile-conta.webp',
-            '/assets/img/apps/whatscenter-mobile-comportamento.webp'
-        ]
-    },
-    {
         // Origem: portfolio/texts/wearai.md, portfolio/screens/wearai/ e portfolio/builds/wearai/.
         id: 12,
         name: 'AI Wear (Wear OS)',
@@ -701,6 +658,49 @@ export const myApps: MyApp[] = [
             '/assets/img/apps/wearos/smbjr-wear-10-ready-go.webp',
             '/assets/img/apps/wearos/smbjr-wear-11-rolling-stick.webp',
             '/assets/img/apps/wearos/smbjr-wear-13-rolling.webp'
+        ]
+    }
+];
+
+/** Products shown in "Plataformas" (sold, closed source); they open the same project modal. */
+export const platformApps: MyApp[] = [
+    {
+        // Origem: portfolio/texts/whatscenter.md e portfolio/screens/whatscenter/phone/.
+        // Repo privado e venda pela Google Play: sem GitHub, sem selo Open Source e sem APK grátis.
+        id: 11,
+        name: 'WhatsCenter',
+        category: 'software',
+        categories: ['software'],
+        icon: '/assets/img/apps/whatscenter-icon.webp',
+        image: '/assets/img/apps/whatscenter-mobile-disparos.webp',
+        caption: 'Um segundo WhatsApp no Android com disparos anti-ban, automações e núcleo Go, sem servidor',
+        role: 'Criador Solo & Desenvolvedor Android (Kotlin / Compose / Go)',
+        year: '2026',
+        myRole:
+            '<p>Desenvolvi sozinho o app em <strong>Kotlin e Jetpack Compose</strong> com um núcleo de WhatsApp em <strong>Go (whatsmeow)</strong> compilado com gomobile, rodando dentro do app como dispositivo conectado, igual ao WhatsApp Web.</p><p><strong>Disparos anti-ban:</strong> intervalos aleatórios, lotes com pausa, limite diário por campanha e por conta, janela de horário comercial, digitação simulada, checagem de número e descadastro automático, com pausa sozinha depois de falhas seguidas.</p><p><strong>Automação estilo ManyChat:</strong> regras por palavra-chave, regex, primeira mensagem e fora do horário, com atraso, cooldown e etiquetas. Um único worker em Go agenda tudo a partir do <strong>SQLite (WAL)</strong> e retoma depois de reiniciar.</p><p><strong>Paridade com o Evolution Go:</strong> grupos, privacidade, perfil, status, reações, edição, enquetes e webhook JSON para n8n, Make ou Zapier, tudo no celular.</p>',
+        description:
+            'Um segundo WhatsApp em qualquer Android que faz disparos em massa em ritmo humano, agenda mensagens e responde sozinho, sem servidor. Conecta à sua conta como dispositivo, igual ao WhatsApp Web, com um núcleo Go dentro do app. Regras por palavra-chave, boas-vindas e ausência respondem e etiquetam contatos, como um ManyChat no bolso.',
+        technologies: ['Kotlin', 'Jetpack Compose', 'Go', 'Android', 'SQLite'],
+        features: [
+            'Disparos anti-ban: público de conversas, etiquetas, grupos ou lista colada, spintax {Oi|Olá} e {{primeiro_nome}} com prévia ao vivo',
+            'Presets Seguro, Equilibrado e Rápido, limite de 24 h por campanha e por conta e pausa automática após falhas',
+            'Automação estilo ManyChat: palavra-chave, exata, regex, primeira mensagem e fora do horário, com atraso, digitação e etiquetas',
+            'Agendamentos únicos ou recorrentes e respostas rápidas com atalho /',
+            'Cliente completo: responder, reagir, editar, apagar para todos, áudio Opus, localização, contato, enquetes e busca',
+            'Paridade com o Evolution Go: grupos, privacidade, bloqueados, perfil, status, canais, sempre online, recusar chamadas e webhook',
+            'Sem servidor: sessão, mensagens e mídia ficam no armazenamento privado do app'
+        ],
+        background: '#E6F7F2',
+        playStoreSoon: true,
+        additionalImages: [
+            '/assets/img/apps/whatscenter-mobile-disparos.webp',
+            '/assets/img/apps/whatscenter-mobile-novo-disparo.webp',
+            '/assets/img/apps/whatscenter-mobile-cadencia.webp',
+            '/assets/img/apps/whatscenter-mobile-automacao.webp',
+            '/assets/img/apps/whatscenter-mobile-regra-boas-vindas.webp',
+            '/assets/img/apps/whatscenter-mobile-pareamento.webp',
+            '/assets/img/apps/whatscenter-mobile-conta.webp',
+            '/assets/img/apps/whatscenter-mobile-comportamento.webp'
         ]
     }
 ];
