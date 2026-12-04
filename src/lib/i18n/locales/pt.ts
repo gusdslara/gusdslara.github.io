@@ -89,6 +89,8 @@ export const pt = {
             version: 'versão',
             noDownloadBadge: 'Em desenvolvimento',
             otherDownloads: 'Outras plataformas',
+            appsHub: 'Atualizações pelo meu servidor,',
+            appsHubHint: 'Ao abrir, o app confere se há versão nova e pergunta antes de instalar; com ele fechado, só avisa por notificação. A atualização só entra se o SHA-256, o pacote e a assinatura baterem com o app instalado, sem Play Store e sem Firebase.',
             reinstallNote: 'Já instalou uma versão antiga? Desinstale-a antes: a assinatura dos APKs mudou.',
             downloadCompanion: 'App do celular (opcional)'
         },
@@ -397,18 +399,6 @@ export const pt = {
                 "Três formas de login: app do celular via Bluetooth, QR Code no Wi-Fi ou digitando no relógio",
                 "Chaves criptografadas com AES-GCM no Android Keystore, fora dos backups",
                 "Tema preto AMOLED, rolagem pela coroa e botão de falar com um toque na tela inicial"
-            ]
-        },
-        'apps-hub': {
-            name: 'Apps Hub',
-            description: "Servidor próprio de atualização para todos os meus apps: Android, Wear OS, Android TV e desktop. WhatsCenter, KidTube, Ultratube, AI Wear, os ports de Wear OS, MemoryCard, Sonam e Project OTG conferem apps.gustavolara.pro ao abrir e de hora em hora, baixam, validam SHA-256, pacote e assinatura e se instalam sozinhos.",
-            features: [
-                "Um comando de publicação: lê a versão do APK (aapt2), escreve os manifestos JSON e mantém um arquivo imutável por versão",
-                "Seguro por padrão: só instala se o SHA-256 bater e o APK tiver o mesmo pacote e a mesma chave de assinatura do app instalado",
-                "Silencioso quando o Android permite (PackageInstaller com USER_ACTION_NOT_REQUIRED, Android 12+/14+); senão, o aviso do sistema",
-                "Desktop sem framework: helper em C (e Lua/Dart) aplica a atualização depois que o app fecha, inclusive AppImage e builds 32-bit",
-                "Push sem Firebase: JobScheduler consulta um feed por app e mostra avisos com o app fechado, como os jogos novos do MemoryCard",
-                "Também distribui Ultratube (celular, relógio e desktop), Sonam (servidor Android e TV) e Project OTG (celular e relógio)"
             ]
         },
         '10_my': {

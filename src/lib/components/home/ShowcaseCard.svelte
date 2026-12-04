@@ -35,7 +35,7 @@
 >
 	<div
 		use:cardMotion
-		class="group relative w-full rounded-2xl sm:rounded-3xl overflow-hidden text-left border-none cursor-pointer p-0 shadow-lg aspect-[4/3] min-h-[290px] sm:min-h-[310px] md:min-h-[330px]"
+		class="group relative w-full rounded-2xl sm:rounded-3xl overflow-hidden text-left border-none cursor-pointer p-0 shadow-lg aspect-[16/9] min-h-[290px] sm:min-h-[260px]"
 		style="background-color: {backgroundColor};"
 		on:click={onClick}
 		role="button"

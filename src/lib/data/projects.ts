@@ -793,32 +793,6 @@ export const moreProjects: ProjectData[] = [
         link: 'https://tropicaliacraft.gustavolara.pro/'
     },
     {
-        // Origem: portfolio/texts/apps-hub.md (sem capturas: imagens tiradas da página pública do hub).
-        id: 'apps-hub',
-        name: 'Apps Hub',
-        category: 'software',
-        categories: ['software'],
-        image: '/assets/img/apps/apps-hub-desktop.webp',
-        phoneImages: ['/assets/img/apps/apps-hub-mobile.webp'],
-        color: '#E4F2EC',
-        role: 'Criador Solo & Engenheiro de Infraestrutura',
-        year: '2026',
-        myRole:
-            '<p>Criei um servidor próprio de atualização para todos os meus apps, um "backend de loja" estático na VPS (Caddy com HTTPS), sem Play Store e sem Firebase.</p><p><strong>Publicação:</strong> um único comando em <strong>Python</strong> (<code>publish.py android|tauri|desktop|feed</code>) lê a versão do APK com aapt2, escreve os manifestos JSON, guarda os arquivos de cada versão sem sobrescrever e sincroniza com a VPS.</p><p><strong>Android, Wear OS e TV:</strong> um módulo em <strong>Java puro</strong> (sem AndroidX) que se liga sozinho por ContentProvider, confere o feed ao abrir e de hora em hora e só instala se SHA-256, pacote e certificado baterem, com PackageInstaller silencioso quando o Android permite.</p><p><strong>Desktop:</strong> updater assinado do Tauri ou um helper em <strong>C</strong> (também gerado para Lua/LÖVE e Dart/Flutter) que troca o AppImage ou a pasta do app quando ele fecha. O mesmo feed manda avisos (push) com o app fechado, via JobScheduler.</p>',
-        description:
-            'Servidor próprio de atualização para todos os meus apps: Android, Wear OS, Android TV e desktop. WhatsCenter, KidTube, Ultratube, AI Wear, os ports de Wear OS, MemoryCard, Sonam e Project OTG conferem apps.gustavolara.pro ao abrir e de hora em hora, baixam, validam SHA-256, pacote e assinatura e se instalam sozinhos.',
-        technologies: ['Python', 'Android', 'C', 'Tauri', 'Lua', 'Dart', 'Docker'],
-        features: [
-            'Um comando de publicação: lê a versão do APK (aapt2), escreve os manifestos JSON e mantém um arquivo imutável por versão',
-            'Seguro por padrão: só instala se o SHA-256 bater e o APK tiver o mesmo pacote e a mesma chave de assinatura do app instalado',
-            'Silencioso quando o Android permite (PackageInstaller com USER_ACTION_NOT_REQUIRED, Android 12+/14+); senão, o aviso do sistema',
-            'Desktop sem framework: helper em C (e Lua/Dart) aplica a atualização depois que o app fecha, inclusive AppImage e builds 32-bit',
-            'Push sem Firebase: JobScheduler consulta um feed por app e mostra avisos com o app fechado, como os jogos novos do MemoryCard',
-            'Também distribui Ultratube (celular, relógio e desktop), Sonam (servidor Android e TV) e Project OTG (celular e relógio)'
-        ],
-        link: 'https://apps.gustavolara.pro/'
-    },
-    {
         id: 'homestream',
         name: 'HomeStream',
         openSource: true,
