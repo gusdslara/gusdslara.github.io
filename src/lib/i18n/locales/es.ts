@@ -89,6 +89,8 @@ export const es = {
             version: 'versión',
             noDownloadBadge: 'En desarrollo',
             otherDownloads: 'Otras plataformas',
+            appsHub: 'Actualizaciones desde mi propio servidor,',
+            appsHubHint: 'Al abrirse, la app comprueba si hay una versión nueva y pregunta antes de instalarla; cerrada, solo avisa con una notificación. La actualización solo se instala si el SHA-256, el paquete y la firma coinciden con la app instalada, sin Play Store y sin Firebase.',
             reinstallNote: '¿Tienes una versión anterior instalada? Desinstálala antes: la firma de los APK cambió.',
             downloadCompanion: 'App del celular (opcional)'
         },
@@ -397,18 +399,6 @@ export const es = {
                 'Tres formas de iniciar sesión: app del celular por Bluetooth, código QR en Wi-Fi o escribiendo en el reloj',
                 'Claves cifradas con AES-GCM en el Android Keystore, fuera de los respaldos',
                 'Tema negro AMOLED, desplazamiento con la corona y botón para hablar con un toque en la pantalla de inicio'
-            ]
-        },
-        'apps-hub': {
-            name: 'Apps Hub',
-            description: 'Servidor propio de actualizaciones para todas mis apps: Android, Wear OS, Android TV y escritorio. WhatsCenter, KidTube, Ultratube, AI Wear, los ports de Wear OS, MemoryCard, Sonam y Project OTG consultan apps.gustavolara.pro al abrirse y cada hora, descargan, verifican SHA-256, paquete y firma y se instalan solas.',
-            features: [
-                'Un solo comando de publicación: lee la versión del APK (aapt2), escribe los manifiestos JSON y guarda un archivo inmutable por versión',
-                'Seguro por diseño: solo instala si el SHA-256 coincide y el APK tiene el mismo paquete y la misma firma que la app instalada',
-                'Silencioso cuando Android lo permite (PackageInstaller con USER_ACTION_NOT_REQUIRED, Android 12+/14+); si no, el aviso del sistema',
-                'Escritorio sin framework: un helper en C (y Lua/Dart) aplica la actualización cuando la app se cierra, incluidos AppImage y builds de 32 bits',
-                'Push sin Firebase: JobScheduler consulta un feed por app y muestra avisos con la app cerrada, como los juegos nuevos de MemoryCard',
-                'También distribuye Ultratube (celular, reloj y escritorio), Sonam (servidor Android y TV) y Project OTG (celular y reloj)'
             ]
         },
         '10_my': {

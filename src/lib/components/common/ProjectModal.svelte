@@ -59,6 +59,11 @@
 	$: isGame =
 		(project.categories ?? (Array.isArray(project.category) ? project.category : [project.category])).includes('games');
 
+	// Apps downloaded from the hub carry its updater (gl-updater / Tauri updater).
+	const APPS_HUB = 'https://apps.gustavolara.pro/';
+	$: usesAppsHub = [project.apkUrl, project.companionApkUrl, ...(project.extraDownloads ?? []).map((d) => d.url)]
+		.some((url) => url?.startsWith(APPS_HUB));
+
 	// Carousel state
 	let currentSlide = 0;
 	let touchStartX = 0;
@@ -530,6 +535,17 @@
 					</div>
 				{/if}
 
+				{#if usesAppsHub}
+					<div class="mb-0 flex items-start gap-3 p-3 sm:p-3.5 rounded-xl bg-emerald-50 border border-emerald-200/80 text-xs sm:text-sm text-emerald-950 leading-relaxed">
+						<!-- lucide: refresh-cw -->
+						<svg class="w-5 h-5 mt-0.5 flex-shrink-0 text-emerald-600" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12a9 9 0 0 1 9-9 9.75 9.75 0 0 1 6.74 2.74L21 8" /><path d="M21 3v5h-5" /><path d="M21 12a9 9 0 0 1-9 9 9.75 9.75 0 0 1-6.74-2.74L3 16" /><path d="M8 16H3v5" /></svg>
+						<span>
+							<strong class="font-semibold">{$t('common.modal.appsHub')}
+								<a href={APPS_HUB} target="_blank" rel="noopener noreferrer" class="text-emerald-700 underline underline-offset-2 hover:text-emerald-600 focus-visible:outline-2 focus-visible:outline-emerald-600 rounded">apps.gustavolara.pro</a>.</strong>
+							{$t('common.modal.appsHubHint')}
+						</span>
+					</div>
+				{/if}
 
 				{#if project.noDownload}
 					<p class="mt-6 mb-0 flex items-start gap-2 text-xs sm:text-sm text-gray-700 bg-gray-50 border border-gray-200/80 rounded-xl px-3 py-2.5">

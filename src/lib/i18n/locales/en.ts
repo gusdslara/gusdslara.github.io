@@ -89,6 +89,8 @@ export const en = {
             version: 'version',
             noDownloadBadge: 'In development',
             otherDownloads: 'Other platforms',
+            appsHub: 'Updates from my own server,',
+            appsHubHint: 'When it opens, the app checks for a new version and asks before installing it; while it is closed, it only sends a notification. An update is installed only if its SHA-256, package and signature match the installed app, with no Play Store and no Firebase.',
             reinstallNote: 'Have an older version installed? Uninstall it first: the APK signature changed.',
             downloadCompanion: 'Phone app (optional)'
         },
@@ -397,18 +399,6 @@ export const en = {
                 'Three ways to log in: phone app over Bluetooth, QR code on Wi-Fi, or typing on the watch',
                 'Keys encrypted with AES-GCM in the Android Keystore and kept out of backups',
                 'True-black AMOLED theme, crown scrolling and a one-tap talk button on the home screen'
-            ]
-        },
-        'apps-hub': {
-            name: 'Apps Hub',
-            description: 'My own update server for every app I ship: Android, Wear OS, Android TV and desktop. WhatsCenter, KidTube, Ultratube, AI Wear, the Wear OS ports, MemoryCard, Sonam and Project OTG check apps.gustavolara.pro on start and about once an hour, download, verify SHA-256, package and signing key, and install themselves.',
-            features: [
-                'One publish command: reads the APK version (aapt2), writes the JSON manifests and keeps one immutable file per version',
-                'Safe by design: installs only if the SHA-256 matches and the APK has the same package and signing key as the installed app',
-                'Silent where Android allows it (PackageInstaller with USER_ACTION_NOT_REQUIRED, Android 12+/14+); otherwise the system prompt',
-                'Desktop without a framework: a C (and Lua/Dart) helper applies the update after the app exits, including AppImages and 32-bit builds',
-                'Push without Firebase: JobScheduler polls a per-app feed and shows notifications with the app closed, like new games in MemoryCard',
-                'Also ships Ultratube (phone, watch and desktop), Sonam (Android server and TV) and Project OTG (phone and watch)'
             ]
         },
         '10_my': {
