@@ -85,11 +85,8 @@ export const es = {
             downloadApk: 'Descargar APK (Wear OS)',
             downloadApkAndroid: 'Descargar APK (Android)',
             romNote: 'Bring your own ROM: ningún archivo trae datos ni código del juego. Usas tu propia copia, sin internet: el reloj muestra un código QR para enviarla por Wi-Fi (misma red o la red propia del reloj), o la app del celular la envía por Wi-Fi o Bluetooth. En el celular y en el escritorio, solo eliges el archivo.',
-            autoUpdate: 'Se actualiza solo desde',
-            autoUpdateHint: 'Al abrirse y cada hora la app consulta apps.gustavolara.pro, descarga la versión nueva y solo la instala si SHA-256, paquete y firma coinciden.',
             noDownload: 'En desarrollo, sin descarga. Los builds anteriores traían código recompilado del juego y se retiraron; la próxima versión recompila en tu propio dispositivo a partir de tu disco.',
             version: 'versión',
-            autoUpdateBadge: 'Se actualiza solo',
             noDownloadBadge: 'En desarrollo',
             otherDownloads: 'Otras plataformas',
             reinstallNote: '¿Tienes una versión anterior instalada? Desinstálala antes: la firma de los APK cambió.',
@@ -362,7 +359,7 @@ export const es = {
                 'Backend en Go (Fiber) en contenedores Docker con autenticación JWT y almacenamiento en la nube',
                 'Cliente multiplataforma ligero construido con Svelte 5, SvelteKit y Tauri v2 (Rust)',
                 'Novedades de la 0.1.6 (Android): página de Herramientas por consola, bóveda de claves/BIOS/firmware, requisitos de cada port mostrados antes de instalar y carpetas de guardado del port vinculadas al respaldo',
-                'En la 0.1.7: se actualiza solo desde apps.gustavolara.pro y recibe avisos de juegos nuevos con la app cerrada'
+                'En la 0.1.7: recibe avisos de juegos nuevos con la app cerrada'
             ]
         },
         'm0': {
@@ -380,7 +377,6 @@ export const es = {
             caption: 'Un segundo WhatsApp en Android con envíos anti-ban, automatizaciones y núcleo en Go, sin servidor',
             description: 'Un segundo WhatsApp en cualquier Android que hace envíos masivos a ritmo humano, programa mensajes y responde solo, sin servidor. Se conecta a tu cuenta como dispositivo vinculado, igual que WhatsApp Web, con un núcleo en Go dentro de la app. Reglas por palabra clave, bienvenida y ausencia responden y etiquetan contactos, como un ManyChat en el bolsillo.',
             features: [
-                'Se actualiza solo desde apps.gustavolara.pro, verificando SHA-256, paquete y firma antes de instalar',
                 'Envíos anti-ban: público de chats, etiquetas, grupos o lista pegada, spintax {Hola|Buenas} y {{primer_nombre}} con vista previa',
                 'Presets Seguro, Equilibrado y Rápido, límite de 24 h por campaña y por cuenta y pausa automática tras fallos',
                 'Automatización estilo ManyChat: palabra clave, exacta, regex, primer mensaje y fuera de horario, con retraso, escritura simulada y etiquetas',
@@ -395,7 +391,6 @@ export const es = {
             caption: 'Gemini, ChatGPT y Perplexity en el reloj, con llamadas de voz en tiempo real, imágenes, video e investigación profunda',
             description: 'Cliente nativo de Wear OS para Gemini, ChatGPT y Perplexity con interfaz propia para pantalla redonda. Toca el micrófono y habla, o abre una llamada de voz en tiempo real. Genera imágenes y videos de 6 segundos y envía investigaciones profundas que avisan cuando están listas. Las claves de API llegan desde el celular por Bluetooth, por código QR o escritas en el reloj.',
             features: [
-                'Se actualiza solo desde apps.gustavolara.pro, verificando SHA-256, paquete y firma antes de instalar',
                 'Llamadas de voz en tiempo real (Gemini Live y OpenAI Realtime) con orbe animado y transcripción en vivo',
                 'Chat por voz con detección de silencio, respuestas en markdown y fuentes que se abren en el celular',
                 'Creaciones: imágenes (Nano Banana, GPT Image), video (Gemini Omni) e investigación profunda con aviso al terminar',

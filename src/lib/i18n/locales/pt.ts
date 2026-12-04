@@ -85,11 +85,8 @@ export const pt = {
             downloadApk: 'Baixar APK (Wear OS)',
             downloadApkAndroid: 'Baixar APK (Android)',
             romNote: 'Bring your own ROM: nenhum arquivo traz dados ou código do jogo. Você usa a sua própria cópia, sem internet: o relógio mostra um QR Code para enviar pelo Wi-Fi (na mesma rede ou na rede do próprio relógio), ou o app do celular envia por Wi-Fi ou Bluetooth. No celular e no desktop, basta escolher o arquivo.',
-            autoUpdate: 'Se atualiza sozinho por',
-            autoUpdateHint: 'Ao abrir e de hora em hora o app confere apps.gustavolara.pro, baixa a versão nova e só instala se SHA-256, pacote e assinatura baterem.',
             noDownload: 'Em desenvolvimento, sem download. Os builds antigos traziam código recompilado do jogo e foram retirados; a próxima versão recompila no próprio aparelho a partir do seu disco.',
             version: 'versão',
-            autoUpdateBadge: 'Se atualiza sozinho',
             noDownloadBadge: 'Em desenvolvimento',
             otherDownloads: 'Outras plataformas',
             reinstallNote: 'Já instalou uma versão antiga? Desinstale-a antes: a assinatura dos APKs mudou.',
@@ -362,7 +359,7 @@ export const pt = {
                 'Backend em Go (Fiber) containerizado em Docker com autenticação JWT e armazenamento em nuvem',
                 'Cliente multiplataforma leve construído com Svelte 5, SvelteKit e Tauri v2 (Rust)',
                 'Novo na 0.1.6 (Android): página Ferramentas por console, cofre de chaves/BIOS/firmware, requisitos de cada port exibidos antes de instalar e pastas de save do port ligadas ao backup',
-                'Na 0.1.7: se atualiza sozinho por apps.gustavolara.pro e recebe avisos de jogos novos com o app fechado'
+                'Na 0.1.7: recebe avisos de jogos novos com o app fechado'
             ]
         },
         'm0': {
@@ -380,7 +377,6 @@ export const pt = {
             caption: "Um segundo WhatsApp no Android com disparos anti-ban, automações e núcleo Go, sem servidor",
             description: "Um segundo WhatsApp em qualquer Android que faz disparos em massa em ritmo humano, agenda mensagens e responde sozinho, sem servidor. Conecta à sua conta como dispositivo, igual ao WhatsApp Web, com um núcleo Go dentro do app. Regras por palavra-chave, boas-vindas e ausência respondem e etiquetam contatos, como um ManyChat no bolso.",
             features: [
-                "Se atualiza sozinho por apps.gustavolara.pro, conferindo SHA-256, pacote e assinatura antes de instalar",
                 "Disparos anti-ban: público de conversas, etiquetas, grupos ou lista colada, spintax {Oi|Olá} e {{primeiro_nome}} com prévia ao vivo",
                 "Presets Seguro, Equilibrado e Rápido, limite de 24 h por campanha e por conta e pausa automática após falhas",
                 "Automação estilo ManyChat: palavra-chave, exata, regex, primeira mensagem e fora do horário, com atraso, digitação e etiquetas",
@@ -395,7 +391,6 @@ export const pt = {
             caption: "Gemini, ChatGPT e Perplexity no relógio, com chamada de voz em tempo real, imagem, vídeo e pesquisa profunda",
             description: "Cliente nativo de Wear OS para Gemini, ChatGPT e Perplexity com interface própria para tela redonda. Toque no microfone e fale, ou abra uma chamada de voz em tempo real. Gera imagens e vídeos de 6 segundos e manda pesquisas profundas que avisam quando ficam prontas. As chaves de API entram pelo celular via Bluetooth, por QR Code ou digitadas no relógio.",
             features: [
-                "Se atualiza sozinho por apps.gustavolara.pro, conferindo SHA-256, pacote e assinatura antes de instalar",
                 "Chamada de voz em tempo real (Gemini Live e OpenAI Realtime) com orbe animado e transcrição ao vivo",
                 "Chat por voz com detecção de silêncio, respostas em markdown e fontes que abrem no celular",
                 "Criações: imagens (Nano Banana, GPT Image), vídeo (Gemini Omni) e pesquisa profunda com aviso ao terminar",
