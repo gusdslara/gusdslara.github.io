@@ -29,7 +29,7 @@
 - 📦 **Modular Architecture**: Highly organized component structure for scalability and maintainability.
 - 🌍 **Internationalization (i18n)**: Ready for multi-language support (PT-BR / EN / ES).
 - 🏗️ **SSG (Static Site Generation)**: Pre-rendered pages for maximum speed and SEO.
-- 🏗️ **CI/CD Ready**: Configured for seamless deployment via GitHub Pages using GitHub Actions.
+- 🏗️ **Self-hosted**: Served from my own VPS (Caddy with automatic HTTPS) at [gustavolara.pro](https://gustavolara.pro).
 - 🤖 **AI & SEO Optimized**: Advanced Open Graph, Twitter Cards, GEO tags for regional targeting (Brazil), and rich JSON-LD schema for accurate indexing by Google's AI Overviews and ChatGPT Web Search.
 
 ---
@@ -58,14 +58,13 @@
 
 ### Prerequisites
 
-- [Node.js](https://nodejs.org/) (v18 or higher)
 - [Bun](https://bun.sh/)
 
 ### Installation
 
 1. Clone the repository:
    ```bash
-   git clone https://github.com/gusdslara/gustavodslara.github.io.git
+   git clone https://github.com/gusdslara/gusdslara.github.io.git
    ```
 2. Install dependencies:
    ```bash
@@ -85,7 +84,7 @@ Compile the project for production:
 ```bash
 bun run build
 ```
-The static assets will be generated in the `/docs` directory, ready for deployment.
+The static site is generated in the `/docs` directory, which is what goes to the VPS.
 
 ### Serving locally with devctl
 
@@ -103,17 +102,28 @@ Note: the `tropicaliacraft-launcher.apk` file is gitignored (larger than GitHub'
 
 ---
 
-## 🛠️ GitHub Pages Deployment
+## 🛠️ Deployment (VPS)
 
-This project is configured to deploy automatically to GitHub Pages via **GitHub Actions**.
+The site is **not** served by GitHub Pages, despite the repository name. [gustavolara.pro](https://gustavolara.pro) and `www.gustavolara.pro` point to my VPS, where Caddy serves `/var/www/gustavolara.pro` with automatic HTTPS. Content-hashed chunks in `/_app/immutable/` are cached forever; everything else revalidates on each load.
 
-### Deployment Workflow:
-1. **Trigger**: Push to the `main` branch.
-2. **Build**: Runs `bun run build` using SvelteKit's `@sveltejs/adapter-static`.
-3. **Output**: Generates static files into the `/docs` folder.
-4. **Deploy**: GitHub Pages is configured to serve content from the `/docs` folder.
+Publishing is manual, with the `deployer` CLI (`~/dev/tools/vps-deployer`):
 
-You can monitor the deployment status in the **Actions** tab of this repository.
+```bash
+bun run build                                        # writes /docs
+git add -A && git commit && git push                 # docs/ is versioned with the source
+deployer upload docs/ /var/www/gustavolara.pro/      # incremental rsync, no --delete
+```
+
+Do **not** use `deployer deploy static` or `--delete` here: the VPS keeps files that are not in `/docs` (old APKs in `assets/downloads`, `musicas/`, `wasm/`, `exported-models/`, `tropicaliacraft-launcher.apk`) and a mirrored delete would remove them.
+
+To check that the new build is live, compare the entry hash:
+
+```bash
+ls docs/_app/immutable/entry/
+curl -s https://gustavolara.pro/ | grep -o '_app/immutable/entry/start[^"]*'
+```
+
+If `deployer` reports that the SSH key is not loaded, run `deployer unlock` (it opens a KDE window for the key's passphrase).
 
 ---
 
