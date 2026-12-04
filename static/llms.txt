@@ -19,12 +19,16 @@ Languages: Portuguese (native), English, Spanish. Education: Technology degree i
 - [myQIMA: Certificações Internacionais & Gestão com IA](https://www.qima.com.br/food/myqima-food-safety-certification-platform)
 - Sucesso360: Plataforma de CRM & Pós-Vendas
 
+## Platforms (products)
+
+- [Unrender Games](https://games.unrender.pro): game studio focused on VR games and immersive experiences
+- [WhatsCenter](https://gustavolara.pro/?project=whatscenter#platforms): a second WhatsApp on Android for sales and support, with anti-ban bulk campaigns, ManyChat-style automations, scheduling and a Go core, no server. Closed source, coming soon to Google Play (paid)
+
 ## Own projects (games, apps, Wear OS ports)
 
 - [Meu Tempero! — Cuiabá](https://meutempero.gustavolara.pro/)
 - [Deadly BiteZ (Bitez)](https://bitez.gustavolara.pro/)
 - [Tropicalia Launcher](https://tropicaliacraft.gustavolara.pro/downloads)
-- [WhatsCenter](https://github.com/gusdslara/whatscenter): a second WhatsApp on Android with anti-ban bulk campaigns, ManyChat-style automations and a Go core, no server
 - [AI Wear](https://github.com/gusdslara/wearos-ai-tool): Gemini, ChatGPT and Perplexity on Wear OS, with real-time voice calls, images, video and deep research
 - [KidTube](https://github.com/gusdslara/kidtube): kid-safe video app for Android TV, Fire TV and phones where parents pick every video
 - [apps.gustavolara.pro](https://apps.gustavolara.pro/): self-hosted update server; every app above updates itself from it (SHA-256, package and signing key checked before installing), no Play Store or Firebase

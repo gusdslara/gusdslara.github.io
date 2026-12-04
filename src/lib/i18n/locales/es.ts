@@ -57,7 +57,9 @@ export const es = {
         },
         platforms: {
             unrenderDesc: 'Estudio de juegos especializado en juegos VR y experiencias inmersivas de realidad virtual. Creando entretenimiento de realidad virtual de nueva generación.',
-            unrenderBtn: 'NUESTROS PROYECTOS'
+            unrenderBtn: 'NUESTROS PROYECTOS',
+            whatscenterDesc: 'Un segundo WhatsApp en Android para vender y atender: envíos masivos a ritmo humano, automatizaciones estilo ManyChat, programación y etiquetas, sin servidor. Todo corre en el celular, con un núcleo en Go dentro de la app.',
+            whatscenterBtn: 'CONOCER LA APP'
         },
         contact: {
             title: '¿Buscas al Arquitecto de Software?',
@@ -91,6 +93,7 @@ export const es = {
             otherDownloads: 'Otras plataformas',
             appsHub: 'Actualizaciones desde mi propio servidor,',
             appsHubHint: 'Al abrirse, la app comprueba si hay una versión nueva y pregunta antes de instalarla; cerrada, solo avisa con una notificación. La actualización solo se instala si el SHA-256, el paquete y la firma coinciden con la app instalada, sin Play Store y sin Firebase.',
+            playStoreSoon: 'Próximamente en Google Play',
             reinstallNote: '¿Tienes una versión anterior instalada? Desinstálala antes: la firma de los APK cambió.',
             downloadCompanion: 'App del celular (opcional)'
         },

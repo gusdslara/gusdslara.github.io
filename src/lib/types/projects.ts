@@ -57,6 +57,8 @@ export interface MyApp {
     companionApkVersion?: string;
     /** Other builds (desktop, TV, external release pages). */
     extraDownloads?: ExtraDownload[];
+    /** Sold on Google Play, listing not live yet: the modal says "coming soon" instead of a download. */
+    playStoreSoon?: boolean;
     /** No public build right now (e.g. MGS: in development, no download). */
     noDownload?: boolean;
     isWearOS?: boolean;
