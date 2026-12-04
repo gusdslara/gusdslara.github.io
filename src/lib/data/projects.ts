@@ -272,7 +272,9 @@ export const myApps: MyApp[] = [
         ],
         background: '#FFF2EB',
         link: 'https://tropicaliacraft.gustavolara.pro/downloads',
-        apkUrl: '/assets/downloads/tropicaliacraft-launcher.apk',
+        apkUrl: 'https://apps.gustavolara.pro/v1/tropicalia-launcher/latest-android.apk',
+        apkVersion: '0.1.4',
+        apkSize: '124.5 MB',
         githubUrl: 'https://github.com/gusdslara/tropicaliacraft-launcher',
         additionalImages: [
             '/assets/img/apps/tropicalia-launcher-desktop-home.webp',
@@ -301,7 +303,6 @@ export const myApps: MyApp[] = [
             'Um segundo WhatsApp em qualquer Android que faz disparos em massa em ritmo humano, agenda mensagens e responde sozinho, sem servidor. Conecta à sua conta como dispositivo, igual ao WhatsApp Web, com um núcleo Go dentro do app. Regras por palavra-chave, boas-vindas e ausência respondem e etiquetam contatos, como um ManyChat no bolso.',
         technologies: ['Kotlin', 'Jetpack Compose', 'Go', 'Android', 'SQLite'],
         features: [
-            'Se atualiza sozinho por apps.gustavolara.pro, conferindo SHA-256, pacote e assinatura antes de instalar',
             'Disparos anti-ban: público de conversas, etiquetas, grupos ou lista colada, spintax {Oi|Olá} e {{primeiro_nome}} com prévia ao vivo',
             'Presets Seguro, Equilibrado e Rápido, limite de 24 h por campanha e por conta e pausa automática após falhas',
             'Automação estilo ManyChat: palavra-chave, exata, regex, primeira mensagem e fora do horário, com atraso, digitação e etiquetas',
@@ -313,10 +314,9 @@ export const myApps: MyApp[] = [
         background: '#E6F7F2',
         githubUrl: 'https://github.com/gusdslara/whatscenter',
         // v2.1.0 (portfolio/builds/whatscenter). SHA-256 1981b351…03ee
-        apkUrl: '/assets/downloads/whatscenter-2.1.0.apk',
-        apkSize: '35.3 MB',
-        apkVersion: '2.1.0',
-        autoUpdate: true,
+        apkUrl: 'https://apps.gustavolara.pro/v1/whatscenter/latest-android.apk',
+        apkSize: '44.4 MB',
+        apkVersion: '3.3.1',
         additionalImages: [
             '/assets/img/apps/whatscenter-mobile-disparos.webp',
             '/assets/img/apps/whatscenter-mobile-novo-disparo.webp',
@@ -347,7 +347,6 @@ export const myApps: MyApp[] = [
             'Cliente nativo de Wear OS para Gemini, ChatGPT e Perplexity com interface própria para tela redonda. Toque no microfone e fale, ou abra uma chamada de voz em tempo real. Gera imagens e vídeos de 6 segundos e manda pesquisas profundas que avisam quando ficam prontas. As chaves de API entram pelo celular via Bluetooth, por QR Code ou digitadas no relógio.',
         technologies: ['Kotlin', 'Jetpack Compose', 'Android', 'Wear OS'],
         features: [
-            'Se atualiza sozinho por apps.gustavolara.pro, conferindo SHA-256, pacote e assinatura antes de instalar',
             'Chamada de voz em tempo real (Gemini Live e OpenAI Realtime) com orbe animado e transcrição ao vivo',
             'Chat por voz com detecção de silêncio, respostas em markdown e fontes que abrem no celular',
             'Criações: imagens (Nano Banana, GPT Image), vídeo (Gemini Omni) e pesquisa profunda com aviso ao terminar',
@@ -358,13 +357,12 @@ export const myApps: MyApp[] = [
         background: '#E8F7F1',
         githubUrl: 'https://github.com/gusdslara/wearos-ai-tool',
         // v2.1 (portfolio/builds/wearai). SHA-256 relógio b32599ea…9fbe, celular d1a8902e…c474
-        apkUrl: '/assets/downloads/ai-wear-watch-2.1.apk',
+        apkUrl: 'https://apps.gustavolara.pro/v1/wearos-ai-tool-wear/latest-wearos.apk',
         apkSize: '3.2 MB',
-        apkVersion: '2.1',
-        companionApkUrl: '/assets/downloads/ai-wear-companion-2.1.apk',
-        companionApkSize: '1.8 MB',
-        companionApkVersion: '2.1',
-        autoUpdate: true,
+        apkVersion: '2.1.1',
+        companionApkUrl: 'https://apps.gustavolara.pro/v1/wearos-ai-tool/latest-android.apk',
+        companionApkSize: '1.9 MB',
+        companionApkVersion: '2.1.1',
         wearosImages: [
             '/assets/img/apps/wearos/wearai-01-home.webp',
             '/assets/img/apps/wearos/wearai-09-live-call-speaking.webp',
@@ -412,10 +410,9 @@ export const myApps: MyApp[] = [
         background: '#E6F6FD',
         githubUrl: 'https://github.com/gusdslara/kidtube',
         // APK 2.2.1 universal, o mesmo da release v2.2.1 (portfolio/builds/kidtube). SHA-256 6a7c0199…a37b
-        apkUrl: '/assets/downloads/kidtube-2.2.1.apk',
-        apkSize: '4.2 MB',
-        apkVersion: '2.2.1',
-        autoUpdate: true,
+        apkUrl: 'https://apps.gustavolara.pro/v1/kidtube/latest-android.apk',
+        apkSize: '4.3 MB',
+        apkVersion: '2.2.2',
         additionalImages: [
             '/assets/img/apps/kidtube-tv-inicio.webp',
             '/assets/img/apps/kidtube-tv-configurar-celular.webp'
@@ -454,13 +451,12 @@ export const myApps: MyApp[] = [
         background: '#FFF2EB',
         githubUrl: 'https://github.com/gusdslara/ctr-wearos',
         // v0.1.0-beta.7.4 (portfolio/builds/ctr), bring your own ROM. SHA-256 relógio 7b5c482e…5854, celular 0b15b179…2093
-        apkUrl: '/assets/downloads/ctr-wearos.apk',
-        apkSize: '9.2 MB',
-        apkVersion: '0.1.0-beta.7.4',
-        companionApkUrl: '/assets/downloads/ctr-wearos-celular.apk',
+        apkUrl: 'https://apps.gustavolara.pro/v1/ctr-wearos-wear/latest-wearos.apk',
+        apkSize: '9.3 MB',
+        apkVersion: '0.1.0-beta.7.5',
+        companionApkUrl: 'https://apps.gustavolara.pro/v1/ctr-wearos-companion/latest-android.apk',
         companionApkSize: '1.5 MB',
-        companionApkVersion: '0.1.0-beta.7.4',
-        autoUpdate: true,
+        companionApkVersion: '0.1.0-beta.7.5',
         wearosImages: [
             '/assets/img/apps/wearos/ctr-round-controls.png',
             '/assets/img/apps/wearos/ctr-round-cove.png',
@@ -509,13 +505,12 @@ export const myApps: MyApp[] = [
         background: '#E8F8EE',
         githubUrl: 'https://github.com/gusdslara/smw-wearos',
         // v1.0.4 (portfolio/builds/smw), bring your own ROM. SHA-256 relógio 51911949…ed7d, celular 5cddef3b…db6a
-        apkUrl: '/assets/downloads/smw-wearos.apk',
+        apkUrl: 'https://apps.gustavolara.pro/v1/smw-wearos-wear/latest-wearos.apk',
         apkSize: '19.9 MB',
-        apkVersion: '1.0.4',
-        companionApkUrl: '/assets/downloads/smw-wearos-celular.apk',
-        companionApkSize: '1.4 MB',
-        companionApkVersion: '1.0.4',
-        autoUpdate: true,
+        apkVersion: '1.0.5',
+        companionApkUrl: 'https://apps.gustavolara.pro/v1/smw-wearos/latest-android.apk',
+        companionApkSize: '1.5 MB',
+        companionApkVersion: '1.0.5',
         wearosImages: [
             '/assets/img/apps/wearos/smw-round-controls.png',
             '/assets/img/apps/wearos/smw-round-1.png',
@@ -561,13 +556,12 @@ export const myApps: MyApp[] = [
         background: '#FFF0F0',
         githubUrl: 'https://github.com/gusdslara/gen1recomp-wearos',
         // v1.0.2 (portfolio/builds/firered), bring your own ROM. SHA-256 relógio 03da558c…863d, celular 12076d8e…54ff
-        apkUrl: '/assets/downloads/firered-wearos.apk',
+        apkUrl: 'https://apps.gustavolara.pro/v1/gen1recomp-wearos-wear/latest-wearos.apk',
         apkSize: '35.3 MB',
-        apkVersion: '1.0.2',
-        companionApkUrl: '/assets/downloads/firered-wearos-celular.apk',
+        apkVersion: '1.0.3',
+        companionApkUrl: 'https://apps.gustavolara.pro/v1/gen1recomp-wearos-companion/latest-android.apk',
         companionApkSize: '1.5 MB',
-        companionApkVersion: '1.0.2',
-        autoUpdate: true,
+        companionApkVersion: '1.0.3',
         wearosImages: [
             '/assets/img/apps/wearos/pkmn-round-controls.png',
             '/assets/img/apps/wearos/pkmn-round-pokecenter.png',
@@ -605,13 +599,12 @@ export const myApps: MyApp[] = [
         githubUrl: 'https://github.com/gusdslara/mgsone-recomp-wearos',
         // v0.2.0 (portfolio/builds/mgs), bring your own ROM: recompila no relógio com TinyCC a partir do disco do usuário.
         // SHA-256 relógio 6a33cd64…7cde, celular d08ac390…7348. Os APKs v0.1.x (traziam a tradução do jogo) não voltam.
-        apkUrl: '/assets/downloads/mgs-wearos.apk',
-        apkSize: '14.9 MB',
-        apkVersion: '0.2.0',
-        companionApkUrl: '/assets/downloads/mgs-wearos-celular.apk',
+        apkUrl: 'https://apps.gustavolara.pro/v1/mgsone-wearos-wear/latest-wearos.apk',
+        apkSize: '15.0 MB',
+        apkVersion: '0.2.1',
+        companionApkUrl: 'https://apps.gustavolara.pro/v1/mgsone-wearos-companion/latest-android.apk',
         companionApkSize: '1.5 MB',
-        companionApkVersion: '0.2.0',
-        autoUpdate: true,
+        companionApkVersion: '0.2.1',
         wearosImages: [
             '/assets/img/apps/wearos/mgs-round-controls.png',
             '/assets/img/apps/wearos/mgs-round-circular.png',
@@ -648,13 +641,12 @@ export const myApps: MyApp[] = [
         ],
         background: '#FBF4E4',
         // v3.1-wear.4 (portfolio/builds/ffta), bring your own ROM. SHA-256 relógio fca52dae…07b3, celular 2a8ad473…42e2
-        apkUrl: '/assets/downloads/ffta-wearos.apk',
+        apkUrl: 'https://apps.gustavolara.pro/v1/fftarecomp-wearos-wear/latest-wearos.apk',
         apkSize: '9.6 MB',
-        apkVersion: '3.1-wear.4',
-        companionApkUrl: '/assets/downloads/ffta-wearos-celular.apk',
+        apkVersion: '3.1-wear.5',
+        companionApkUrl: 'https://apps.gustavolara.pro/v1/fftarecomp-wearos-companion/latest-android.apk',
         companionApkSize: '1.5 MB',
-        companionApkVersion: '3.1-wear.4',
-        autoUpdate: true,
+        companionApkVersion: '3.1-wear.5',
         wearosImages: [
             '/assets/img/apps/wearos/ffta-wear-05-story.webp',
             '/assets/img/apps/wearos/ffta-wear-07-battle-move.webp',
@@ -690,13 +682,12 @@ export const myApps: MyApp[] = [
         ],
         background: '#EEF8E6',
         // v1.0.3 (portfolio/builds/smbjr), bring your own ROM. SHA-256 relógio 695a3a51…7def, celular 3070e018…7e94
-        apkUrl: '/assets/downloads/smbjr-wearos.apk',
-        apkSize: '5.5 MB',
-        apkVersion: '1.0.3',
-        companionApkUrl: '/assets/downloads/smbjr-wearos-celular.apk',
+        apkUrl: 'https://apps.gustavolara.pro/v1/supermonkeyballjr-recomp/latest-wearos.apk',
+        apkSize: '5.7 MB',
+        apkVersion: '1.0.4',
+        companionApkUrl: 'https://apps.gustavolara.pro/v1/supermonkeyballjr-recomp-companion/latest-android.apk',
         companionApkSize: '1.6 MB',
-        companionApkVersion: '1.0.3',
-        autoUpdate: true,
+        companionApkVersion: '1.0.4',
         wearosImages: [
             '/assets/img/apps/wearos/smbjr-wear-02-title.webp',
             '/assets/img/apps/wearos/smbjr-wear-12-rolling.webp',
@@ -764,17 +755,16 @@ export const moreProjects: ProjectData[] = [
             'Backend em Go (Fiber) containerizado em Docker com autenticação JWT e armazenamento em nuvem',
             'Cliente multiplataforma leve construído com Svelte 5, SvelteKit e Tauri v2 (Rust)',
             'Novo na 0.1.6 (Android): página Ferramentas por console, cofre de chaves/BIOS/firmware, requisitos de cada port exibidos antes de instalar e pastas de save do port ligadas ao backup',
-            'Na 0.1.7: se atualiza sozinho por apps.gustavolara.pro e recebe avisos de jogos novos com o app fechado'
+            'Na 0.1.7: recebe avisos de jogos novos com o app fechado'
         ],
         githubUrl: 'https://github.com/gustavodslara/svelte-memorycarddigital-landingpage',
         link: 'https://memorycard.cloud/',
         // v0.1.7 (portfolio/builds/memorycard). SHA-256 APK cad138d3…87de; Windows 0caf27d7…bccf; Linux 8a5d505e…fb04
-        apkUrl: '/assets/downloads/memorycard-0.1.7-android.apk',
-        apkSize: '77.1 MB',
-        apkVersion: '0.1.7',
-        autoUpdate: true,
+        apkUrl: 'https://apps.gustavolara.pro/v1/memorycard/latest-android.apk',
+        apkSize: '77.2 MB',
+        apkVersion: '0.1.8',
         extraDownloads: [
-            { label: 'Windows · Linux (release v0.1.7)', url: 'https://github.com/gusdslara/memorycardcloud-launcher/releases/tag/v0.1.7', kind: 'monitor' }
+            { label: 'Windows · Linux (release v0.1.8)', url: 'https://github.com/gusdslara/memorycardcloud-launcher/releases/tag/v0.1.8', kind: 'monitor' }
         ]
     },
     {

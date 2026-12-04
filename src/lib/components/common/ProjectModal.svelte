@@ -22,7 +22,6 @@
 		companionApkSize?: string;
 		apkVersion?: string;
 		companionApkVersion?: string;
-		autoUpdate?: boolean;
 		extraDownloads?: { label: string; url: string; size?: string; kind?: string }[];
 		noDownload?: boolean;
 		categories?: string[];
@@ -531,17 +530,6 @@
 					</div>
 				{/if}
 
-				{#if project.autoUpdate}
-					<div class="mt-6 mb-0 flex items-start gap-2.5 text-xs sm:text-sm text-emerald-900 bg-emerald-50 border border-emerald-200/80 rounded-xl px-3 py-2.5">
-						<!-- lucide: refresh-cw -->
-						<svg class="w-4 h-4 mt-0.5 flex-shrink-0 text-emerald-600" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12a9 9 0 0 1 9-9 9.75 9.75 0 0 1 6.74 2.74L21 8" /><path d="M21 3v5h-5" /><path d="M21 12a9 9 0 0 1-9 9 9.75 9.75 0 0 1-6.74-2.74L3 16" /><path d="M8 16H3v5" /></svg>
-						<span>
-							<strong class="font-semibold">{$t('common.modal.autoUpdate')}
-								<a href="https://apps.gustavolara.pro/" target="_blank" rel="noopener noreferrer" class="text-emerald-700 underline underline-offset-2 hover:text-emerald-600 focus-visible:outline-2 focus-visible:outline-emerald-600 rounded">apps.gustavolara.pro</a></strong>.
-							{$t('common.modal.autoUpdateHint')}
-						</span>
-					</div>
-				{/if}
 
 				{#if project.noDownload}
 					<p class="mt-6 mb-0 flex items-start gap-2 text-xs sm:text-sm text-gray-700 bg-gray-50 border border-gray-200/80 rounded-xl px-3 py-2.5">

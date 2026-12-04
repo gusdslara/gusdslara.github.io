@@ -85,11 +85,8 @@ export const en = {
             downloadApk: 'Download APK (Wear OS)',
             downloadApkAndroid: 'Download APK (Android)',
             romNote: 'Bring your own ROM: no file ships any game data or code. You use your own copy, no internet needed: the watch shows a QR code to send it over Wi-Fi (same network or the watch\'s own network), or the phone app sends it over Wi-Fi or Bluetooth. On phone and desktop you just pick the file.',
-            autoUpdate: 'Updates itself from',
-            autoUpdateHint: 'On start and about once an hour the app checks apps.gustavolara.pro, downloads the new build and installs it only if SHA-256, package and signing key match.',
             noDownload: 'In development, no download. The old builds shipped recompiled game code and were withdrawn; the next version recompiles on your own device from your disc.',
             version: 'version',
-            autoUpdateBadge: 'Updates itself',
             noDownloadBadge: 'In development',
             otherDownloads: 'Other platforms',
             reinstallNote: 'Have an older version installed? Uninstall it first: the APK signature changed.',
@@ -362,7 +359,7 @@ export const en = {
                 'Containerized Go (Fiber) backend with Docker, JWT authentication, and cloud storage',
                 'Lightweight cross-platform client built with Svelte 5, SvelteKit, and Tauri v2 (Rust)',
                 'New in 0.1.6 (Android): per-console Tools page, keys/BIOS/firmware vault, each port\'s requirements shown before install, and port save folders linked to backup',
-                'In 0.1.7: updates itself from apps.gustavolara.pro and gets new-game notifications with the app closed'
+                'In 0.1.7: gets new-game notifications with the app closed'
             ]
         },
         'm0': {
@@ -380,7 +377,6 @@ export const en = {
             caption: 'A second WhatsApp on Android with anti-ban campaigns, automations and a Go core, no server',
             description: 'A second WhatsApp on any Android phone that sends bulk campaigns at a human pace, schedules messages and answers customers on its own, with no server. It links to your account as a companion device, like WhatsApp Web, and runs a Go WhatsApp core inside the app. Keyword, welcome and away rules reply and tag contacts, like a ManyChat in your pocket.',
             features: [
-                'Updates itself from apps.gustavolara.pro, checking SHA-256, package and signing key before installing',
                 'Anti-ban campaigns: audience from chats, tags, group members or a pasted list, spintax {Hi|Hello} and {{first_name}} with live preview',
                 'Safe, Balanced and Fast presets, 24 h limits per campaign and per account, and automatic pause after repeated failures',
                 'ManyChat-style automation: keyword, exact, regex, first-message and out-of-hours triggers with delay, simulated typing and tags',
@@ -395,7 +391,6 @@ export const en = {
             caption: 'Gemini, ChatGPT and Perplexity on the watch, with real-time voice calls, images, video and deep research',
             description: 'A native Wear OS client for Gemini, ChatGPT and Perplexity with its own UI for the round screen. Tap the mic and speak, or start a real-time voice call. Generate images and 6-second videos, or send off a deep-research report that pings you when it is ready. API keys come from the phone over Bluetooth, from a QR code, or typed on the watch.',
             features: [
-                'Updates itself from apps.gustavolara.pro, checking SHA-256, package and signing key before installing',
                 'Real-time voice calls (Gemini Live and OpenAI Realtime) with an animated orb and live transcript',
                 'Voice chat with silence detection, markdown answers and sources that open on the phone',
                 'Creations: images (Nano Banana, GPT Image), video (Gemini Omni) and deep research that notifies when done',

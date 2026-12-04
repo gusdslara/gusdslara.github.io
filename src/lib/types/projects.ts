@@ -55,8 +55,6 @@ export interface MyApp {
     /** Version shown next to the download buttons (from portfolio/builds/<app>/README.md). */
     apkVersion?: string;
     companionApkVersion?: string;
-    /** The installed app updates itself from apps.gustavolara.pro. */
-    autoUpdate?: boolean;
     /** Other builds (desktop, TV, external release pages). */
     extraDownloads?: ExtraDownload[];
     /** No public build right now (e.g. MGS: in development, no download). */
@@ -109,8 +107,6 @@ export interface ProjectData {
     /** Version shown next to the download buttons (from portfolio/builds/<app>/README.md). */
     apkVersion?: string;
     companionApkVersion?: string;
-    /** The installed app updates itself from apps.gustavolara.pro. */
-    autoUpdate?: boolean;
     /** Other builds (desktop, TV, external release pages). */
     extraDownloads?: ExtraDownload[];
     /** No public build right now (e.g. MGS: in development, no download). */
