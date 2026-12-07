@@ -1,4 +1,5 @@
 <script lang="ts">
+	import CustomSelect from './CustomSelect.svelte';
 	import { onMount, onDestroy } from 'svelte';
 	import { t } from '$lib/i18n';
 	import * as THREE from 'three';
@@ -687,14 +688,13 @@
 		}
 	}
 
-	function handleAnimationSelect(e: Event) {
-		const select = e.target as HTMLSelectElement;
-		if (!select || !select.value) return;
+	function handleAnimationSelect(value: string) {
+		if (!value) return;
 
 		if (isHouseOrFurniture) {
-			setBuildingMode(select.value as 'cycle' | 'open' | 'closed');
+			setBuildingMode(value as 'cycle' | 'open' | 'closed');
 		} else {
-			playAnimation(select.value);
+			playAnimation(value);
 			startAnimationCycle(ANIMATION_DURATION_MS);
 		}
 	}
@@ -827,6 +827,7 @@
 </script>
 
 <div
+	data-select-boundary
 	class="relative w-full h-[350px] sm:h-[420px] md:h-[480px] rounded-2xl overflow-hidden select-none bg-transparent"
 	bind:this={container}
 	role="region"
@@ -890,24 +891,29 @@
 			<!-- Variants select (interactive) -->
 			{#if modelVariants && modelVariants.length > 1}
 				<div class="flex items-center gap-1 sm:gap-1.5 p-1 bg-black/75 backdrop-blur-md rounded-xl border border-white/10 shadow-lg pointer-events-auto min-w-0 max-w-full">
-					<div class="w-7 h-7 flex items-center justify-center rounded-lg bg-white/10 text-amber-400 flex-shrink-0">
-						<span class="text-xs">
-							{#if modelCategory === 'zombies'}🧟{:else if modelCategory === 'survivors'}🏃{:else if modelCategory === 'safehouse'}🏠{:else}📦{/if}
-						</span>
+					<div class="w-7 h-7 sm:w-8 sm:h-8 flex items-center justify-center rounded-lg bg-white/10 text-amber-400 flex-shrink-0" aria-hidden="true">
+						{#if modelCategory === 'zombies'}
+							<!-- lucide: skull -->
+							<svg class="w-3.5 h-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m12.5 17-.5-1-.5 1h1z" /><path d="M15 22a1 1 0 0 0 1-1v-1a2 2 0 0 0 1.56-3.25 8 8 0 1 0-11.12 0A2 2 0 0 0 8 20v1a1 1 0 0 0 1 1z" /><circle cx="15" cy="12" r="1" /><circle cx="9" cy="12" r="1" /></svg>
+						{:else if modelCategory === 'survivors'}
+							<!-- lucide: user -->
+							<svg class="w-3.5 h-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2" /><circle cx="12" cy="7" r="4" /></svg>
+						{:else if modelCategory === 'safehouse'}
+							<!-- lucide: house -->
+							<svg class="w-3.5 h-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 21v-8a1 1 0 0 0-1-1h-4a1 1 0 0 0-1 1v8" /><path d="M3 10a2 2 0 0 1 .709-1.528l7-5.999a2 2 0 0 1 2.582 0l7 5.999A2 2 0 0 1 21 10v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z" /></svg>
+						{:else}
+							<!-- lucide: box -->
+							<svg class="w-3.5 h-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16Z" /><path d="m3.3 7 8.7 5 8.7-5" /><path d="M12 22V12" /></svg>
+						{/if}
 					</div>
-					<span class="text-[10px] uppercase tracking-wider text-amber-400/90 font-bold pl-1 hidden sm:inline">
-						{$t('common.model3d.variantLabel')}:
-					</span>
-					<select
+					<CustomSelect
+						variant="dark"
+						inlineLabel={$t('common.model3d.variantLabel')}
 						value={activeModelPath}
-						on:change={(e) => switchVariant(e.currentTarget.value)}
-						class="bg-transparent text-white text-xs font-semibold py-1 px-1 sm:px-2 border-0 outline-none cursor-pointer focus:ring-0 max-w-[140px] xs:max-w-[180px] sm:max-w-[240px] truncate"
-						title={$t('common.model3d.variantLabel')}
-					>
-						{#each modelVariants as v}
-							<option value={v.path} class="bg-gray-900 text-white font-normal">{getVariantLabel(v)}</option>
-						{/each}
-					</select>
+						options={modelVariants.map((v) => ({ value: v.path, label: getVariantLabel(v) }))}
+						onChange={(val) => switchVariant(val)}
+						maxLabelWidth="clamp(6rem, 30vw, 14rem)"
+					/>
 				</div>
 			{:else}
 				<div class="bg-black/60 backdrop-blur-md rounded-lg px-2 sm:px-2.5 py-1 text-[11px] text-gray-300 font-medium shadow-sm border border-white/10 pointer-events-auto">
@@ -948,20 +954,18 @@
 						{/if}
 					</button>
 
-					<span class="text-[10px] uppercase tracking-wider text-amber-400/90 font-bold pl-1 hidden sm:inline">
-						{$t('common.model3d.modeLabel')}:
-					</span>
-
-					<select
+					<CustomSelect
+						variant="dark"
+						inlineLabel={$t('common.model3d.modeLabel')}
 						value={buildingCycleMode}
-						on:change={handleAnimationSelect}
-						class="bg-transparent text-white text-xs font-medium py-1 px-1 sm:px-2 border-0 outline-none cursor-pointer focus:ring-0 max-w-[140px] xs:max-w-[180px] sm:max-w-[220px] truncate"
-						title={$t('common.model3d.modeLabel')}
-					>
-						<option value="cycle" class="bg-gray-900 text-white">🔄 {$t('common.model3d.buildingModes.cycle')}</option>
-						<option value="open" class="bg-gray-900 text-white">🚪 {$t('common.model3d.buildingModes.open')}</option>
-						<option value="closed" class="bg-gray-900 text-white">🏠 {$t('common.model3d.buildingModes.closed')}</option>
-					</select>
+						options={[
+							{ value: 'cycle', label: $t('common.model3d.buildingModes.cycle') },
+							{ value: 'open', label: $t('common.model3d.buildingModes.open') },
+							{ value: 'closed', label: $t('common.model3d.buildingModes.closed') }
+						]}
+						onChange={handleAnimationSelect}
+						maxLabelWidth="clamp(6rem, 30vw, 13rem)"
+					/>
 				</div>
 			{:else if availableAnimations.length > 0}
 				<div class="flex items-center gap-1 sm:gap-1.5 p-1 bg-black/75 backdrop-blur-md rounded-xl border border-white/10 shadow-lg pointer-events-auto min-w-0">
@@ -983,20 +987,14 @@
 						{/if}
 					</button>
 
-					<span class="text-[10px] uppercase tracking-wider text-amber-400/90 font-bold pl-1 hidden sm:inline">
-						{$t('common.model3d.animationLabel')}:
-					</span>
-
-					<select
+					<CustomSelect
+						variant="dark"
+						inlineLabel={$t('common.model3d.animationLabel')}
 						value={currentAnimationName}
-						on:change={handleAnimationSelect}
-						class="bg-transparent text-white text-xs font-medium py-1 px-1 sm:px-2 border-0 outline-none cursor-pointer focus:ring-0 max-w-[120px] xs:max-w-[160px] sm:max-w-[200px] truncate"
-						title={$t('common.model3d.animationLabel')}
-					>
-						{#each availableAnimations as anim}
-							<option value={anim} class="bg-gray-900 text-white">{getAnimationLabel(anim)}</option>
-						{/each}
-					</select>
+						options={availableAnimations.map((anim) => ({ value: anim, label: getAnimationLabel(anim) }))}
+						onChange={handleAnimationSelect}
+						maxLabelWidth="clamp(6rem, 28vw, 12rem)"
+					/>
 				</div>
 			{:else}
 				<div></div>

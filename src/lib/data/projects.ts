@@ -159,6 +159,7 @@ export const myApps: MyApp[] = [
         ],
         background: '#FFF7EA',
         link: 'https://meutempero.gustavolara.pro/',
+        landscapeShots: true,
         additionalImages: [
             '/assets/img/apps/meutempero-tela-titulo.webp',
             '/assets/img/apps/meutempero-criacao-personagem.webp',
@@ -222,6 +223,7 @@ export const myApps: MyApp[] = [
         ],
         background: '#F4ECEC',
         link: 'https://bitez.gustavolara.pro/',
+        landscapeShots: true,
         additionalImages: [
             '/assets/img/apps/bitez-menu.webp',
             '/assets/img/apps/bitez-character-creation.webp',
