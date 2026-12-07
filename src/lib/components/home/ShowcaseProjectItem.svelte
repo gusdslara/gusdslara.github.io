@@ -154,6 +154,24 @@
 					class="absolute left-0 top-1/2 -translate-y-1/2 h-[92%] w-auto max-w-[44%] object-contain rounded-xl shadow-xl -rotate-[6deg] z-10 transition-transform duration-500 group-hover:-rotate-[8deg]"
 				/>
 			</div>
+		{:else if app.landscapeShots && app.additionalImages && app.additionalImages.length >= 2}
+			<!-- 16:9 game captures: two wide prints stacked diagonally, so they keep a readable size -->
+			<div class="flex-shrink-0 relative w-56 sm:w-64 md:w-72 h-44 sm:h-48 md:h-52 pointer-events-none">
+				<img
+					src={app.additionalImages[1]}
+					alt="{app.name} 2"
+					loading="lazy"
+					decoding="async"
+					class="absolute top-0 right-0 w-auto h-auto max-w-[80%] max-h-[56%] object-contain rounded-lg shadow-lg rotate-[5deg] z-10 transition-transform duration-500 group-hover:rotate-[7deg] group-hover:translate-x-1"
+				/>
+				<img
+					src={app.additionalImages[0]}
+					alt="{app.name} 1"
+					loading="lazy"
+					decoding="async"
+					class="absolute bottom-0 left-0 w-auto h-auto max-w-[80%] max-h-[56%] object-contain rounded-lg shadow-xl -rotate-[4deg] z-20 transition-transform duration-500 group-hover:-rotate-[6deg] group-hover:-translate-x-1"
+				/>
+			</div>
 		{:else if app.additionalImages && app.additionalImages.length >= 2}
 			<div class="flex-shrink-0 relative w-36 sm:w-44 md:w-52 h-44 sm:h-52 md:h-56 flex items-center justify-center pointer-events-none">
 				<img

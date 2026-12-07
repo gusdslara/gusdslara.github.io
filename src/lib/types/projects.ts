@@ -66,6 +66,8 @@ export interface MyApp {
     icon?: string;
     wearosImages?: string[];
     additionalImages?: string[];
+    /** additionalImages are landscape (16:9 game captures): the card stacks them wide instead of as phone prints. */
+    landscapeShots?: boolean;
     phoneImages?: string[];
 }
 

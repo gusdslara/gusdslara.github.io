@@ -25,6 +25,30 @@
 	}
 
 	import { Motion } from 'svelte-motion';
+
+	type Shot = { x: number; y: number; w: number; h: number; rot: number; front: boolean };
+
+	// Per image index (0 and 1): center (x, y in % of the stage), caps (w in cqw,
+	// h in cqh) and tilt. x ± w/2 and y ± h/2 stay within 0..100, with a few
+	// points of slack for the rotation.
+	$: layout = ((): [Shot, Shot] => {
+		if (type === 'mobile') {
+			return [
+				{ x: 36, y: 50, w: 48, h: 92, rot: -7, front: true },
+				{ x: 66, y: 50, w: 48, h: 92, rot: 7, front: false }
+			];
+		}
+		if (type === 'desktop-left') {
+			return [
+				{ x: 44, y: 50, w: 78, h: 84, rot: -4, front: !secondaryInFront },
+				{ x: 77, y: 62, w: 40, h: 58, rot: 6, front: secondaryInFront }
+			];
+		}
+		return [
+			{ x: 20, y: 66, w: 36, h: 50, rot: -6, front: secondaryInFront },
+			{ x: 57, y: 50, w: 80, h: 82, rot: 3, front: !secondaryInFront }
+		];
+	})();
 </script>
 
 <Motion
@@ -42,52 +66,34 @@
 		tabindex="0"
 		on:keydown={(e) => e.key === 'Enter' && onClick()}
 	>
-		<div
-			class="absolute inset-0 flex items-center justify-center pointer-events-none overflow-hidden z-0"
-		>
-			<button
-				class="absolute transform transition-all duration-500 hover:scale-105 pointer-events-auto cursor-zoom-in border-none bg-transparent p-0
-			{secondaryInFront ? 'z-10 brightness-90 hover:brightness-100' : (type === 'desktop' ? 'z-20' : 'z-10 brightness-90 hover:brightness-100')}
-			{type === 'mobile'
-					? 'translate-x-8 sm:translate-x-12 translate-y-0 rotate-[12deg] hover:translate-y-2 hover:rotate-[15deg] w-[32%] sm:w-[28%] md:w-[25%] max-h-[65%]'
-					: type === 'desktop-left'
-						? 'translate-x-[55%] sm:translate-x-[65%] translate-y-4 sm:translate-y-6 rotate-[12deg] hover:translate-y-4 hover:rotate-[15deg] w-[38%] sm:w-[35%] md:w-[32%] max-h-[60%]'
-						: 'translate-x-6 sm:translate-x-8 translate-y-3 sm:translate-y-4 rotate-[6deg] hover:translate-y-6 hover:rotate-[8deg] w-[62%] sm:w-[58%] md:w-[55%] max-h-[78%]'}"
-				on:click={(e) => handleImageClick(e, displayPhoneImages[1])}
-				aria-label="{name} Screen 2"
-			>
-				<img
-					src={displayPhoneImages[1]}
-					alt="{name} Screen 2"
-					loading="lazy"
-					decoding="async"
-					class="w-full h-full object-contain drop-shadow-2xl {type === 'mobile'
-						? 'rounded-[1.2rem] sm:rounded-[1.5rem] md:rounded-[2rem]'
-						: 'rounded-lg sm:rounded-xl'}"
-				/>
-			</button>
-
-			<button
-				class="absolute transform transition-all duration-500 hover:scale-110 pointer-events-auto cursor-zoom-in border-none bg-transparent p-0
-			{secondaryInFront ? 'z-20' : (type === 'desktop' ? 'z-10 brightness-90 hover:brightness-100' : 'z-20')}
-			{type === 'mobile'
-					? '-translate-x-6 sm:-translate-x-8 translate-y-0 rotate-[-12deg] hover:-translate-y-2 hover:rotate-[-15deg] w-[36%] sm:w-[32%] md:w-[30%] max-h-[65%]'
-					: type === 'desktop-left'
-						? '-translate-x-3 sm:-translate-x-4 -translate-y-2 rotate-[-6deg] hover:-translate-y-4 hover:rotate-[-8deg] w-[66%] sm:w-[62%] md:w-[60%] max-h-[78%]'
-						: '-translate-x-[55%] sm:-translate-x-[65%] translate-y-4 sm:translate-y-6 rotate-[-12deg] hover:-translate-y-4 hover:rotate-[-15deg] w-[38%] sm:w-[35%] md:w-[32%] max-h-[58%]'}"
-				on:click={(e) => handleImageClick(e, displayPhoneImages[0])}
-				aria-label="{name} Screen 1"
-			>
-				<img
-					src={displayPhoneImages[0]}
-					alt="{name} Screen 1"
-					loading="lazy"
-					decoding="async"
-					class="w-full h-full object-contain drop-shadow-2xl {type === 'mobile'
-						? 'rounded-[1.2rem] sm:rounded-[1.5rem] md:rounded-[2rem]'
-						: 'rounded-lg sm:rounded-xl'}"
-				/>
-			</button>
+		<!--
+			Image stage: the area left free by the title (top) and the tech icons (left).
+			It is a size container, so each print is capped by BOTH width (cqw) and
+			height (cqh) of the stage and keeps its aspect ratio: never cropped,
+			never overflowing, whatever the card size. Centers + caps per layout
+			are chosen so (center ± half the cap) stays inside the stage.
+		-->
+		<div class="image-stage absolute top-14 sm:top-16 md:top-[4.5rem] bottom-3 sm:bottom-4 md:bottom-5 left-12 sm:left-14 md:left-16 right-3 sm:right-4 md:right-5 pointer-events-none z-0">
+			{#each [1, 0] as idx}
+				{@const shot = layout[idx]}
+				<button
+					class="shot absolute pointer-events-auto cursor-zoom-in border-none bg-transparent p-0 transition-[transform,filter] duration-500 {shot.front ? 'z-20' : 'z-10 brightness-95'}"
+					style="left: {shot.x}%; top: {shot.y}%; --rot: {shot.rot}deg;"
+					on:click={(e) => handleImageClick(e, displayPhoneImages[idx])}
+					aria-label="{name} Screen {idx + 1}"
+				>
+					<img
+						src={displayPhoneImages[idx]}
+						alt="{name} Screen {idx + 1}"
+						loading="lazy"
+						decoding="async"
+						class="block w-auto h-auto object-contain drop-shadow-2xl {type === 'mobile'
+							? 'rounded-[1.2rem] sm:rounded-[1.5rem] md:rounded-[2rem]'
+							: 'rounded-lg sm:rounded-xl'}"
+						style="max-width: {shot.w}cqw; max-height: {shot.h}cqh;"
+					/>
+				</button>
+			{/each}
 		</div>
 
 		<div
@@ -176,3 +182,23 @@
 		</div>
 	</div>
 </Motion>
+
+<style>
+	.image-stage {
+		container-type: size;
+	}
+	.shot {
+		transform: translate(-50%, -50%) rotate(var(--rot));
+	}
+	.shot:hover {
+		transform: translate(-50%, -50%) rotate(var(--rot)) scale(1.04);
+		filter: brightness(1);
+	}
+	@media (prefers-reduced-motion: reduce) {
+		.shot,
+		.shot:hover {
+			transition: none;
+			transform: translate(-50%, -50%) rotate(var(--rot));
+		}
+	}
+</style>
