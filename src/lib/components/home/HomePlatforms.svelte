@@ -3,11 +3,12 @@
 	import { staggerContainer } from '$lib/utils/animations';
 	import ShowcasePlatformItem from './ShowcasePlatformItem.svelte';
 	import { t } from '$lib/i18n';
-	import { platformApps } from '$lib/data/projects';
-	import { navigateToSection, projectSlug } from '$lib/utils/navigation';
+	// OCULTO até o lançamento do WhatsCenter (não revelar ainda). Para reativar, descomente.
+	// import { platformApps } from '$lib/data/projects';
+	// import { navigateToSection, projectSlug } from '$lib/utils/navigation';
 
-	const whatscenter = platformApps.find((app) => app.name === 'WhatsCenter')!;
-	const whatscenterSlug = projectSlug(whatscenter.name);
+	// const whatscenter = platformApps.find((app) => app.name === 'WhatsCenter')!;
+	// const whatscenterSlug = projectSlug(whatscenter.name);
 </script>
 
 <AnimatedSection
@@ -28,6 +29,7 @@
 			technologies={['Unity', 'ThreeJS', 'Blender', 'PixiJS']}
 		/>
 
+<!-- OCULTO até o lançamento do WhatsCenter (não revelar ainda). Para reativar, descomente.
 		<ShowcasePlatformItem
 			href="?project={whatscenterSlug}#platforms"
 			onClick={() => navigateToSection('platforms', whatscenterSlug)}
@@ -43,5 +45,6 @@
 			gradientClass="bg-gradient-to-br from-emerald-50 to-teal-50"
 			technologies={whatscenter.technologies}
 		/>
+		-->
 	</div>
 </AnimatedSection>

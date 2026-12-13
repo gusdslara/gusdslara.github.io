@@ -59,8 +59,11 @@ export const es = {
         platforms: {
             unrenderDesc: 'Estudio de juegos especializado en juegos VR y experiencias inmersivas de realidad virtual. Creando entretenimiento de realidad virtual de nueva generación.',
             unrenderBtn: 'NUESTROS PROYECTOS',
-            whatscenterDesc: 'Un segundo WhatsApp en Android para vender y atender: envíos masivos a ritmo humano, automatizaciones estilo ManyChat, programación y etiquetas, sin servidor. Todo corre en el celular, con un núcleo en Go dentro de la app.',
+            // OCULTO até o lançamento do WhatsCenter (não revelar ainda). Para reativar, descomente.
+            /*
+            whatscenterDesc: 'Un segundo WhatsApp en Android para vender y atender: envíos masivos a ritmo humano, automatizaciones estilo ManyChat, programación y etiquetas, sin servidor. Todo corre en el propio celular.',
             whatscenterBtn: 'CONOCER LA APP'
+            */
         },
         contact: {
             title: '¿Buscas al Arquitecto de Software?',
@@ -430,20 +433,23 @@ export const es = {
                 'Diseño responsivo y accesible'
             ]
         },
+        // OCULTO até o lançamento do WhatsCenter (não revelar ainda). Para reativar, descomente.
+        /*
         '11_my': {
             name: 'WhatsCenter',
-            caption: 'Un segundo WhatsApp en Android con envíos anti-ban, automatizaciones y núcleo en Go, sin servidor',
-            description: 'Un segundo WhatsApp en cualquier Android que hace envíos masivos a ritmo humano, programa mensajes y responde solo, sin servidor. Se conecta a tu cuenta como dispositivo vinculado, igual que WhatsApp Web, con un núcleo en Go dentro de la app. Reglas por palabra clave, bienvenida y ausencia responden y etiquetan contactos, como un ManyChat en el bolsillo.',
+            caption: 'Un segundo WhatsApp en Android con envíos anti-ban y automatizaciones, sin servidor',
+            description: 'Un segundo WhatsApp en cualquier Android que hace envíos masivos a ritmo humano, programa mensajes y responde solo, sin servidor. Se conecta a tu cuenta como dispositivo vinculado, igual que WhatsApp Web. Reglas por palabra clave, bienvenida y ausencia responden y etiquetan contactos, como un ManyChat en el bolsillo.',
             features: [
                 'Envíos anti-ban: público de chats, etiquetas, grupos o lista pegada, spintax {Hola|Buenas} y {{primer_nombre}} con vista previa',
                 'Presets Seguro, Equilibrado y Rápido, límite de 24 h por campaña y por cuenta y pausa automática tras fallos',
                 'Automatización estilo ManyChat: palabra clave, exacta, regex, primer mensaje y fuera de horario, con retraso, escritura simulada y etiquetas',
                 'Mensajes programados únicos o recurrentes y respuestas rápidas con atajo /',
-                'Cliente completo: responder, reaccionar, editar, borrar para todos, audios Opus, ubicación, contacto, encuestas y búsqueda',
-                'Paridad con Evolution Go: grupos, privacidad, bloqueados, perfil, estados, canales, siempre en línea, rechazo de llamadas y webhook',
+                'Cliente completo: responder, reaccionar, editar, borrar para todos, audios, ubicación, contacto, encuestas y búsqueda',
+                'Funciones completas: grupos, privacidad, bloqueados, perfil, estados, canales, siempre en línea, rechazo de llamadas y webhook',
                 'Sin servidor: sesión, mensajes y medios quedan en el almacenamiento privado de la app'
             ]
         },
+        */
         '12_my': {
             name: 'AI Wear (Wear OS)',
             caption: 'Gemini, ChatGPT y Perplexity en el reloj, con llamadas de voz en tiempo real, imágenes, video e investigación profunda',

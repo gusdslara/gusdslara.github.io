@@ -266,7 +266,7 @@
 				projects: translatedMoreProjects.filter((p) => hasCategory(p, tab.id)),
 				icon: tab.icon
 			}))
-	];
+	].filter((category) => category.projects.length > 0);
 
 	let currentCategoryId = '';
 	let currentProjectIndex = -1;

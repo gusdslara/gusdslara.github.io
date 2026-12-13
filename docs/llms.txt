@@ -24,7 +24,6 @@ Languages: Portuguese (native), English, Spanish. Education: Technology degree i
 ## Platforms (products)
 
 - [Unrender Games](https://games.unrender.pro): game studio focused on VR games and immersive experiences
-- [WhatsCenter](https://gustavolara.pro/?project=whatscenter#platforms): a second WhatsApp on Android for sales and support, with anti-ban bulk campaigns, ManyChat-style automations, scheduling and a Go core, no server. Closed source, coming soon to Google Play (paid)
 
 ## Own projects (games, apps, Wear OS ports)
 
