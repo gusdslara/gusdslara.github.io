@@ -240,9 +240,13 @@
 	}
 
 	function handleKeydown(event: KeyboardEvent) {
-		if (!isOpen) return;
+		if (!isOpen || event.defaultPrevented) return;
+		const target = event.target as HTMLElement | null;
+		const ownsArrows = target?.closest('input, textarea, select, [role="radiogroup"], [role="combobox"], [role="listbox"]');
 		if (event.key === 'Escape') {
 			closeModal();
+		} else if (ownsArrows) {
+			return;
 		} else if (event.key === 'ArrowRight') {
 			nextSlide();
 		} else if (event.key === 'ArrowLeft') {
@@ -271,25 +275,25 @@
 		>
 			<!-- TOP STICKY BAR: Selectors + Close Button on the exact same row -->
 			<div
-				class="sticky top-0 bg-white/95 backdrop-blur-md z-30 border-b border-gray-100 px-4 sm:px-6 md:px-8 py-3 flex items-end justify-between gap-3 shadow-sm"
+				class="sticky top-0 bg-white/95 backdrop-blur-md z-30 border-b border-gray-100 px-3 sm:px-6 md:px-8 py-2.5 sm:py-3 flex items-center justify-between gap-2 sm:gap-3 shadow-sm"
 			>
-				<div class="flex flex-1 items-end gap-2.5 sm:gap-4 min-w-0">
+				<div class="flex flex-1 items-center gap-2 sm:gap-3 min-w-0">
 					{#if categories.length > 0}
-						<div class="flex-1 min-w-[120px] sm:min-w-[150px] max-w-[200px] sm:max-w-[240px]">
+						<div class="flex-[0.85] sm:flex-none sm:w-[220px] min-w-0">
 							<CustomSelect
 								label={$t('common.modal.category')}
 								value={currentCategoryId}
-								options={categories.map((c) => ({ value: c.id, label: c.label }))}
+								options={categories.map((c) => ({ value: c.id, label: c.label, icon: c.icon, count: c.projects?.length }))}
 								onChange={(val) => onProjectChange(val, 0)}
 							/>
 						</div>
 
-						<div class="flex-1 min-w-[150px] sm:min-w-[200px]">
+						<div class="flex-[1.15] sm:flex-1 sm:max-w-[340px] min-w-0">
 							<CustomSelect
 								label={$t('common.modal.project')}
 								value={currentProjectIndex}
 								options={(categories.find((c) => c.id === currentCategoryId)?.projects || []).map(
-									(p, i) => ({ value: i, label: p.name })
+									(p, i) => ({ value: i, label: p.name, image: p.image, meta: p.year })
 								)}
 								onChange={(val) => onProjectChange(currentCategoryId, val)}
 							/>
@@ -301,7 +305,7 @@
 				<div class="flex flex-col justify-end">
 					<button
 						on:click={closeModal}
-						class="flex-shrink-0 w-9 h-9 sm:w-10 sm:h-10 flex items-center justify-center rounded-xl bg-gray-100 hover:bg-gray-200 text-gray-600 hover:text-black transition-all active:scale-95 shadow-xs"
+						class="flex-shrink-0 w-11 h-11 sm:w-12 sm:h-12 flex items-center justify-center rounded-2xl bg-gray-100 hover:bg-gray-200 text-gray-600 hover:text-black transition-all active:scale-95 shadow-xs"
 						aria-label="Close modal"
 						title="Fechar modal (Esc)"
 					>
@@ -389,6 +393,7 @@
 									<div class="w-full h-full flex items-center justify-center {slide.type === 'model' ? 'p-0.5 sm:p-2' : 'p-2 sm:p-4'}">
 										{#if slide.type === 'model'}
 											{#await import('./Model3DViewer.svelte') then { default: ModelViewer }}
+												{#key slide.src}
 												<svelte:component
 													this={ModelViewer}
 													modelPath={slide.src}
@@ -396,6 +401,7 @@
 													modelVariants={project.modelVariants}
 													modelCategory={project.modelCategory}
 												/>
+												{/key}
 											{:catch}
 												<img
 													src={project.image}

@@ -1,5 +1,5 @@
 <script lang="ts">
-	import CustomSelect from './CustomSelect.svelte';
+	import ChipRail from './ChipRail.svelte';
 	import { onMount, onDestroy } from 'svelte';
 	import { t } from '$lib/i18n';
 	import * as THREE from 'three';
@@ -42,8 +42,9 @@
 	let currentAnimationName: string = '';
 	let currentAction: THREE.AnimationAction | null = null;
 
-	// Pixel Art Shader & Post-Processing (Always ON)
-	let isPixelArt = true;
+	// Pixel art (shader DPSS) só nos modelos voxel do Deadly BiteZ; o resto renderiza liso com antialias.
+	const isPixelPath = (path: string) => /\/3dmodels\/bitez\//.test(path);
+	let isPixelArt = isPixelPath(modelPath);
 	const pixelTargetHeight = 270;
 	const supersample = 2;
 	let renderTarget: THREE.WebGLRenderTarget | null = null;
@@ -64,6 +65,7 @@
 	// Animation Auto-cycle state (at least 5s of each animation)
 	let animationCycleTimer: ReturnType<typeof setTimeout> | null = null;
 	const ANIMATION_DURATION_MS = 5000;
+	let cycleToken = 0;
 
 	// Responsive resize observer
 	let resizeObserver: ResizeObserver | null = null;
@@ -99,14 +101,15 @@
 	$: if (modelPath && modelPath !== previousModelPath) {
 		previousModelPath = modelPath;
 		activeModelPath = modelPath;
-		isPixelArt = true;
+		isPixelArt = isPixelPath(modelPath);
 		if (scene) {
+			updateResolution();
 			loadModel(activeModelPath);
 		}
 	}
 
 	onMount(() => {
-		isPixelArt = true;
+		isPixelArt = isPixelPath(activeModelPath);
 		initScene();
 		initPixelPipeline();
 		loadModel(activeModelPath);
@@ -179,7 +182,7 @@
 		camera.position.set(5, 5, 5);
 
 		renderer = new THREE.WebGLRenderer({
-			antialias: false,
+			antialias: !isPixelArt,
 			alpha: true,
 			powerPreference: 'high-performance',
 			preserveDrawingBuffer: true
@@ -354,13 +357,6 @@
 		}
 	}
 
-	function togglePixelArt() {
-		isPixelArt = !isPixelArt;
-		updateSceneBackground();
-		updateResolution();
-		showFeedback(isPixelArt ? '👾 Pixel Art Ativado' : '✨ Render Suave');
-	}
-
 	let lastLoadedPath: string | null = null;
 
 	function loadModel(targetPath: string) {
@@ -518,6 +514,7 @@
 
 	function startAnimationCycle(delay = ANIMATION_DURATION_MS) {
 		clearAnimationCycle();
+		cycleToken++;
 		if (!isPlayingAnimation || availableAnimations.length <= 1 || hasRoofObject) return;
 		animationCycleTimer = setTimeout(advanceToNextAnimation, delay);
 	}
@@ -588,7 +585,7 @@
 				case 0:
 					// With roof -> Open All (doors, windows, furniture)
 					playSafehouseAction('Open_All', 0.25);
-					showFeedback('🚪 Portas, Janelas e Móveis Abertos');
+					showFeedback('Portas, Janelas e Móveis Abertos');
 					buildingStep = 1;
 					buildingTimer = setTimeout(runBuildingStep, 5000);
 					break;
@@ -596,7 +593,7 @@
 				case 1:
 					// With roof -> Close All
 					playSafehouseAction('Close_All', 0.25);
-					showFeedback('🏠 Fechando Tudo');
+					showFeedback('Fechando Tudo');
 					buildingStep = 2;
 					buildingTimer = setTimeout(runBuildingStep, 1500);
 					break;
@@ -604,7 +601,7 @@
 				case 2:
 					// Transition -> Smoothly lift roof to inspect interior cutaway
 					playSafehouseAction('Roof_Lift_Inspect', 0.3);
-					showFeedback('🏠 Levantando Teto (Visão Interna)');
+					showFeedback('Levantando Teto (Visão Interna)');
 					buildingStep = 3;
 					buildingTimer = setTimeout(runBuildingStep, 2000);
 					break;
@@ -612,7 +609,7 @@
 				case 3:
 					// Without roof (interior cutaway) -> Open All (doors, windows, all furniture inside)
 					playSafehouseAction('Open_All', 0.25);
-					showFeedback('📦 Interior e Compartimentos Abertos');
+					showFeedback('Interior e Compartimentos Abertos');
 					buildingStep = 4;
 					buildingTimer = setTimeout(runBuildingStep, 5000);
 					break;
@@ -620,7 +617,7 @@
 				case 4:
 					// Without roof -> Close All
 					playSafehouseAction('Close_All', 0.25);
-					showFeedback('📦 Fechando Móveis');
+					showFeedback('Fechando Móveis');
 					buildingStep = 5;
 					buildingTimer = setTimeout(runBuildingStep, 1500);
 					break;
@@ -628,7 +625,7 @@
 				case 5:
 					// Transition -> Smoothly land roof back on house
 					playSafehouseAction('Roof_Restore', 0.3);
-					showFeedback('🏠 Descendo Teto');
+					showFeedback('Descendo Teto');
 					buildingStep = 0;
 					buildingTimer = setTimeout(runBuildingStep, 2000);
 					break;
@@ -639,7 +636,7 @@
 				case 0:
 					const openClip = currentClips.find((c) => c.name === 'Open_Furniture' || c.name === 'Open_All') || currentClips[0];
 					playSafehouseAction(openClip.name, 0.25);
-					showFeedback('📦 Todos Móveis Abertos');
+					showFeedback('Todos Móveis Abertos');
 					buildingStep = 1;
 					buildingTimer = setTimeout(runBuildingStep, 5000);
 					break;
@@ -647,7 +644,7 @@
 				case 1:
 					const closeClip = currentClips.find((c) => c.name === 'Close_All') || currentClips[1] || currentClips[0];
 					playSafehouseAction(closeClip.name, 0.25);
-					showFeedback('📦 Fechando Móveis');
+					showFeedback('Fechando Móveis');
 					buildingStep = 0;
 					buildingTimer = setTimeout(runBuildingStep, 2000);
 					break;
@@ -662,7 +659,7 @@
 
 		if (mode === 'cycle') {
 			startBuildingCycle(100);
-			showFeedback('🔄 Ciclo Automático');
+			showFeedback('Ciclo Automático');
 		} else if (mode === 'open') {
 			isPlayingAnimation = true;
 			if (hasRoofObject) {
@@ -670,13 +667,13 @@
 				setTimeout(() => {
 					if (buildingCycleMode === 'open') {
 						playSafehouseAction('Open_All', 0.25);
-						showFeedback('🚪 Aberto (Fixo)');
+						showFeedback('Aberto (Fixo)');
 					}
 				}, 1200);
 			} else {
 				const openClip = currentClips.find((c) => c.name === 'Open_Furniture' || c.name === 'Open_All') || currentClips[0];
 				if (openClip) playSafehouseAction(openClip.name, 0.25);
-				showFeedback('📦 Aberto (Fixo)');
+				showFeedback('Aberto (Fixo)');
 			}
 		} else if (mode === 'closed') {
 			isPlayingAnimation = true;
@@ -684,7 +681,7 @@
 			if (hasRoofObject) {
 				playSafehouseAction('Roof_Restore', 0.3);
 			}
-			showFeedback('🏠 Fechado (Fixo)');
+			showFeedback('Fechado (Fixo)');
 		}
 	}
 
@@ -705,7 +702,7 @@
 				clearBuildingCycle();
 				if (currentAction) currentAction.paused = true;
 				isPlayingAnimation = false;
-				showFeedback('⏸ Pausado');
+				showFeedback('Pausado');
 			} else {
 				if (currentAction) currentAction.paused = false;
 				setBuildingMode('cycle');
@@ -718,12 +715,12 @@
 			currentAction.paused = true;
 			isPlayingAnimation = false;
 			clearAnimationCycle();
-			showFeedback('⏸ Pausado');
+			showFeedback('Pausado');
 		} else {
 			currentAction.paused = false;
 			isPlayingAnimation = true;
 			startAnimationCycle(ANIMATION_DURATION_MS);
-			showFeedback('▶ Reproduzindo');
+			showFeedback('Reproduzindo');
 		}
 	}
 
@@ -777,7 +774,7 @@
 		camera.position.copy(initialCameraPosition);
 		controls.target.copy(initialCameraTarget);
 		controls.update();
-		showFeedback('🎯 Câmera Resetada');
+		showFeedback('Câmera Resetada');
 	}
 
 	function zoomIn() {
@@ -819,16 +816,16 @@
 		scene.background = originalBackground;
 
 		const link = document.createElement('a');
-		link.download = `pixelz-3d-model-${Date.now()}.png`;
+		link.download = `modelo-3d-${Date.now()}.png`;
 		link.href = dataURL;
 		link.click();
-		showFeedback('📸 Captura salva!');
+		showFeedback('Captura salva!');
 	}
 </script>
 
 <div
 	data-select-boundary
-	class="relative w-full h-[350px] sm:h-[420px] md:h-[480px] rounded-2xl overflow-hidden select-none bg-transparent"
+	class="m3d-root relative w-full h-[350px] sm:h-[420px] md:h-[480px] rounded-2xl overflow-hidden select-none bg-transparent"
 	bind:this={container}
 	role="region"
 	aria-label="3D Model Viewer"
@@ -885,13 +882,13 @@
 		</div>
 	{/if}
 
-	<!-- TOP TOOLBAR: Variant Selector & Instructions -->
-	{#if !loading && !error}
-		<div class="absolute top-2.5 left-2.5 right-2.5 sm:top-3 sm:left-3 sm:right-3 z-20 flex items-center justify-between gap-1.5 sm:gap-2 pointer-events-none">
-			<!-- Variants select (interactive) -->
+	<!-- TOP TOOLBAR: fica visível (acima do carregamento) para trocar de modelo sem perder o foco -->
+	{#if !error && (!loading || (modelVariants && modelVariants.length > 1))}
+		<div class="absolute top-2.5 left-2.5 right-2.5 sm:top-3 sm:left-3 sm:right-3 z-40 flex items-center justify-between gap-1.5 sm:gap-2 pointer-events-none">
+			<!-- Variants: faixa de chips -->
 			{#if modelVariants && modelVariants.length > 1}
-				<div class="flex items-center gap-1 sm:gap-1.5 p-1 bg-black/75 backdrop-blur-md rounded-xl border border-white/10 shadow-lg pointer-events-auto min-w-0 max-w-full">
-					<div class="w-7 h-7 sm:w-8 sm:h-8 flex items-center justify-center rounded-lg bg-white/10 text-amber-400 flex-shrink-0" aria-hidden="true">
+				<div class="m3d-bar flex items-center gap-1 p-1 pointer-events-auto min-w-0 max-w-full">
+					<div class="w-8 h-8 flex items-center justify-center rounded-lg bg-white/10 text-amber-400 flex-shrink-0" aria-hidden="true" title={$t('common.model3d.variantLabel')}>
 						{#if modelCategory === 'zombies'}
 							<!-- lucide: skull -->
 							<svg class="w-3.5 h-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m12.5 17-.5-1-.5 1h1z" /><path d="M15 22a1 1 0 0 0 1-1v-1a2 2 0 0 0 1.56-3.25 8 8 0 1 0-11.12 0A2 2 0 0 0 8 20v1a1 1 0 0 0 1 1z" /><circle cx="15" cy="12" r="1" /><circle cx="9" cy="12" r="1" /></svg>
@@ -906,22 +903,22 @@
 							<svg class="w-3.5 h-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16Z" /><path d="m3.3 7 8.7 5 8.7-5" /><path d="M12 22V12" /></svg>
 						{/if}
 					</div>
-					<CustomSelect
-						variant="dark"
-						inlineLabel={$t('common.model3d.variantLabel')}
+					<ChipRail
+						label={$t('common.model3d.variantLabel')}
 						value={activeModelPath}
 						options={modelVariants.map((v) => ({ value: v.path, label: getVariantLabel(v) }))}
 						onChange={(val) => switchVariant(val)}
-						maxLabelWidth="clamp(6rem, 30vw, 14rem)"
 					/>
 				</div>
-			{:else}
-				<div class="bg-black/60 backdrop-blur-md rounded-lg px-2 sm:px-2.5 py-1 text-[11px] text-gray-300 font-medium shadow-sm border border-white/10 pointer-events-auto">
+			{:else if !loading}
+				<div class="m3d-bar hidden sm:block px-3 py-1.5 text-[11px] text-white/75 font-medium pointer-events-auto">
 					{$t('common.model3d.instructions')}
 				</div>
 			{/if}
 		</div>
+	{/if}
 
+	{#if !loading && !error}
 		<!-- FLOATING INTERACTIVE TOAST FEEDBACK -->
 		{#if feedbackToast}
 			<div
@@ -933,79 +930,53 @@
 
 		<!-- BOTTOM TOOLBAR: Animation Controls & Viewport Tools -->
 		<div class="absolute bottom-2.5 left-2.5 right-2.5 sm:bottom-3 sm:left-3 sm:right-3 z-20 flex items-center justify-between gap-1.5 sm:gap-2 pointer-events-none">
-			<!-- Animation select & play/pause -->
-			{#if isHouseOrFurniture}
-				<div class="flex items-center gap-1 sm:gap-1.5 p-1 bg-black/75 backdrop-blur-md rounded-xl border border-white/10 shadow-lg pointer-events-auto min-w-0">
+			<!-- Animações / modos: botão play + faixa de chips -->
+			{#if isHouseOrFurniture || availableAnimations.length > 0}
+				{@const cycling = isHouseOrFurniture ? buildingCycleMode === 'cycle' && isPlayingAnimation : isPlayingAnimation}
+				<div class="m3d-bar flex items-center gap-1 p-1 pointer-events-auto min-w-0 flex-1 sm:flex-initial sm:max-w-[70%]">
 					<button
+						type="button"
 						on:click={togglePlayAnimation}
-						class="w-7 h-7 sm:w-8 sm:h-8 flex items-center justify-center rounded-lg bg-white/10 hover:bg-white/20 text-white transition-colors active:scale-95 flex-shrink-0"
-						title={buildingCycleMode === 'cycle' && isPlayingAnimation ? 'Pausar Ciclo' : 'Iniciar Ciclo'}
-						aria-label={buildingCycleMode === 'cycle' && isPlayingAnimation ? 'Pausar ciclo' : 'Iniciar ciclo'}
+						class="w-8 h-8 flex items-center justify-center rounded-lg flex-shrink-0 transition-colors active:scale-95 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-amber-300 {cycling ? 'bg-white/10 hover:bg-white/20 text-white' : 'bg-amber-400 text-gray-950 hover:bg-amber-300'}"
+						title={cycling ? $t('common.model3d.pause') : $t('common.model3d.play')}
+						aria-label={cycling ? $t('common.model3d.pause') : $t('common.model3d.play')}
 					>
-						{#if buildingCycleMode === 'cycle' && isPlayingAnimation}
-							<svg class="w-3.5 h-3.5 fill-current" viewBox="0 0 24 24">
-								<rect x="6" y="4" width="4" height="16" rx="1" />
-								<rect x="14" y="4" width="4" height="16" rx="1" />
-							</svg>
-						{:else}
-							<svg class="w-3.5 h-3.5 fill-current" viewBox="0 0 24 24">
-								<polygon points="5 3 19 12 5 21 5 3" />
-							</svg>
-						{/if}
+						{#if cycling}<svg class="w-3.5 h-3.5 fill-current" viewBox="0 0 24 24" aria-hidden="true"><rect x="6" y="4" width="4" height="16" rx="1" /><rect x="14" y="4" width="4" height="16" rx="1" /></svg>{:else}<svg class="w-3.5 h-3.5 fill-current" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4.5v15a1 1 0 0 0 1.5.86l12-7.5a1 1 0 0 0 0-1.72l-12-7.5A1 1 0 0 0 7 4.5Z" /></svg>{/if}
 					</button>
-
-					<CustomSelect
-						variant="dark"
-						inlineLabel={$t('common.model3d.modeLabel')}
-						value={buildingCycleMode}
-						options={[
-							{ value: 'cycle', label: $t('common.model3d.buildingModes.cycle') },
-							{ value: 'open', label: $t('common.model3d.buildingModes.open') },
-							{ value: 'closed', label: $t('common.model3d.buildingModes.closed') }
-						]}
-						onChange={handleAnimationSelect}
-						maxLabelWidth="clamp(6rem, 30vw, 13rem)"
-					/>
-				</div>
-			{:else if availableAnimations.length > 0}
-				<div class="flex items-center gap-1 sm:gap-1.5 p-1 bg-black/75 backdrop-blur-md rounded-xl border border-white/10 shadow-lg pointer-events-auto min-w-0">
-					<button
-						on:click={togglePlayAnimation}
-						class="w-7 h-7 sm:w-8 sm:h-8 flex items-center justify-center rounded-lg bg-white/10 hover:bg-white/20 text-white transition-colors active:scale-95 flex-shrink-0"
-						title={isPlayingAnimation ? 'Pausar Animação' : 'Continuar Animação'}
-						aria-label={isPlayingAnimation ? 'Pausar animação' : 'Continuar animação'}
-					>
-						{#if isPlayingAnimation}
-							<svg class="w-3.5 h-3.5 fill-current" viewBox="0 0 24 24">
-								<rect x="6" y="4" width="4" height="16" rx="1" />
-								<rect x="14" y="4" width="4" height="16" rx="1" />
-							</svg>
-						{:else}
-							<svg class="w-3.5 h-3.5 fill-current" viewBox="0 0 24 24">
-								<polygon points="5 3 19 12 5 21 5 3" />
-							</svg>
-						{/if}
-					</button>
-
-					<CustomSelect
-						variant="dark"
-						inlineLabel={$t('common.model3d.animationLabel')}
-						value={currentAnimationName}
-						options={availableAnimations.map((anim) => ({ value: anim, label: getAnimationLabel(anim) }))}
-						onChange={handleAnimationSelect}
-						maxLabelWidth="clamp(6rem, 28vw, 12rem)"
-					/>
+					<span class="w-px h-5 bg-white/15 flex-shrink-0" aria-hidden="true"></span>
+					{#if isHouseOrFurniture}
+						<ChipRail
+							label={$t('common.model3d.modeLabel')}
+							value={buildingCycleMode}
+							options={[
+								{ value: 'cycle', label: $t('common.model3d.buildingModes.cycle') },
+								{ value: 'open', label: $t('common.model3d.buildingModes.open') },
+								{ value: 'closed', label: $t('common.model3d.buildingModes.closed') }
+							]}
+							onChange={handleAnimationSelect}
+						/>
+					{:else}
+						<ChipRail
+							label={$t('common.model3d.animationLabel')}
+							value={currentAnimationName}
+							options={availableAnimations.map((anim) => ({ value: anim, label: getAnimationLabel(anim) }))}
+							onChange={handleAnimationSelect}
+							progressMs={availableAnimations.length > 1 ? ANIMATION_DURATION_MS : 0}
+							progressKey={cycleToken}
+							playing={isPlayingAnimation}
+						/>
+					{/if}
 				</div>
 			{:else}
 				<div></div>
 			{/if}
 
 			<!-- Standard Camera Actions (Zoom, Auto-Rotate, Reset, Screenshot) -->
-			<div class="flex items-center gap-1 sm:gap-1.5 pointer-events-auto flex-shrink-0">
+			<div class="m3d-bar flex items-center gap-0.5 p-1 pointer-events-auto flex-shrink-0">
 				<!-- Zoom buttons visible on sm+ screens (desktop/tablet) -->
 				<button
 					on:click={zoomIn}
-					class="hidden sm:flex w-8 h-8 bg-black/75 hover:bg-black/90 backdrop-blur-md text-white rounded-lg items-center justify-center shadow-md border border-white/10 transition-colors active:scale-95"
+					class="hidden sm:flex w-8 h-8 rounded-lg flex items-center justify-center transition-colors active:scale-95 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-amber-300 text-white/80 hover:text-white hover:bg-white/10"
 					title="Zoom In"
 					aria-label="Aproximar zoom"
 				>
@@ -1016,7 +987,7 @@
 
 				<button
 					on:click={zoomOut}
-					class="hidden sm:flex w-8 h-8 bg-black/75 hover:bg-black/90 backdrop-blur-md text-white rounded-lg items-center justify-center shadow-md border border-white/10 transition-colors active:scale-95"
+					class="hidden sm:flex w-8 h-8 rounded-lg flex items-center justify-center transition-colors active:scale-95 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-amber-300 text-white/80 hover:text-white hover:bg-white/10"
 					title="Zoom Out"
 					aria-label="Afastar zoom"
 				>
@@ -1028,27 +999,22 @@
 				<!-- Auto-rotate: visible on all screens -->
 				<button
 					on:click={toggleAutoRotate}
-					class="w-7 h-7 sm:w-8 sm:h-8 bg-black/75 hover:bg-black/90 backdrop-blur-md text-white rounded-lg flex items-center justify-center shadow-md border border-white/10 transition-colors active:scale-95 {isAutoRotating ? 'text-amber-400 border-amber-500/40 ring-1 ring-amber-500/30' : ''}"
+					class="w-8 h-8 rounded-lg flex items-center justify-center transition-colors active:scale-95 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-amber-300 {isAutoRotating ? 'text-amber-400 bg-amber-400/15' : 'text-white/80 hover:text-white hover:bg-white/10'}"
 					title={isAutoRotating ? 'Parar rotação automática' : 'Iniciar rotação automática'}
-					aria-label="Rotação automática"
+					aria-label={$t('common.model3d.autoRotate')} aria-pressed={isAutoRotating}
 				>
-					<svg class="w-3.5 h-3.5 sm:w-4 sm:h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-						{#if isAutoRotating}
-							<path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 9v6m4-6v6" />
-						{:else}
-							<path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14.752 11.168l-3.197-2.132A1 1 0 0010 9.87v4.263a1 1 0 001.555.832l3.197-2.132a1 1 0 000-1.664z" />
-						{/if}
-					</svg>
+					<!-- lucide: rotate-3d -->
+					<svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16.466 7.5C15.643 4.237 13.952 2 12 2 9.239 2 7 6.477 7 12s2.239 10 5 10c.342 0 .677-.069 1-.2" /><path d="m15.194 13.707 3.814 1.86-1.86 3.814" /><path d="M19 15.57c-1.804.885-4.274 1.43-7 1.43-5.523 0-10-2.239-10-5s4.477-5 10-5c4.838 0 8.873 1.718 9.8 4" /></svg>
 				</button>
 
 				<!-- Reset camera: essential on all screens -->
 				<button
 					on:click={resetCamera}
-					class="w-7 h-7 sm:w-8 sm:h-8 bg-black/75 hover:bg-black/90 backdrop-blur-md text-white rounded-lg flex items-center justify-center shadow-md border border-white/10 transition-colors active:scale-95"
+					class="w-8 h-8 rounded-lg flex items-center justify-center transition-colors active:scale-95 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-amber-300 text-white/80 hover:text-white hover:bg-white/10"
 					title="Resetar Câmera"
 					aria-label="Resetar câmera"
 				>
-					<svg class="w-3.5 h-3.5 sm:w-4 sm:h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+					<svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
 						<path
 							stroke-linecap="round"
 							stroke-linejoin="round"
@@ -1061,11 +1027,11 @@
 				<!-- Screenshot button -->
 				<button
 					on:click={takeScreenshot}
-					class="w-7 h-7 sm:w-8 sm:h-8 bg-amber-500 hover:bg-amber-400 text-black font-bold rounded-lg flex items-center justify-center shadow-md transition-colors active:scale-95 flex-shrink-0"
+					class="w-8 h-8 rounded-lg flex items-center justify-center transition-colors active:scale-95 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-amber-300 ml-0.5 bg-amber-400 hover:bg-amber-300 text-gray-950"
 					title="Tirar Screenshot do Modelo"
 					aria-label="Tirar screenshot"
 				>
-					<svg class="w-3.5 h-3.5 sm:w-4 sm:h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+					<svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
 						<path
 							stroke-linecap="round"
 							stroke-linejoin="round"
@@ -1086,7 +1052,15 @@
 </div>
 
 <style>
-	:global(canvas) {
+	.m3d-bar {
+		background: rgb(10 10 12 / 0.72);
+		-webkit-backdrop-filter: blur(14px) saturate(1.4);
+		backdrop-filter: blur(14px) saturate(1.4);
+		border: 1px solid rgb(255 255 255 / 0.1);
+		border-radius: 0.875rem;
+		box-shadow: 0 8px 24px -10px rgb(0 0 0 / 0.55), inset 0 1px 0 rgb(255 255 255 / 0.06);
+	}
+	.m3d-root :global(canvas) {
 		display: block;
 		width: 100% !important;
 		height: 100% !important;
@@ -1094,7 +1068,7 @@
 		touch-action: none;
 	}
 
-	:global(canvas.pixelated) {
+	.m3d-root :global(canvas.pixelated) {
 		image-rendering: -webkit-optimize-contrast;
 		image-rendering: -moz-crisp-edges;
 		image-rendering: pixelated;
