@@ -53,8 +53,13 @@
 	let visible = false;
 
 	// Shared layout of the APK download buttons (primary watch APK + optional phone companion).
-	const downloadBtn =
-		'flex-1 min-w-[200px] px-6 py-3 rounded-xl font-semibold text-center transition-all flex items-center justify-center gap-2 no-underline shadow-md active:scale-98';
+	// Botões de ação em grade de colunas iguais: 3 ou 4 cabem numa linha no desktop e 2 por linha no
+	// celular. Rótulo curto + tamanho do arquivo numa 2ª linha pequena (a versão fica só no title).
+	const actionBtn =
+		'min-w-0 min-h-[52px] px-3 sm:px-4 py-2.5 rounded-xl font-semibold text-sm leading-tight text-center transition-all flex items-center justify-center gap-2 no-underline shadow-md active:scale-98 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-emerald-600';
+	const downloadBtn = actionBtn;
+	const fileInfo = (version?: string, size?: string) =>
+		[version && `v${version}`, size].filter(Boolean).join(' · ');
 
 	// Recomp/port games get the "bring your own ROM" note; other Wear OS apps (AI Wear) don't.
 	$: isGame =
@@ -572,9 +577,9 @@
 				{/if}
 
 				<!-- Action Buttons (Bottom) -->
-				<div class="flex flex-wrap gap-3 pt-5 border-t border-gray-100 mt-6">
+				<div class="action-grid grid gap-2.5 sm:gap-3 pt-5 border-t border-gray-100 mt-6">
 					{#if project.playStoreSoon}
-						<p class="m-0 flex items-center gap-2 px-4 py-3 rounded-xl bg-emerald-50 border border-emerald-200/80 text-sm font-semibold text-emerald-900">
+						<p class="m-0 col-span-full flex items-center gap-2 px-4 py-3 rounded-xl bg-emerald-50 border border-emerald-200/80 text-sm font-semibold text-emerald-900">
 							<!-- lucide: clock -->
 							<svg class="w-4 h-4 flex-shrink-0 text-emerald-600" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10" /><path d="M12 6v6l4 2" /></svg>
 							{$t('common.modal.playStoreSoon')}
@@ -585,6 +590,7 @@
 							href={project.apkUrl}
 							download
 							class="{downloadBtn} bg-emerald-600 hover:bg-emerald-700 text-white"
+							title={fileInfo(project.apkVersion, project.apkSize)}
 						>
 							<svg class="w-5 h-5 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
 								<path
@@ -594,10 +600,12 @@
 									d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-4l-4 4m0 0l-4-4m4 4V4"
 								/>
 							</svg>
-							<span>{$t(project.isWearOS ? 'common.modal.downloadApk' : 'common.modal.downloadApkAndroid')}</span>
-							{#if project.apkVersion || project.apkSize}
-								<span class="text-xs bg-emerald-800/80 px-2 py-0.5 rounded-full font-mono whitespace-nowrap">{[project.apkVersion && `v${project.apkVersion}`, project.apkSize].filter(Boolean).join(' · ')}</span>
-							{/if}
+							<span class="flex flex-col items-start text-left min-w-0">
+								<span>{$t(project.isWearOS ? 'common.modal.downloadApk' : 'common.modal.downloadApkAndroid')}</span>
+								{#if project.apkSize}
+									<span class="text-[11px] font-medium opacity-80 tabular-nums">{project.apkSize}</span>
+								{/if}
+							</span>
 						</a>
 					{/if}
 					{#if project.companionApkUrl}
@@ -605,13 +613,16 @@
 							href={project.companionApkUrl}
 							download
 							class="{downloadBtn} bg-white hover:bg-emerald-50 text-emerald-700 border border-emerald-600"
+							title={fileInfo(project.companionApkVersion, project.companionApkSize)}
 						>
 							<!-- lucide: smartphone -->
 							<svg class="w-5 h-5 flex-shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="14" height="20" x="5" y="2" rx="2" ry="2" /><path d="M12 18h.01" /></svg>
-							<span>{$t('common.modal.downloadCompanion')}</span>
-							{#if project.companionApkVersion || project.companionApkSize}
-								<span class="text-xs bg-emerald-100 text-emerald-800 px-2 py-0.5 rounded-full font-mono whitespace-nowrap">{[project.companionApkVersion && `v${project.companionApkVersion}`, project.companionApkSize].filter(Boolean).join(' · ')}</span>
-							{/if}
+							<span class="flex flex-col items-start text-left min-w-0">
+								<span>{$t('common.modal.downloadCompanion')}</span>
+								{#if project.companionApkSize}
+									<span class="text-[11px] font-medium opacity-80 tabular-nums">{project.companionApkSize}</span>
+								{/if}
+							</span>
 						</a>
 					{/if}
 					{#each project.extraDownloads ?? [] as dl}
@@ -623,10 +634,12 @@
 						>
 							<!-- lucide: monitor -->
 							<svg class="w-5 h-5 flex-shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="20" height="14" x="2" y="3" rx="2" /><line x1="8" x2="16" y1="21" y2="21" /><line x1="12" x2="12" y1="17" y2="21" /></svg>
-							<span>{dl.label}</span>
-							{#if dl.size}
-								<span class="text-xs bg-emerald-100 text-emerald-800 px-2 py-0.5 rounded-full font-mono">{dl.size}</span>
-							{/if}
+							<span class="flex flex-col items-start text-left min-w-0">
+								<span>{dl.label}</span>
+								{#if dl.size}
+									<span class="text-[11px] font-medium opacity-80 tabular-nums">{dl.size}</span>
+								{/if}
+							</span>
 						</a>
 					{/each}
 					{#if project.link}
@@ -634,7 +647,7 @@
 							href={project.link}
 							target="_blank"
 							rel="noopener noreferrer"
-							class="flex-1 min-w-[200px] px-6 py-3 bg-black text-white rounded-xl font-semibold text-center hover:bg-gray-800 active:scale-98 transition-all flex items-center justify-center gap-2 no-underline shadow-md"
+							class="{actionBtn} bg-black text-white hover:bg-gray-800"
 						>
 							<svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
 								<path
@@ -652,7 +665,7 @@
 							href={project.githubUrl}
 							target="_blank"
 							rel="noopener noreferrer"
-							class="flex-1 min-w-[200px] px-6 py-3 bg-gray-900 text-white rounded-xl font-semibold text-center hover:bg-gray-800 active:scale-98 transition-all flex items-center justify-center gap-2 no-underline shadow-md"
+							class="{actionBtn} bg-gray-900 text-white hover:bg-gray-800"
 						>
 							<svg class="w-4 h-4 fill-current" viewBox="0 0 24 24">
 								<path
@@ -794,5 +807,15 @@
 
 	.modal-backdrop-exit {
 		animation: backdropFadeOut 0.25s ease forwards;
+	}
+	/* Colunas iguais que se ajustam à quantidade de botões: até 4 numa linha no desktop, 2 no celular. */
+	.action-grid {
+		grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+	}
+	/* No celular (2 colunas), o último botão de uma quantidade ímpar ocupa a linha inteira. */
+	@media (max-width: 639px) {
+		.action-grid > :global(a:last-child:nth-child(odd)) {
+			grid-column: 1 / -1;
+		}
 	}
 </style>

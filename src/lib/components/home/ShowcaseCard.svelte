@@ -1,4 +1,5 @@
 <script lang="ts">
+	import { fitText } from '$lib/utils/fitText';
 	import { rimg } from '$lib/utils/img';
 	import { t } from '$lib/i18n';
 	import { stripHtml } from '$lib/utils/string';
@@ -102,8 +103,9 @@
 		>
 			<div class="relative z-20 w-full flex items-start justify-between gap-3 pointer-events-auto">
 				<h3
-					class="text-sm sm:text-base md:text-lg font-semibold mb-0 drop-shadow-md leading-snug line-clamp-2 max-w-[85%]"
+					class="text-sm sm:text-base md:text-lg font-semibold mb-0 drop-shadow-md leading-snug max-w-[85%]"
 					style="color: {titleColor};"
+					use:fitText={{ lines: 2, key: name }}
 				>
 					{name}
 				</h3>
@@ -147,12 +149,13 @@
 
 		<div
 			class="absolute inset-0 bg-black/90 opacity-0 group-hover:opacity-100 group-active:opacity-100 transition-all duration-300 flex flex-col items-center justify-center p-4 sm:p-6 md:p-7 gap-2.5 sm:gap-3.5 transform scale-95 group-hover:scale-100 z-40 backdrop-blur-md overflow-hidden"
+			use:fitText={{ key: description }}
 		>
-			<h5 class="text-white font-bold text-sm sm:text-base md:text-lg text-center leading-snug line-clamp-2 m-0 max-w-full">
+			<h5 data-fit class="text-white font-bold text-sm sm:text-base md:text-lg text-center leading-snug m-0 max-w-full shrink-0">
 				{name}
 			</h5>
 			{#if description}
-				<p class="text-white/80 text-xs sm:text-sm text-center leading-relaxed line-clamp-3 sm:line-clamp-4 m-0 max-w-full">
+				<p data-fit class="text-white/80 text-xs sm:text-sm text-center leading-relaxed m-0 max-w-full shrink-0">
 					{stripHtml(description)}
 				</p>
 			{/if}

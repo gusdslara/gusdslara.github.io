@@ -1,4 +1,5 @@
 <script lang="ts">
+	import { fitText } from '$lib/utils/fitText';
 	import { rimg } from '$lib/utils/img';
 	import { Motion } from 'svelte-motion';
 	import { fadeUpVariant } from '$lib/utils/animations';
@@ -31,7 +32,7 @@
 		tabindex="0"
 	>
 		{#if app.openSource ?? app.githubUrl}
-			<div class="absolute top-0 right-0 z-30 w-[150px] h-[150px] overflow-hidden pointer-events-none">
+			<div class="absolute top-0 right-0 z-30 w-[150px] h-[150px] overflow-hidden pointer-events-none transition-opacity duration-300 group-hover:opacity-0 group-active:opacity-0 group-focus-within:opacity-0">
 				<span
 					class="block absolute w-[200px] py-2 bg-green-500 text-white text-center text-xs font-medium rotate-45 top-[30px] -right-[50px] shadow-lg uppercase tracking-wider"
 				>
@@ -205,12 +206,13 @@
 		<!-- Hover Overlay -->
 		<div
 			class="absolute inset-0 bg-black/90 opacity-0 group-hover:opacity-100 group-active:opacity-100 transition-all duration-300 flex flex-col items-center justify-center p-4 sm:p-6 md:p-8 gap-2.5 sm:gap-3.5 md:gap-4 transform scale-95 group-hover:scale-100 z-20 backdrop-blur-md overflow-hidden"
+			use:fitText={{ key: app.description }}
 		>
-			<h5 class="text-white font-bold text-base sm:text-lg md:text-xl text-center leading-snug line-clamp-2 m-0 max-w-full">
+			<h5 data-fit class="text-white font-bold text-base sm:text-lg md:text-xl text-center leading-snug m-0 max-w-full shrink-0">
 				{app.name}
 			</h5>
 			{#if app.description}
-				<p class="text-white/80 text-xs sm:text-sm text-center leading-relaxed line-clamp-3 sm:line-clamp-4 m-0 max-w-full">
+				<p data-fit class="text-white/80 text-xs sm:text-sm text-center leading-relaxed m-0 max-w-full shrink-0">
 					{stripHtml(app.description)}
 				</p>
 			{/if}
@@ -232,14 +234,14 @@
 						download
 						class="bg-emerald-600 hover:bg-emerald-500 text-white px-3.5 py-1.5 sm:px-4 sm:py-2 rounded-xl text-xs sm:text-sm font-semibold transition-all no-underline shadow-lg flex items-center gap-1.5 active:scale-95"
 						on:click|stopPropagation
-						title="Baixar APK"
+						title={app.apkVersion ? `APK v${app.apkVersion}` : 'APK'}
 					>
 						<svg class="w-3.5 h-3.5 sm:w-4 sm:h-4 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
 							<path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.2" d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-4l-4 4m0 0l-4-4m4 4V4" />
 						</svg>
 						<span>Baixar APK</span>
-						{#if app.apkVersion || app.apkSize}
-							<span class="text-[10px] bg-emerald-800/80 px-1.5 py-0.5 rounded-full font-mono">{[app.apkVersion && `v${app.apkVersion}`, app.apkSize].filter(Boolean).join(' · ')}</span>
+						{#if app.apkSize}
+							<span class="text-[10px] font-medium opacity-80 tabular-nums whitespace-nowrap">{app.apkSize}</span>
 						{/if}
 					</a>
 				{/if}

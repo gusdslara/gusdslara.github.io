@@ -766,7 +766,7 @@ export const moreProjects: ProjectData[] = [
         apkSize: '77.2 MB',
         apkVersion: '0.1.8',
         extraDownloads: [
-            { label: 'Windows · Linux (release v0.1.8)', url: 'https://github.com/gusdslara/memorycardcloud-launcher/releases/tag/v0.1.8', kind: 'monitor' }
+            { label: 'Windows · Linux', url: 'https://github.com/gusdslara/memorycardcloud-launcher/releases/tag/v0.1.8', kind: 'monitor' }
         ]
     },
     {

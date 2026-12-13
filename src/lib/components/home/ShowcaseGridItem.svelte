@@ -1,4 +1,5 @@
 <script lang="ts">
+	import { fitText } from '$lib/utils/fitText';
 	import { rimg } from '$lib/utils/img';
 	import { Motion } from 'svelte-motion';
 	import { fadeUpVariant } from '$lib/utils/animations';
@@ -66,7 +67,7 @@
 				{/if}
 
 				{#if logo.openSource ?? logo.githubUrl}
-					<div class="absolute top-0 right-0 z-40 w-[90px] h-[90px] overflow-hidden pointer-events-none">
+					<div class="absolute top-0 right-0 z-40 w-[90px] h-[90px] overflow-hidden pointer-events-none transition-opacity duration-300 group-hover:opacity-0 group-active:opacity-0 group-focus-within:opacity-0">
 						<span
 							class="block absolute w-[130px] py-1 bg-green-500 text-white text-center text-[9px] font-semibold rotate-45 top-[18px] -right-[36px] shadow-md uppercase tracking-wider"
 						>
@@ -122,7 +123,7 @@
 
 				<!-- Bottom Name & Tech Badges Area (always visible, never cut off) -->
 				<div class="w-full flex flex-col items-center justify-center shrink-0 z-10 pt-0.5">
-					<span class="text-black font-semibold text-xs text-center px-1 leading-snug line-clamp-1 w-full" title={logo.name}>
+					<span class="block text-black font-semibold text-xs text-center px-1 leading-snug w-full" title={logo.name} use:fitText={{ lines: 1, key: logo.name }}>
 						{logo.name}
 					</span>
 
@@ -158,12 +159,13 @@
 
 				<div
 					class="absolute inset-0 bg-black/90 opacity-0 group-hover:opacity-100 group-active:opacity-100 transition-all duration-300 flex flex-col items-center justify-center p-2.5 sm:p-3 gap-1.5 sm:gap-2 transform scale-95 group-hover:scale-100 z-30 backdrop-blur-md overflow-hidden"
+					use:fitText={{ key: logo.description }}
 				>
-					<h5 class="text-white font-bold text-xs sm:text-sm text-center line-clamp-1 leading-snug m-0 max-w-full">
+					<h5 data-fit class="text-white font-bold text-xs sm:text-sm text-center leading-snug m-0 max-w-full shrink-0">
 						{logo.name}
 					</h5>
 					{#if logo.description}
-						<p class="text-white/80 text-[10px] sm:text-xs text-center line-clamp-2 sm:line-clamp-3 leading-tight m-0 max-w-full">
+						<p data-fit class="text-white/80 text-[10px] sm:text-xs text-center leading-tight m-0 max-w-full shrink-0">
 							{stripHtml(logo.description)}
 						</p>
 					{/if}
