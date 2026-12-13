@@ -1,4 +1,5 @@
 <script lang="ts">
+	import { rimg } from '$lib/utils/img';
 	import { readableOn } from '$lib/utils/color';
 	import { formatDescription } from '$lib/utils/richText';
 	import { onMount, onDestroy } from 'svelte';
@@ -713,7 +714,7 @@
 												on:click={(e) => onChipClick(e, tool)}
 											>
 												<img
-													src={tool.logo} loading="lazy" decoding="async"
+													{...rimg(tool.logo)} loading="lazy" decoding="async"
 													alt=""
 													class="h-4 md:h-5 w-auto object-contain"
 													style="max-height: 20px; max-width: 100px;"
@@ -836,7 +837,7 @@
 								class:opacity-90={exp.isFreelance}
 							>
 								<img
-									src={exp.logo} loading="lazy" decoding="async"
+									{...rimg(exp.logo)} loading="lazy" decoding="async"
 									alt="{exp.company} logo"
 									class="w-full h-full object-contain p-1"
 								/>

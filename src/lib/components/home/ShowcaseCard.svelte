@@ -1,4 +1,5 @@
 <script lang="ts">
+	import { rimg } from '$lib/utils/img';
 	import { t } from '$lib/i18n';
 	import { stripHtml } from '$lib/utils/string';
 	export let name: string;
@@ -73,17 +74,17 @@
 			never overflowing, whatever the card size. Centers + caps per layout
 			are chosen so (center ± half the cap) stays inside the stage.
 		-->
-		<div class="image-stage absolute top-14 sm:top-16 md:top-[4.5rem] bottom-3 sm:bottom-4 md:bottom-5 left-12 sm:left-14 md:left-16 right-3 sm:right-4 md:right-5 pointer-events-none z-0">
+		<div class="sc-image-stage absolute top-14 sm:top-16 md:top-[4.5rem] bottom-3 sm:bottom-4 md:bottom-5 left-12 sm:left-14 md:left-16 right-3 sm:right-4 md:right-5 pointer-events-none z-0">
 			{#each [1, 0] as idx}
 				{@const shot = layout[idx]}
 				<button
-					class="shot absolute pointer-events-auto cursor-zoom-in border-none bg-transparent p-0 transition-[transform,filter] duration-500 {shot.front ? 'z-20' : 'z-10 brightness-95'}"
+					class="sc-shot absolute pointer-events-auto cursor-zoom-in border-none bg-transparent p-0 transition-[transform,filter] duration-500 {shot.front ? 'z-20' : 'z-10 brightness-95'}"
 					style="left: {shot.x}%; top: {shot.y}%; --rot: {shot.rot}deg;"
 					on:click={(e) => handleImageClick(e, displayPhoneImages[idx])}
 					aria-label="{name} Screen {idx + 1}"
 				>
 					<img
-						src={displayPhoneImages[idx]}
+						{...rimg(displayPhoneImages[idx])}
 						alt="{name} Screen {idx + 1}"
 						loading="lazy"
 						decoding="async"
@@ -121,7 +122,7 @@
 								class="w-7 h-7 sm:w-8 sm:h-8 md:w-9 md:h-9 bg-white/30 backdrop-blur-md rounded-full flex items-center justify-center p-1.5 shadow-sm pointer-events-auto border border-white/20"
 							>
 								<img
-									src={logo}
+									{...rimg(logo)}
 									alt={stackImageNames[i] || 'Tech'}
 									title={stackImageNames[i] || 'Tech'}
 									loading="lazy"
@@ -182,23 +183,3 @@
 		</div>
 	</div>
 </Motion>
-
-<style>
-	.image-stage {
-		container-type: size;
-	}
-	.shot {
-		transform: translate(-50%, -50%) rotate(var(--rot));
-	}
-	.shot:hover {
-		transform: translate(-50%, -50%) rotate(var(--rot)) scale(1.04);
-		filter: brightness(1);
-	}
-	@media (prefers-reduced-motion: reduce) {
-		.shot,
-		.shot:hover {
-			transition: none;
-			transform: translate(-50%, -50%) rotate(var(--rot));
-		}
-	}
-</style>

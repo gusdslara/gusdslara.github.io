@@ -1,0 +1,19 @@
+// Estilos do ShowcaseCard em CSS global: a seção é hidratada tarde (Island), e o HTML pré-renderizado
+// precisa deles desde o primeiro paint (sem isso as capturas saem do lugar até o JS chegar).
+.sc-image-stage {
+	container-type: size;
+}
+.sc-shot {
+	transform: translate(-50%, -50%) rotate(var(--rot));
+}
+.sc-shot:hover {
+	transform: translate(-50%, -50%) rotate(var(--rot)) scale(1.04);
+	filter: brightness(1);
+}
+@media (prefers-reduced-motion: reduce) {
+	.sc-shot,
+	.sc-shot:hover {
+		transition: none;
+		transform: translate(-50%, -50%) rotate(var(--rot));
+	}
+}

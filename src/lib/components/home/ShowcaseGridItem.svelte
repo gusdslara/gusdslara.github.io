@@ -1,4 +1,5 @@
 <script lang="ts">
+	import { rimg } from '$lib/utils/img';
 	import { Motion } from 'svelte-motion';
 	import { fadeUpVariant } from '$lib/utils/animations';
 	import { getToolIcon } from '$lib/config/toolIcons';
@@ -27,11 +28,22 @@
 		transition={{ type: 'spring', stiffness: 400, damping: 10 }}
 		let:motion={hoverMotion}
 	>
-		<button
+		<!-- div role=button (e não <button>): o card contém outros botões e links, e <button> dentro de
+		     <button> faz o parser HTML reorganizar a página e quebrar a hidratação. -->
+		<div
 			use:motion
-			class="group relative p-3 md:p-3.5 rounded-xl flex items-center justify-center transition-all duration-300 overflow-hidden h-48 sm:h-52 w-full {fill ? 'lg:h-full lg:min-h-52' : ''}"
+			role="button"
+			aria-label={logo.name}
+			class="group relative p-3 md:p-3.5 rounded-xl cursor-pointer focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#dd206b] flex items-center justify-center transition-all duration-300 overflow-hidden h-48 sm:h-52 w-full {fill ? 'lg:h-full lg:min-h-52' : ''}"
 			style="background: {logo.color};"
 			on:click={() => openProjectModal(logo)}
+			on:keydown={(e) => {
+				if (e.target !== e.currentTarget) return;
+				if (e.key === 'Enter' || e.key === ' ') {
+					e.preventDefault();
+					openProjectModal(logo);
+				}
+			}}
 			tabindex="0"
 		>
 			<div
@@ -67,20 +79,20 @@
 				<div class="flex-1 w-full flex items-center justify-center pt-5 pb-0.5 relative z-10 min-h-0">
 					{#if logo.phoneImages?.length && logo.image}
                         <div class="relative w-full h-28 sm:h-32 pointer-events-none">
-                            <img src={logo.image} alt="{logo.name} — Desktop" loading="lazy" decoding="async" class="absolute right-0 top-1/2 -translate-y-1/2 w-[85%] max-h-full object-contain drop-shadow-lg rotate-[6deg] z-20 transition-transform duration-500 group-hover:rotate-[8deg]" />
-                            <img src={logo.phoneImages[0]} alt="{logo.name} — Mobile" loading="lazy" decoding="async" class="absolute left-0 top-1/2 -translate-y-1/2 h-[92%] w-auto max-w-[44%] object-contain drop-shadow-xl -rotate-[6deg] z-10 transition-transform duration-500 group-hover:-rotate-[8deg]" />
+                            <img {...rimg(logo.image)} alt="{logo.name} — Desktop" loading="lazy" decoding="async" class="absolute right-0 top-1/2 -translate-y-1/2 w-[85%] max-h-full object-contain drop-shadow-lg rotate-[6deg] z-20 transition-transform duration-500 group-hover:rotate-[8deg]" />
+                            <img {...rimg(logo.phoneImages[0])} alt="{logo.name} — Mobile" loading="lazy" decoding="async" class="absolute left-0 top-1/2 -translate-y-1/2 h-[92%] w-auto max-w-[44%] object-contain drop-shadow-xl -rotate-[6deg] z-10 transition-transform duration-500 group-hover:-rotate-[8deg]" />
                         </div>
                     {:else if logo.additionalImages && logo.additionalImages.length >= 2}
 						<div class="relative w-full h-24 sm:h-28 flex items-center justify-center pointer-events-none">
 							<img
-								src={logo.additionalImages[1]}
+								{...rimg(logo.additionalImages[1])}
 								alt="{logo.name} 2"
 								loading="lazy"
 								decoding="async"
 								class="absolute max-h-[92%] max-w-[54%] w-auto h-auto object-contain rounded-xl drop-shadow-md transition-transform duration-500 group-hover:scale-105 translate-x-3.5 sm:translate-x-4 translate-y-0.5 rotate-[8deg] group-hover:translate-y-1 group-hover:rotate-[11deg] z-10"
 							/>
 							<img
-								src={logo.additionalImages[0]}
+								{...rimg(logo.additionalImages[0])}
 								alt="{logo.name} 1"
 								loading="lazy"
 								decoding="async"
@@ -90,7 +102,7 @@
 					{:else if logo.isWearOS}
 						<div class="w-16 h-16 sm:w-20 sm:h-20 rounded-full overflow-hidden border-2 border-white/80 shadow-md bg-neutral-900 transition-transform duration-300 group-hover:scale-105">
 							<img
-								src={logo.image}
+								{...rimg(logo.image)}
 								alt={logo.name}
 								loading="lazy"
 								decoding="async"
@@ -99,7 +111,7 @@
 						</div>
 					{:else}
 						<img
-							src={logo.image}
+							{...rimg(logo.image)}
 							alt={logo.name}
 							loading="lazy"
 							decoding="async"
@@ -123,7 +135,7 @@
 										title={tech}
 									>
 										<img
-											src={getToolIcon(tech)}
+											{...rimg(getToolIcon(tech))}
 											alt={tech}
 											loading="lazy"
 											decoding="async"
@@ -181,6 +193,6 @@
 					</div>
 				</div>
 			</div>
-		</button>
+		</div>
 	</Motion>
 </Motion>

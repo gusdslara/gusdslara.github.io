@@ -90,6 +90,22 @@ The static site is generated in the `/docs` directory, which is what goes to the
 
 Run `./scripts/optimize-images.sh` after adding PNG/JPG files to `static/assets`: it creates a `.webp` next to each one (max 1920px wide, via `cwebp`) and rewrites the references in `src/` when the WebP is smaller. Originals are kept. Requires `webp` and `imagemagick` (`ffmpeg` is installed too, for video).
 
+### Responsive thumbnails
+
+Below-the-fold thumbnails use `rimg()` (`src/lib/utils/img.ts`), which swaps in a variant sized to where the image is shown (`srcset` with `1x`/`2x`). Variants are made from measured display sizes, so the layout does not change:
+
+```bash
+devctl up .                                                   # serve the build
+B=http://127.0.0.1:4173 OUT=$PWD/scripts/image-display-sizes.json bun scripts/measure-image-sizes.mjs   # needs playwright
+python3 scripts/responsive-images.py                          # writes *.wNNN.webp + src/lib/data/imageVariants.json
+```
+
+### Sections load on demand (islands)
+
+The sections below the hero (`About`, `Education`, `Showcases`, `Platforms`, `Contact`) are rendered in full in the prerendered HTML, so search engines and AI crawlers read everything without JS. In the browser, `Island.svelte` keeps that HTML and only downloads and hydrates a section when it nears the viewport, when the URL points to it (`#section`, `?project=`), or when it receives focus. The JSON-LD is injected by `hooks.server.ts`, outside the Svelte tree.
+
+Run `python3 scripts/check-html-nesting.py docs` after the build. HTML the parser rearranges (a `<button>` inside a `<button>`, a block inside `<p>`) breaks hydration and makes Svelte re-render the whole page.
+
 ### Serving locally with devctl
 
 `devctl` (in `~/dev/tools/devctl`) manages the local servers of all projects (dev, static/SSG, SSR), so no test server is left orphaned:

@@ -1,4 +1,5 @@
 <script lang="ts">
+	import { rimg } from '$lib/utils/img';
 	import { Motion } from 'svelte-motion';
 	import { fadeUpVariant } from '$lib/utils/animations';
 	import { getToolIcon } from '$lib/config/toolIcons';
@@ -67,7 +68,7 @@
 			<div class="flex items-center gap-2.5">
 				{#if app.icon}
 					<img
-						src={app.icon}
+						{...rimg(app.icon)}
 						alt=""
 						loading="lazy"
 						decoding="async"
@@ -94,7 +95,7 @@
 								title={tech}
 							>
 								<img
-									src={getToolIcon(tech)}
+									{...rimg(getToolIcon(tech))}
 									alt={tech}
 									loading="lazy"
 									decoding="async"
@@ -117,7 +118,7 @@
 					title="{app.name} - Controles"
 				>
 					<img
-						src={controlsImg}
+						{...rimg(controlsImg)}
 						alt="{app.name} controles"
 						loading="lazy"
 						decoding="async"
@@ -129,7 +130,7 @@
 					title="{app.name} - Gameplay"
 				>
 					<img
-						src={gameImg}
+						{...rimg(gameImg)}
 						alt="{app.name} gameplay"
 						loading="lazy"
 						decoding="async"
@@ -140,14 +141,14 @@
 		{:else if app.phoneImages?.length && app.image}
 			<div class="flex-shrink-0 relative w-44 sm:w-52 md:w-56 h-44 sm:h-52 md:h-56 pointer-events-none">
 				<img
-					src={app.image}
+					{...rimg(app.image)}
 					alt="{app.name} — Desktop"
 					loading="lazy"
 					decoding="async"
 					class="absolute right-0 top-1/2 -translate-y-1/2 w-[85%] h-auto object-contain rounded-lg shadow-lg rotate-[6deg] z-20 transition-transform duration-500 group-hover:rotate-[8deg]"
 				/>
 				<img
-					src={app.phoneImages[0]}
+					{...rimg(app.phoneImages[0])}
 					alt="{app.name} — Mobile"
 					loading="lazy"
 					decoding="async"
@@ -158,14 +159,14 @@
 			<!-- 16:9 game captures: two wide prints stacked diagonally, so they keep a readable size -->
 			<div class="flex-shrink-0 relative w-56 sm:w-64 md:w-72 h-44 sm:h-48 md:h-52 pointer-events-none">
 				<img
-					src={app.additionalImages[1]}
+					{...rimg(app.additionalImages[1])}
 					alt="{app.name} 2"
 					loading="lazy"
 					decoding="async"
 					class="absolute top-0 right-0 w-auto h-auto max-w-[80%] max-h-[56%] object-contain rounded-lg shadow-lg rotate-[5deg] z-10 transition-transform duration-500 group-hover:rotate-[7deg] group-hover:translate-x-1"
 				/>
 				<img
-					src={app.additionalImages[0]}
+					{...rimg(app.additionalImages[0])}
 					alt="{app.name} 1"
 					loading="lazy"
 					decoding="async"
@@ -175,14 +176,14 @@
 		{:else if app.additionalImages && app.additionalImages.length >= 2}
 			<div class="flex-shrink-0 relative w-36 sm:w-44 md:w-52 h-44 sm:h-52 md:h-56 flex items-center justify-center pointer-events-none">
 				<img
-					src={app.additionalImages[1]}
+					{...rimg(app.additionalImages[1])}
 					alt="{app.name} 2"
 					loading="lazy"
 					decoding="async"
 					class="absolute max-h-[88%] max-w-[65%] w-auto h-auto object-contain rounded-[1.1rem] drop-shadow-md transition-transform duration-500 group-hover:scale-105 translate-x-5 sm:translate-x-6 translate-y-1.5 rotate-[8deg] group-hover:translate-y-2 group-hover:rotate-[11deg] z-10"
 				/>
 				<img
-					src={app.additionalImages[0]}
+					{...rimg(app.additionalImages[0])}
 					alt="{app.name} 1"
 					loading="lazy"
 					decoding="async"
@@ -192,7 +193,7 @@
 		{:else}
 			<div class="flex-shrink-0 flex items-center justify-center">
 				<img
-					src={app.image}
+					{...rimg(app.image)}
 					alt={app.name}
 					loading="lazy"
 					decoding="async"

@@ -1,4 +1,5 @@
 <script lang="ts">
+	import { rimg } from '$lib/utils/img';
 	import { Motion } from 'svelte-motion';
 	import { fadeUpVariant } from '$lib/utils/animations';
 	import { getToolIcon } from '$lib/config/toolIcons';
@@ -72,7 +73,7 @@
 					</div>
 				{:else if imgSrc}
 					<div class="flex items-center justify-center my-4 md:hidden">
-						<img src={imgSrc} alt={imgAlt} loading="lazy" decoding="async" class="max-w-[70%] h-auto" />
+						<img {...rimg(imgSrc)} alt={imgAlt} loading="lazy" decoding="async" class="max-w-[70%] h-auto" />
 					</div>
 				{/if}
 
@@ -86,7 +87,7 @@
 
 				<div class="flex items-center gap-3 mb-4">
 					{#if icon}
-						<img src={icon} alt="" loading="lazy" decoding="async" width="48" height="48" class="w-10 h-10 md:w-12 md:h-12 flex-shrink-0 rounded-xl shadow-sm" />
+						<img {...rimg(icon)} alt="" loading="lazy" decoding="async" width="48" height="48" class="w-10 h-10 md:w-12 md:h-12 flex-shrink-0 rounded-xl shadow-sm" />
 					{/if}
 					<h3 class="text-3xl md:text-4xl font-medium m-0">{title}</h3>
 				</div>
@@ -103,7 +104,7 @@
 									title={tech}
 								>
 									<img
-										src={getToolIcon(tech)}
+										{...rimg(getToolIcon(tech))}
 										alt={tech}
 										loading="lazy"
 										decoding="async"
@@ -138,7 +139,7 @@
 				</div>
 			{:else if imgSrc}
 				<div class="hidden md:flex items-center justify-center">
-					<img src={imgSrc} alt={imgAlt} loading="lazy" decoding="async" class="max-w-full h-auto" />
+					<img {...rimg(imgSrc)} alt={imgAlt} loading="lazy" decoding="async" class="max-w-full h-auto" />
 				</div>
 			{/if}
 		</div>

@@ -1,0 +1,662 @@
+{
+ "/assets/img/logos/gustavolara.webp": {
+  "w": 40,
+  "h": 40
+ },
+ "/assets/img/avatar/perfil-transparente.webp": {
+  "w": 512,
+  "h": 683
+ },
+ "/assets/img/tools/javascript.png": {
+  "w": 20,
+  "h": 20
+ },
+ "/assets/img/tools/typescript.png": {
+  "w": 22,
+  "h": 22
+ },
+ "/assets/img/tools/python.svg": {
+  "w": 20,
+  "h": 20
+ },
+ "/assets/img/tools/java.webp": {
+  "w": 20,
+  "h": 20
+ },
+ "/assets/img/tools/kotlin-logo.png": {
+  "w": 20,
+  "h": 20
+ },
+ "/assets/img/tools/scala.webp": {
+  "w": 20,
+  "h": 20
+ },
+ "/assets/img/tools/groovy.webp": {
+  "w": 40,
+  "h": 20
+ },
+ "/assets/img/tools/swift.webp": {
+  "w": 20,
+  "h": 20
+ },
+ "/assets/img/tools/golang.webp": {
+  "w": 22,
+  "h": 22
+ },
+ "/assets/img/tools/rust.webp": {
+  "w": 20,
+  "h": 20
+ },
+ "/assets/img/tools/c.webp": {
+  "w": 20,
+  "h": 20
+ },
+ "/assets/img/tools/c++.webp": {
+  "w": 20,
+  "h": 20
+ },
+ "/assets/img/tools/angular.webp": {
+  "w": 22,
+  "h": 22
+ },
+ "/assets/img/tools/ngrx.svg": {
+  "w": 20,
+  "h": 20
+ },
+ "/assets/img/tools/svelte.webp": {
+  "w": 20,
+  "h": 20
+ },
+ "/assets/img/tools/ionic.webp": {
+  "w": 22,
+  "h": 22
+ },
+ "/assets/img/tools/tailwind.png": {
+  "w": 33,
+  "h": 20
+ },
+ "/assets/img/tools/sass-logo.svg": {
+  "w": 27,
+  "h": 20
+ },
+ "/assets/img/tools/flutter_logo.svg": {
+  "w": 16,
+  "h": 20
+ },
+ "/assets/img/tools/android.svg": {
+  "w": 20,
+  "h": 20
+ },
+ "/assets/img/tools/pic_jetpack_compose.webp": {
+  "w": 20,
+  "h": 20
+ },
+ "/assets/img/tools/swiftui.webp": {
+  "w": 20,
+  "h": 20
+ },
+ "/assets/img/tools/qt.webp": {
+  "w": 20,
+  "h": 20
+ },
+ "/assets/img/tools/lvgl.webp": {
+  "w": 20,
+  "h": 20
+ },
+ "/assets/img/tools/tauri.webp": {
+  "w": 20,
+  "h": 20
+ },
+ "/assets/img/tools/d3.svg": {
+  "w": 20,
+  "h": 20
+ },
+ "/assets/img/tools/highchart-logo.png": {
+  "w": 21,
+  "h": 20
+ },
+ "/assets/img/tools/chartjs.png": {
+  "w": 20,
+  "h": 20
+ },
+ "/assets/img/tools/nodejs.webp": {
+  "w": 22,
+  "h": 22
+ },
+ "/assets/img/tools/express.webp": {
+  "w": 20,
+  "h": 20
+ },
+ "/assets/img/tools/nestjs.webp": {
+  "w": 20,
+  "h": 20
+ },
+ "/assets/img/tools/prisma.webp": {
+  "w": 20,
+  "h": 20
+ },
+ "/assets/img/tools/sequelize.webp": {
+  "w": 20,
+  "h": 20
+ },
+ "/assets/img/tools/springboot.webp": {
+  "w": 22,
+  "h": 22
+ },
+ "/assets/img/tools/quarkus.webp": {
+  "w": 22,
+  "h": 22
+ },
+ "/assets/img/tools/micronaut.png": {
+  "w": 20,
+  "h": 20
+ },
+ "/assets/img/tools/fiber.webp": {
+  "w": 40,
+  "h": 20
+ },
+ "/assets/img/tools/grpc.webp": {
+  "w": 20,
+  "h": 20
+ },
+ "/assets/img/tools/dotnet.svg": {
+  "w": 22,
+  "h": 22
+ },
+ "/assets/img/tools/postgres.webp": {
+  "w": 22,
+  "h": 22
+ },
+ "/assets/img/tools/mysql.webp": {
+  "w": 20,
+  "h": 20
+ },
+ "/assets/img/tools/oracledb.png": {
+  "w": 20,
+  "h": 20
+ },
+ "/assets/img/tools/mongodb.webp": {
+  "w": 20,
+  "h": 20
+ },
+ "/assets/img/tools/redis.webp": {
+  "w": 20,
+  "h": 20
+ },
+ "/assets/img/tools/supabase.svg": {
+  "w": 20,
+  "h": 20
+ },
+ "/assets/img/tools/influxdb.svg": {
+  "w": 20,
+  "h": 20
+ },
+ "/assets/img/tools/neo4j.webp": {
+  "w": 18,
+  "h": 20
+ },
+ "/assets/img/tools/chromadb.webp": {
+  "w": 31,
+  "h": 20
+ },
+ "/assets/img/tools/firebase.webp": {
+  "w": 20,
+  "h": 20
+ },
+ "/assets/img/tools/docker.webp": {
+  "w": 22,
+  "h": 22
+ },
+ "/assets/img/tools/kubernetes.webp": {
+  "w": 21,
+  "h": 20
+ },
+ "/assets/img/tools/terraform.webp": {
+  "w": 20,
+  "h": 20
+ },
+ "/assets/img/tools/aws.webp": {
+  "w": 20,
+  "h": 20
+ },
+ "/assets/img/tools/azure.webp": {
+  "w": 20,
+  "h": 20
+ },
+ "/assets/img/tools/google-cloud.webp": {
+  "w": 20,
+  "h": 20
+ },
+ "/assets/img/tools/kafka.webp": {
+  "w": 12,
+  "h": 20
+ },
+ "/assets/img/tools/rabbitmq.webp": {
+  "w": 20,
+  "h": 20
+ },
+ "/assets/img/tools/github.webp": {
+  "w": 20,
+  "h": 20
+ },
+ "/assets/img/tools/maven.webp": {
+  "w": 20,
+  "h": 20
+ },
+ "/assets/img/tools/gradle.webp": {
+  "w": 20,
+  "h": 20
+ },
+ "/assets/img/tools/elk%20stack.png": {
+  "w": 20,
+  "h": 20
+ },
+ "/assets/img/tools/sonarqube.webp": {
+  "w": 21,
+  "h": 20
+ },
+ "/assets/img/tools/fastapi.webp": {
+  "w": 22,
+  "h": 22
+ },
+ "/assets/img/tools/pytorch.webp": {
+  "w": 20,
+  "h": 20
+ },
+ "/assets/img/tools/tensorflow.webp": {
+  "w": 20,
+  "h": 20
+ },
+ "/assets/img/tools/tensorflowjs.png": {
+  "w": 21,
+  "h": 20
+ },
+ "/assets/img/tools/langchain.webp": {
+  "w": 20,
+  "h": 20
+ },
+ "/assets/img/tools/llamaindex.webp": {
+  "w": 20,
+  "h": 20
+ },
+ "/assets/img/tools/ollama.webp": {
+  "w": 20,
+  "h": 20
+ },
+ "/assets/img/tools/mcpserver.webp": {
+  "w": 20,
+  "h": 20
+ },
+ "/assets/img/tools/opencv.webp": {
+  "w": 20,
+  "h": 20
+ },
+ "/assets/img/tools/pandas.webp": {
+  "w": 20,
+  "h": 20
+ },
+ "/assets/img/tools/numpy.webp": {
+  "w": 20,
+  "h": 20
+ },
+ "/assets/img/tools/mqtt.webp": {
+  "w": 20,
+  "h": 20
+ },
+ "/assets/img/tools/git.webp": {
+  "w": 20,
+  "h": 20
+ },
+ "/assets/img/tools/vscode.webp": {
+  "w": 20,
+  "h": 20
+ },
+ "/assets/img/tools/intellij.webp": {
+  "w": 20,
+  "h": 20
+ },
+ "/assets/img/tools/datagrip.webp": {
+  "w": 20,
+  "h": 20
+ },
+ "/assets/img/tools/figma.svg": {
+  "w": 13,
+  "h": 20
+ },
+ "/assets/img/tools/gimp.webp": {
+  "w": 20,
+  "h": 20
+ },
+ "/assets/img/tools/unity.webp": {
+  "w": 20,
+  "h": 20
+ },
+ "/assets/img/tools/blender.webp": {
+  "w": 20,
+  "h": 20
+ },
+ "/assets/img/tools/threejs.webp": {
+  "w": 20,
+  "h": 20
+ },
+ "/assets/img/logos/simbium_logo.webp": {
+  "w": 48,
+  "h": 48
+ },
+ "/assets/img/logos/qima_logo.webp": {
+  "w": 48,
+  "h": 48
+ },
+ "/assets/img/logos/umbler.webp": {
+  "w": 48,
+  "h": 48
+ },
+ "/assets/img/logos/henriquesantana_logo.svg": {
+  "w": 48,
+  "h": 48
+ },
+ "/assets/img/logos/maminfo_logo.webp": {
+  "w": 48,
+  "h": 48
+ },
+ "/assets/img/logos/totemti_logo.webp": {
+  "w": 48,
+  "h": 48
+ },
+ "/assets/img/logos/arloesitech_logo.webp": {
+  "w": 48,
+  "h": 48
+ },
+ "/assets/img/logos/accenture_logo.webp": {
+  "w": 48,
+  "h": 48
+ },
+ "/assets/img/logos/tcemt_logo.webp": {
+  "w": 48,
+  "h": 48
+ },
+ "/assets/img/logos/abaco_logo.webp": {
+  "w": 48,
+  "h": 48
+ },
+ "/assets/img/logos/ifmt_logo.webp": {
+  "w": 48,
+  "h": 48
+ },
+ "/assets/img/clients/simbium.webp": {
+  "w": 430,
+  "h": 212
+ },
+ "/assets/img/clients/simbium-logo.webp": {
+  "w": 126,
+  "h": 130
+ },
+ "/assets/img/clients/educanoas2.webp": {
+  "w": 125,
+  "h": 238
+ },
+ "/assets/img/clients/educanoas1.webp": {
+  "w": 125,
+  "h": 238
+ },
+ "/assets/img/tools/android.webp": {
+  "w": 22,
+  "h": 22
+ },
+ "/assets/img/tools/apple.svg": {
+  "w": 22,
+  "h": 22
+ },
+ "/assets/img/tools/cordova.webp": {
+  "w": 22,
+  "h": 22
+ },
+ "/assets/img/clients/myqima-nc-screen.webp": {
+  "w": 216,
+  "h": 105
+ },
+ "/assets/img/clients/myqima-dashboard.webp": {
+  "w": 351,
+  "h": 218
+ },
+ "/assets/img/clients/sucesso360-dashboard.webp": {
+  "w": 430,
+  "h": 212
+ },
+ "/assets/img/clients/sucesso360-login.webp": {
+  "w": 194,
+  "h": 94
+ },
+ "/assets/img/apps/meutempero-criacao-personagem.webp": {
+  "w": 207,
+  "h": 116
+ },
+ "/assets/img/apps/meutempero-tela-titulo.webp": {
+  "w": 207,
+  "h": 116
+ },
+ "/assets/img/tools/webrtc.webp": {
+  "w": 18,
+  "h": 18
+ },
+ "/assets/img/apps/bitez-character-creation.webp": {
+  "w": 207,
+  "h": 116
+ },
+ "/assets/img/apps/bitez-menu.webp": {
+  "w": 207,
+  "h": 116
+ },
+ "/assets/img/apps/tropicalia-launcher-desktop-home.webp": {
+  "w": 190,
+  "h": 99
+ },
+ "/assets/img/apps/tropicalia-launcher-mobile-home.webp": {
+  "w": 95,
+  "h": 206
+ },
+ "/assets/img/illustrations/memorycard-digital.webp": {
+  "w": 196,
+  "h": 80
+ },
+ "/assets/img/apps/homestream-desktop.webp": {
+  "w": 286,
+  "h": 128
+ },
+ "/assets/img/apps/homestream-mobile.webp": {
+  "w": 54,
+  "h": 118
+ },
+ "/assets/img/apps/wearos/icons/wearai.webp": {
+  "w": 40,
+  "h": 40
+ },
+ "/assets/img/tools/jetpackcompose.svg": {
+  "w": 18,
+  "h": 18
+ },
+ "/assets/img/apps/wearos/wearai-01-home.webp": {
+  "w": 108,
+  "h": 108
+ },
+ "/assets/img/apps/wearos/wearai-09-live-call-speaking.webp": {
+  "w": 108,
+  "h": 108
+ },
+ "/assets/img/apps/kidtube-icon.webp": {
+  "w": 40,
+  "h": 40
+ },
+ "/assets/img/tools/pic_architecture_components.png": {
+  "w": 18,
+  "h": 18
+ },
+ "/assets/img/apps/kidtube-tv-inicio.webp": {
+  "w": 190,
+  "h": 107
+ },
+ "/assets/img/apps/kidtube-mobile-inicio.webp": {
+  "w": 99,
+  "h": 206
+ },
+ "/assets/img/apps/tropicalia-landing-2.webp": {
+  "w": 51,
+  "h": 103
+ },
+ "/assets/img/apps/tropicalia-landing-1.webp": {
+  "w": 52,
+  "h": 108
+ },
+ "/assets/img/apps/server.webp": {
+  "w": 80,
+  "h": 80
+ },
+ "/assets/img/apps/wearos/icons/ctr.webp": {
+  "w": 40,
+  "h": 40
+ },
+ "/assets/img/tools/sdl.svg": {
+  "w": 18,
+  "h": 18
+ },
+ "/assets/img/tools/opengl.svg": {
+  "w": 18,
+  "h": 18
+ },
+ "/assets/img/apps/wearos/ctr-round-controls.webp": {
+  "w": 108,
+  "h": 108
+ },
+ "/assets/img/apps/wearos/ctr-round-cove.webp": {
+  "w": 108,
+  "h": 108
+ },
+ "/assets/img/apps/wearos/icons/smw.webp": {
+  "w": 40,
+  "h": 40
+ },
+ "/assets/img/apps/wearos/smw-round-controls.webp": {
+  "w": 108,
+  "h": 108
+ },
+ "/assets/img/apps/wearos/smw-round-1.webp": {
+  "w": 108,
+  "h": 108
+ },
+ "/assets/img/apps/wearos/icons/firered.webp": {
+  "w": 40,
+  "h": 40
+ },
+ "/assets/img/tools/lua.svg": {
+  "w": 18,
+  "h": 18
+ },
+ "/assets/img/apps/wearos/pkmn-round-controls.webp": {
+  "w": 108,
+  "h": 108
+ },
+ "/assets/img/apps/wearos/pkmn-round-battle-charmander.webp": {
+  "w": 108,
+  "h": 108
+ },
+ "/assets/img/apps/wearos/icons/mgs.webp": {
+  "w": 40,
+  "h": 40
+ },
+ "/assets/img/apps/wearos/mgs-round-controls.webp": {
+  "w": 108,
+  "h": 108
+ },
+ "/assets/img/apps/wearos/mgs-round-circular.webp": {
+  "w": 108,
+  "h": 108
+ },
+ "/assets/3dmodels/meta_quest_3.webp": {
+  "w": 126,
+  "h": 80
+ },
+ "/assets/3dmodels/cuiaba-catedral-bom-jesus.webp": {
+  "w": 107,
+  "h": 80
+ },
+ "/assets/img/apps/wearos/icons/ffta.webp": {
+  "w": 40,
+  "h": 40
+ },
+ "/assets/img/apps/wearos/ffta-wear-05-story.webp": {
+  "w": 108,
+  "h": 108
+ },
+ "/assets/img/apps/wearos/ffta-wear-07-battle-move.webp": {
+  "w": 108,
+  "h": 108
+ },
+ "/assets/img/apps/wearos/icons/smbjr.webp": {
+  "w": 40,
+  "h": 40
+ },
+ "/assets/img/apps/wearos/smbjr-wear-02-title.webp": {
+  "w": 108,
+  "h": 108
+ },
+ "/assets/img/apps/wearos/smbjr-wear-12-rolling.webp": {
+  "w": 108,
+  "h": 108
+ },
+ "/assets/3dmodels/cuiaba-palacio-da-instrucao.webp": {
+  "w": 107,
+  "h": 80
+ },
+ "/assets/3dmodels/cuiaba-onibus-urbano.webp": {
+  "w": 107,
+  "h": 80
+ },
+ "/assets/3dmodels/cuiaba-casario-historico-row.webp": {
+  "w": 107,
+  "h": 80
+ },
+ "/assets/3dmodels/bitez/thumb-zombies.webp": {
+  "w": 120,
+  "h": 80
+ },
+ "/assets/3dmodels/bitez/thumb-survivors.webp": {
+  "w": 120,
+  "h": 80
+ },
+ "/assets/3dmodels/bitez/thumb-safehouse.webp": {
+  "w": 120,
+  "h": 80
+ },
+ "/assets/img/illustrations/unrender.png": {
+  "w": 466,
+  "h": 116
+ },
+ "/assets/img/tools/pixijs.webp": {
+  "w": 18,
+  "h": 18
+ },
+ "/assets/img/apps/whatscenter-mobile-disparos.webp": {
+  "w": 140,
+  "h": 313
+ },
+ "/assets/img/apps/whatscenter-mobile-automacao.webp": {
+  "w": 140,
+  "h": 313
+ },
+ "/assets/img/apps/whatscenter-icon.webp": {
+  "w": 48,
+  "h": 48
+ },
+ "/assets/img/tools/sqlite.svg": {
+  "w": 18,
+  "h": 18
+ },
+ "/assets/svg/icons/social/github.svg": {
+  "w": 16,
+  "h": 16
+ },
+ "/assets/svg/icons/social/linkedin.svg": {
+  "w": 16,
+  "h": 16
+ }
+}

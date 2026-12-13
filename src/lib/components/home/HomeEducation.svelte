@@ -1,4 +1,5 @@
 <script lang="ts">
+	import { rimg } from '$lib/utils/img';
 	import { readableOn } from '$lib/utils/color';
 	import { formatDescription } from '$lib/utils/richText';
 	import { onMount } from 'svelte';
@@ -108,7 +109,7 @@
 							class="absolute left-0 top-0 w-12 h-12 rounded-full flex items-center justify-center shadow-md overflow-hidden bg-white z-10"
 						>
 							<img
-								src={edu.logo} loading="lazy" decoding="async"
+								{...rimg(edu.logo)} loading="lazy" decoding="async"
 								alt="{edu.institution} logo"
 								class="w-full h-full object-contain p-1"
 							/>

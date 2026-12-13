@@ -1,4 +1,5 @@
 <script lang="ts">
+	import { rimg } from '$lib/utils/img';
 	export let images: string[] = [];
 	export let name: string = 'Wear OS';
 	export let maxVisible: number = 5;
@@ -135,7 +136,7 @@
 						class="w-24 h-24 sm:w-32 sm:h-32 md:w-36 md:h-36 rounded-full overflow-hidden bg-gray-100 shadow-lg border-2 transition-all duration-300 {item.isCenter ? 'border-emerald-500 shadow-emerald-500/25 ring-4 ring-emerald-500/20' : 'border-gray-200 hover:border-gray-300'}"
 					>
 						<img
-							src={item.src}
+							{...rimg(item.src)}
 							alt="{name} - Tela {item.originalIndex + 1}"
 							loading="eager"
 							decoding="async"
