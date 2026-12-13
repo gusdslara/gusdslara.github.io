@@ -585,7 +585,7 @@
 				case 0:
 					// With roof -> Open All (doors, windows, furniture)
 					playSafehouseAction('Open_All', 0.25);
-					showFeedback('Portas, Janelas e Móveis Abertos');
+					showFeedback($t('common.model3d.toast.doorsOpen'));
 					buildingStep = 1;
 					buildingTimer = setTimeout(runBuildingStep, 5000);
 					break;
@@ -593,7 +593,7 @@
 				case 1:
 					// With roof -> Close All
 					playSafehouseAction('Close_All', 0.25);
-					showFeedback('Fechando Tudo');
+					showFeedback($t('common.model3d.toast.closingAll'));
 					buildingStep = 2;
 					buildingTimer = setTimeout(runBuildingStep, 1500);
 					break;
@@ -601,7 +601,7 @@
 				case 2:
 					// Transition -> Smoothly lift roof to inspect interior cutaway
 					playSafehouseAction('Roof_Lift_Inspect', 0.3);
-					showFeedback('Levantando Teto (Visão Interna)');
+					showFeedback($t('common.model3d.toast.roofUp'));
 					buildingStep = 3;
 					buildingTimer = setTimeout(runBuildingStep, 2000);
 					break;
@@ -609,7 +609,7 @@
 				case 3:
 					// Without roof (interior cutaway) -> Open All (doors, windows, all furniture inside)
 					playSafehouseAction('Open_All', 0.25);
-					showFeedback('Interior e Compartimentos Abertos');
+					showFeedback($t('common.model3d.toast.interiorOpen'));
 					buildingStep = 4;
 					buildingTimer = setTimeout(runBuildingStep, 5000);
 					break;
@@ -617,7 +617,7 @@
 				case 4:
 					// Without roof -> Close All
 					playSafehouseAction('Close_All', 0.25);
-					showFeedback('Fechando Móveis');
+					showFeedback($t('common.model3d.toast.closingFurniture'));
 					buildingStep = 5;
 					buildingTimer = setTimeout(runBuildingStep, 1500);
 					break;
@@ -625,7 +625,7 @@
 				case 5:
 					// Transition -> Smoothly land roof back on house
 					playSafehouseAction('Roof_Restore', 0.3);
-					showFeedback('Descendo Teto');
+					showFeedback($t('common.model3d.toast.roofDown'));
 					buildingStep = 0;
 					buildingTimer = setTimeout(runBuildingStep, 2000);
 					break;
@@ -636,7 +636,7 @@
 				case 0:
 					const openClip = currentClips.find((c) => c.name === 'Open_Furniture' || c.name === 'Open_All') || currentClips[0];
 					playSafehouseAction(openClip.name, 0.25);
-					showFeedback('Todos Móveis Abertos');
+					showFeedback($t('common.model3d.toast.furnitureOpen'));
 					buildingStep = 1;
 					buildingTimer = setTimeout(runBuildingStep, 5000);
 					break;
@@ -644,7 +644,7 @@
 				case 1:
 					const closeClip = currentClips.find((c) => c.name === 'Close_All') || currentClips[1] || currentClips[0];
 					playSafehouseAction(closeClip.name, 0.25);
-					showFeedback('Fechando Móveis');
+					showFeedback($t('common.model3d.toast.closingFurniture'));
 					buildingStep = 0;
 					buildingTimer = setTimeout(runBuildingStep, 2000);
 					break;
@@ -659,7 +659,7 @@
 
 		if (mode === 'cycle') {
 			startBuildingCycle(100);
-			showFeedback('Ciclo Automático');
+			showFeedback($t('common.model3d.toast.cycle'));
 		} else if (mode === 'open') {
 			isPlayingAnimation = true;
 			if (hasRoofObject) {
@@ -667,13 +667,13 @@
 				setTimeout(() => {
 					if (buildingCycleMode === 'open') {
 						playSafehouseAction('Open_All', 0.25);
-						showFeedback('Aberto (Fixo)');
+						showFeedback($t('common.model3d.toast.openFixed'));
 					}
 				}, 1200);
 			} else {
 				const openClip = currentClips.find((c) => c.name === 'Open_Furniture' || c.name === 'Open_All') || currentClips[0];
 				if (openClip) playSafehouseAction(openClip.name, 0.25);
-				showFeedback('Aberto (Fixo)');
+				showFeedback($t('common.model3d.toast.openFixed'));
 			}
 		} else if (mode === 'closed') {
 			isPlayingAnimation = true;
@@ -681,7 +681,7 @@
 			if (hasRoofObject) {
 				playSafehouseAction('Roof_Restore', 0.3);
 			}
-			showFeedback('Fechado (Fixo)');
+			showFeedback($t('common.model3d.toast.closedFixed'));
 		}
 	}
 
@@ -702,7 +702,7 @@
 				clearBuildingCycle();
 				if (currentAction) currentAction.paused = true;
 				isPlayingAnimation = false;
-				showFeedback('Pausado');
+				showFeedback($t('common.model3d.toast.paused'));
 			} else {
 				if (currentAction) currentAction.paused = false;
 				setBuildingMode('cycle');
@@ -715,12 +715,12 @@
 			currentAction.paused = true;
 			isPlayingAnimation = false;
 			clearAnimationCycle();
-			showFeedback('Pausado');
+			showFeedback($t('common.model3d.toast.paused'));
 		} else {
 			currentAction.paused = false;
 			isPlayingAnimation = true;
 			startAnimationCycle(ANIMATION_DURATION_MS);
-			showFeedback('Reproduzindo');
+			showFeedback($t('common.model3d.toast.playing'));
 		}
 	}
 
@@ -774,7 +774,7 @@
 		camera.position.copy(initialCameraPosition);
 		controls.target.copy(initialCameraTarget);
 		controls.update();
-		showFeedback('Câmera Resetada');
+		showFeedback($t('common.model3d.toast.cameraReset'));
 	}
 
 	function zoomIn() {
@@ -819,7 +819,7 @@
 		link.download = `modelo-3d-${Date.now()}.png`;
 		link.href = dataURL;
 		link.click();
-		showFeedback('Captura salva!');
+		showFeedback($t('common.model3d.toast.saved'));
 	}
 </script>
 
@@ -828,7 +828,7 @@
 	class="m3d-root relative w-full h-[350px] sm:h-[420px] md:h-[480px] rounded-2xl overflow-hidden select-none bg-transparent"
 	bind:this={container}
 	role="region"
-	aria-label="3D Model Viewer"
+	aria-label={$t('common.model3d.viewer')}
 >
 	<!-- Loading Spinner -->
 	{#if loading}
@@ -875,7 +875,7 @@
 				{$t('common.model3d.error')}
 			</p>
 			{#if fallbackImage}
-				<img src={fallbackImage} alt="Fallback" class="max-h-32 opacity-60 grayscale mt-4 rounded-lg shadow-sm" />
+				<img src={fallbackImage} alt={$t('common.model3d.fallbackAlt')} class="max-h-32 opacity-60 grayscale mt-4 rounded-lg shadow-sm" />
 			{:else}
 				<p class="text-gray-500 text-sm">{$t('common.model3d.checkPath')}</p>
 			{/if}
@@ -977,8 +977,8 @@
 				<button
 					on:click={zoomIn}
 					class="hidden sm:flex w-8 h-8 rounded-lg flex items-center justify-center transition-colors active:scale-95 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-amber-300 text-white/80 hover:text-white hover:bg-white/10"
-					title="Zoom In"
-					aria-label="Aproximar zoom"
+					title={$t('common.model3d.zoomIn')}
+					aria-label={$t('common.model3d.zoomIn')}
 				>
 					<svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
 						<path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 6v12m6-6H6" />
@@ -988,8 +988,8 @@
 				<button
 					on:click={zoomOut}
 					class="hidden sm:flex w-8 h-8 rounded-lg flex items-center justify-center transition-colors active:scale-95 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-amber-300 text-white/80 hover:text-white hover:bg-white/10"
-					title="Zoom Out"
-					aria-label="Afastar zoom"
+					title={$t('common.model3d.zoomOut')}
+					aria-label={$t('common.model3d.zoomOut')}
 				>
 					<svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
 						<path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M18 12H6" />
@@ -1000,7 +1000,7 @@
 				<button
 					on:click={toggleAutoRotate}
 					class="w-8 h-8 rounded-lg flex items-center justify-center transition-colors active:scale-95 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-amber-300 {isAutoRotating ? 'text-amber-400 bg-amber-400/15' : 'text-white/80 hover:text-white hover:bg-white/10'}"
-					title={isAutoRotating ? 'Parar rotação automática' : 'Iniciar rotação automática'}
+					title={$t('common.model3d.autoRotate')}
 					aria-label={$t('common.model3d.autoRotate')} aria-pressed={isAutoRotating}
 				>
 					<!-- lucide: rotate-3d -->
@@ -1011,8 +1011,8 @@
 				<button
 					on:click={resetCamera}
 					class="w-8 h-8 rounded-lg flex items-center justify-center transition-colors active:scale-95 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-amber-300 text-white/80 hover:text-white hover:bg-white/10"
-					title="Resetar Câmera"
-					aria-label="Resetar câmera"
+					title={$t('common.model3d.resetCamera')}
+					aria-label={$t('common.model3d.resetCamera')}
 				>
 					<svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
 						<path
@@ -1028,8 +1028,8 @@
 				<button
 					on:click={takeScreenshot}
 					class="w-8 h-8 rounded-lg flex items-center justify-center transition-colors active:scale-95 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-amber-300 ml-0.5 bg-amber-400 hover:bg-amber-300 text-gray-950"
-					title="Tirar Screenshot do Modelo"
-					aria-label="Tirar screenshot"
+					title={$t('common.model3d.screenshot')}
+					aria-label={$t('common.model3d.screenshot')}
 				>
 					<svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
 						<path

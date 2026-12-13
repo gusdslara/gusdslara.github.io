@@ -1,5 +1,5 @@
 <script lang="ts">
-	import { locale } from '$lib/i18n';
+	import { locale, t } from '$lib/i18n';
 	import { HTML_LANG, LANG_STORAGE_KEY, localePath } from '$lib/i18n/config';
 	import type { Language } from '$lib/i18n/dictionaries';
 	import { goto } from '$app/navigation';
@@ -53,7 +53,7 @@
 	<button
 		on:click|stopPropagation={toggle}
 		class="{isMobile ? 'w-full justify-between px-4 py-3 bg-gray-50 border-gray-100' : 'px-3 py-1.5 bg-white/50 backdrop-blur-md hover:bg-white/70 border-white/20'} flex items-center gap-2 border rounded-xl text-sm font-medium text-black transition-all duration-300"
-		aria-label="Select Language"
+		aria-label={$t('common.ui.selectLanguage')}
 		aria-haspopup="true"
 		aria-expanded={isOpen}
 	>

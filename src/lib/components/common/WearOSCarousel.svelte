@@ -1,4 +1,5 @@
 <script lang="ts">
+	import { t } from '$lib/i18n';
 	import { rimg } from '$lib/utils/img';
 	export let images: string[] = [];
 	export let name: string = 'Wear OS';
@@ -100,7 +101,7 @@
 	on:touchstart={handleTouchStart}
 	on:touchend={handleTouchEnd}
 	role="group"
-	aria-label="Carrossel Wear OS"
+	aria-label={$t('common.ui.wearCarousel')}
 >
 	<!-- Carousel Row: Controls + Centered Watch Prints -->
 	<div class="relative w-full flex items-center justify-between gap-2 sm:gap-3">
@@ -110,8 +111,8 @@
 				type="button"
 				class="flex-shrink-0 w-8 h-8 sm:w-9 sm:h-9 rounded-full bg-white hover:bg-gray-100 text-gray-700 shadow-sm border border-gray-200/90 flex items-center justify-center transition-all active:scale-95 cursor-pointer z-10"
 				on:click|stopPropagation={prev}
-				aria-label="Anterior"
-				title="Anterior"
+				aria-label={$t('common.ui.previous')}
+				title={$t('common.ui.previous')}
 			>
 				<svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
 					<path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M15 19l-7-7 7-7" />
@@ -153,8 +154,8 @@
 				type="button"
 				class="flex-shrink-0 w-8 h-8 sm:w-9 sm:h-9 rounded-full bg-white hover:bg-gray-100 text-gray-700 shadow-sm border border-gray-200/90 flex items-center justify-center transition-all active:scale-95 cursor-pointer z-10"
 				on:click|stopPropagation={next}
-				aria-label="Próximo"
-				title="Próximo"
+				aria-label={$t('common.ui.next')}
+				title={$t('common.ui.next')}
 			>
 				<svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
 					<path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M9 5l7 7-7 7" />
@@ -171,7 +172,7 @@
 					type="button"
 					class="h-1.5 rounded-full transition-all duration-300 cursor-pointer {idx === currentIndex ? 'w-4 bg-emerald-500' : 'w-1.5 bg-gray-300 hover:bg-gray-400'}"
 					on:click|stopPropagation={() => goTo(idx)}
-					aria-label="Ir para tela #{idx + 1}"
+					aria-label={$t('common.ui.goToScreen', { n: idx + 1 })}
 				/>
 			{/each}
 		</div>

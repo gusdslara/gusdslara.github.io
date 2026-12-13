@@ -118,8 +118,8 @@
 			list.push({
 				type: 'model',
 				src: p.modelPath,
-				alt: `Modelo 3D - ${p.name}`,
-				label: 'Modelo 3D Interativo'
+				alt: $t('common.ui.modelAlt', { name: p.name }),
+				label: $t('common.ui.model3dSlide')
 			});
 		}
 
@@ -128,8 +128,8 @@
 			list.push({
 				type: 'video',
 				src: p.videoUrl,
-				alt: `Vídeo - ${p.name}`,
-				label: 'Vídeo Demonstrativo'
+				alt: $t('common.ui.videoAlt', { name: p.name }),
+				label: $t('common.ui.videoSlide')
 			});
 		}
 
@@ -306,8 +306,8 @@
 					<button
 						on:click={closeModal}
 						class="flex-shrink-0 w-11 h-11 sm:w-12 sm:h-12 flex items-center justify-center rounded-2xl bg-gray-100 hover:bg-gray-200 text-gray-600 hover:text-black transition-all active:scale-95 shadow-xs"
-						aria-label="Close modal"
-						title="Fechar modal (Esc)"
+						aria-label={$t('common.ui.close')}
+						title={$t('common.ui.closeModalEsc')}
 					>
 						<svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
 							<path
@@ -444,7 +444,7 @@
 							{#if slides.length > 1}
 								<button
 									class="absolute left-2.5 sm:left-3 top-1/2 -translate-y-1/2 w-9 h-9 sm:w-11 sm:h-11 rounded-full bg-white/85 hover:bg-white text-gray-800 shadow-lg backdrop-blur-md flex items-center justify-center transition-all opacity-85 hover:opacity-100 hover:scale-105 active:scale-95 border border-white/60 z-10 {slides[currentSlide]?.type === 'model' ? 'hidden md:flex' : ''}"
-									aria-label="Slide anterior"
+									aria-label={$t('common.ui.prevSlide')}
 									on:click|stopPropagation={prevSlide}
 								>
 									<svg class="w-5 h-5 sm:w-6 sm:h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
@@ -454,7 +454,7 @@
 
 								<button
 									class="absolute right-2.5 sm:right-3 top-1/2 -translate-y-1/2 w-9 h-9 sm:w-11 sm:h-11 rounded-full bg-white/85 hover:bg-white text-gray-800 shadow-lg backdrop-blur-md flex items-center justify-center transition-all opacity-85 hover:opacity-100 hover:scale-105 active:scale-95 border border-white/60 z-10 {slides[currentSlide]?.type === 'model' ? 'hidden md:flex' : ''}"
-									aria-label="Próximo slide"
+									aria-label={$t('common.ui.nextSlide')}
 									on:click|stopPropagation={nextSlide}
 								>
 									<svg class="w-5 h-5 sm:w-6 sm:h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
@@ -468,7 +468,7 @@
 										{#each slides as _, idx}
 											<button
 												class="w-2 h-2 rounded-full transition-all {idx === currentSlide ? 'w-5 bg-white' : 'bg-white/50 hover:bg-white/80'}"
-												aria-label="Ir para o slide {idx + 1}"
+												aria-label={$t('common.ui.goToSlide', { n: idx + 1 })}
 												on:click|stopPropagation={() => goToSlide(idx)}
 											/>
 										{/each}
@@ -484,7 +484,7 @@
 									<button
 										class="relative flex-shrink-0 w-16 h-12 sm:w-20 sm:h-14 rounded-xl overflow-hidden border-2 transition-all bg-gray-100 p-0.5 {idx === currentSlide ? 'border-[#dd206b] ring-2 ring-[#dd206b]/30 scale-105' : 'border-gray-200 opacity-60 hover:opacity-100'}"
 										on:click={() => goToSlide(idx)}
-										aria-label="Ver miniatura {idx + 1}"
+										aria-label={$t('common.ui.viewThumb', { n: idx + 1 })}
 									>
 										{#if slide.type === 'model'}
 											<div class="w-full h-full bg-purple-50 flex items-center justify-center text-[10px] font-bold text-purple-700">
@@ -497,7 +497,7 @@
 										{:else}
 											<img
 												src={slide.src}
-												alt="Miniatura {idx + 1}"
+												alt={$t('common.ui.thumb', { n: idx + 1 })}
 												class="w-full h-full object-cover rounded-lg"
 												loading="lazy"
 											/>
@@ -689,7 +689,7 @@
 		{#if categories.length > 0}
 			<button
 				class="fixed left-4 md:left-8 top-1/2 -translate-y-1/2 w-10 h-10 md:w-12 md:h-12 bg-white/20 backdrop-blur-md rounded-full flex items-center justify-center text-white border border-white/30 hover:bg-white/40 transition-all z-[60] group hidden md:flex shadow-lg"
-				aria-label="Previous project"
+				aria-label={$t('common.ui.prevProject')}
 				on:click={() => {
 					const cat = categories.find((c) => c.id === currentCategoryId);
 					if (currentProjectIndex > 0) {
@@ -714,7 +714,7 @@
 
 			<button
 				class="fixed right-4 md:right-8 top-1/2 -translate-y-1/2 w-10 h-10 md:w-12 md:h-12 bg-white/20 backdrop-blur-md rounded-full flex items-center justify-center text-white border border-white/30 hover:bg-white/40 transition-all z-[60] group hidden md:flex shadow-lg"
-				aria-label="Next project"
+				aria-label={$t('common.ui.nextProject')}
 				on:click={() => {
 					const cat = categories.find((c) => c.id === currentCategoryId);
 					if (cat && currentProjectIndex < cat.projects.length - 1) {

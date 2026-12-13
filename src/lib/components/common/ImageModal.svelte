@@ -1,4 +1,5 @@
 <script lang="ts">
+	import { t } from '$lib/i18n';
 	import { fade, scale } from 'svelte/transition';
 	import { quintOut } from 'svelte/easing';
 
@@ -71,7 +72,7 @@
 			<button
 				on:click={closeModal}
 				class="absolute -top-12 right-0 text-white/80 hover:text-white transition-colors z-50 p-1"
-				aria-label="Close modal"
+				aria-label={$t('common.ui.close')}
 			>
 				<svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24">
 					<path
@@ -88,7 +89,7 @@
 				<button
 					class="absolute left-0 md:-left-16 top-1/2 -translate-y-1/2 p-2.5 text-white/70 hover:text-white transition-colors z-50 bg-black/40 hover:bg-black/60 md:bg-black/30 rounded-full"
 					on:click={prevImage}
-					aria-label="Previous image"
+					aria-label={$t('common.ui.prevImage')}
 				>
 					<svg
 						class="w-7 h-7 md:w-9 md:h-9"
@@ -125,7 +126,7 @@
 				<button
 					class="absolute right-0 md:-right-16 top-1/2 -translate-y-1/2 p-2.5 text-white/70 hover:text-white transition-colors z-50 bg-black/40 hover:bg-black/60 md:bg-black/30 rounded-full"
 					on:click={nextImage}
-					aria-label="Next image"
+					aria-label={$t('common.ui.nextImage')}
 				>
 					<svg
 						class="w-7 h-7 md:w-9 md:h-9"

@@ -232,7 +232,7 @@
 		<button
 			on:click={() => (mobileMenuOpen = !mobileMenuOpen)}
 			class="lg:hidden flex flex-col items-center justify-center w-10 h-10 space-y-1.5 focus:outline-none z-[70] relative"
-			aria-label="Toggle menu"
+			aria-label={$t('common.ui.toggleMenu')}
 			aria-expanded={mobileMenuOpen}
 		>
 			<span
@@ -282,7 +282,7 @@
 		<button
 			on:click={() => (mobileMenuOpen = false)}
 			class="w-9 h-9 flex items-center justify-center rounded-full hover:bg-white/20 transition-colors duration-200"
-			aria-label="Fechar menu"
+			aria-label={$t('nav.closeMenu')}
 		>
 			<svg
 				class="w-5 h-5 text-white"
