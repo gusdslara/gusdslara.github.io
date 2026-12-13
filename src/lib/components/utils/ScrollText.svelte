@@ -1,9 +1,6 @@
 <script lang="ts">
 	import { onMount, onDestroy } from 'svelte';
-	import gsap from 'gsap';
-	import { ScrollTrigger } from 'gsap/dist/ScrollTrigger';
-
-	gsap.registerPlugin(ScrollTrigger);
+	import { loadGsap, prefersReducedMotion } from '$lib/utils/gsap';
 
 	export let text: string = '';
 	export let className: string = '';
@@ -16,7 +13,12 @@
 	let container: HTMLElement;
 
 	onMount(() => {
-		const ctx = gsap.context(() => {
+		if (prefersReducedMotion()) return;
+		let ctx: { revert(): void } | undefined;
+		let destroyed = false;
+		loadGsap().then(({ gsap }) => {
+			if (destroyed || !container) return;
+			ctx = gsap.context(() => {
 			const chars = Array.from(container.querySelectorAll('.char'));
 			if (chars.length > 0) {
 				gsap.from(chars, {
@@ -35,8 +37,12 @@
 				});
 			}
 		}, container);
+		});
 
-		return () => ctx.revert();
+		return () => {
+			destroyed = true;
+			ctx?.revert();
+		};
 	});
 
 	

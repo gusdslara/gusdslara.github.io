@@ -1,38 +1,10 @@
 import { writable, derived } from 'svelte/store';
 import { translations, type Language } from './dictionaries';
 
-function getInitialLanguage(): Language {
-    if (typeof window === 'undefined') return 'en'; // SSR fallback
-    
-    // Check localStorage first (manual override)
-    const stored = localStorage.getItem('user_language') as Language;
-    if (stored && ['en', 'pt', 'es'].includes(stored)) {
-        return stored;
-    }
-
-    // Auto-detect from browser
-    const browserLang = navigator.language.toLowerCase();
-    
-    if (browserLang.startsWith('pt')) return 'pt'; // Brasil, Portugal, Macau, Angola, etc
-    if (browserLang.startsWith('es')) return 'es'; // Spanish speakers
-    
-    return 'en'; // Default
-}
-
-// Create the active locale store
-export const locale = writable<Language>('en'); // Will be updated on client mount
-
-// Update locale on mount
-if (typeof window !== 'undefined') {
-    locale.set(getInitialLanguage());
-    
-    // Persist changes
-    locale.subscribe(value => {
-        localStorage.setItem('user_language', value);
-        // Optional: you can update document.documentElement.lang here
-        document.documentElement.lang = value;
-    });
-}
+// O idioma vem da URL ("/", "/pt/", "/es/"): cada rota é pré-renderizada no seu idioma e a
+// página define o store antes de renderizar. A escolha automática pelo idioma do navegador
+// acontece antes da pintura, no script inline do app.html, então não há troca EN -> PT na tela.
+export const locale = writable<Language>('en');
 
 // Function to resolve nested keys like "home.about.title"
 function resolvePath(obj: any, path: string): any {

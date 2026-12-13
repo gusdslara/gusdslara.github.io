@@ -3,6 +3,7 @@
 	import { navigateToSection } from '$lib/utils/navigation';
 
 	import { t, locale } from '$lib/i18n';
+	import { localePath } from '$lib/i18n/config';
 	import type { Language } from '$lib/i18n/dictionaries';
 
 	export let scrollY = 0;
@@ -15,12 +16,12 @@
 
 	import LanguageSelector from './LanguageSelector.svelte';
 	import { tick } from 'svelte';
-	import { ScrollTrigger } from 'gsap/dist/ScrollTrigger';
+	import { loadGsap } from '$lib/utils/gsap';
 
 	$: if ($locale) {
 		tick().then(() => {
 			if (typeof window !== 'undefined') {
-				ScrollTrigger.refresh();
+				loadGsap().then(({ ScrollTrigger }) => ScrollTrigger.refresh());
 			}
 		});
 	}
@@ -182,17 +183,16 @@
 >
 	<div class="max-w-7xl mx-auto flex items-center justify-between">
 		<a
-			href="/"
+			href={localePath($locale)}
 			class="flex items-center no-underline transition-transform duration-200 hover:scale-105"
 		>
 			<picture>
 				<source srcset="/assets/img/logos/gustavolara.webp" type="image/webp" />
 				<img
-					src="/assets/img/logos/gustavolara.png"
+					src="/assets/img/logos/gustavolara.webp"
 					alt="Gustavo Lara"
 					width="40"
 					height="40"
-					fetchpriority="high"
 					class="h-8 md:h-10 w-auto aspect-square"
 				/>
 			</picture>
@@ -256,7 +256,9 @@
 
 <div
 	role="button"
-	tabindex="0"
+	tabindex={mobileMenuOpen ? 0 : -1}
+	aria-label={$t('nav.closeMenu', { default: 'Close menu' })}
+	aria-hidden={!mobileMenuOpen}
 	class="drawer-backdrop lg:hidden fixed inset-0 z-[55] bg-black/50 backdrop-blur-sm transition-opacity duration-300"
 	class:opacity-100={mobileMenuOpen}
 	class:pointer-events-auto={mobileMenuOpen}
@@ -273,6 +275,7 @@
 	class:translate-x-0={mobileMenuOpen}
 	class:translate-x-full={!mobileMenuOpen}
 	aria-hidden={!mobileMenuOpen}
+	inert={!mobileMenuOpen}
 >
 	<div class="flex items-center justify-end px-4 py-3 border-b border-gray-100 bg-[#dd206b]">
 		<button

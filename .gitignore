@@ -13,3 +13,7 @@ vite.config.ts.timestamp-*
 # Large APK (>100MB GitHub limit) - deployed directly to VPS
 static/assets/downloads/tropicaliacraft-launcher.apk
 docs/assets/downloads/tropicaliacraft-launcher.apk
+
+# Pré-compressão do build (gerada a cada build, enviada à VPS pelo rsync, fora do git)
+docs/**/*.br
+docs/**/*.gz

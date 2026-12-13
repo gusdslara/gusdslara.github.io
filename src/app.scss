@@ -1,3 +1,11 @@
+// Fontes auto-hospedadas (Fontsource): sem round-trip a fonts.googleapis.com e com cache imutável.
+@import '@fontsource/poppins/latin-300.css';
+@import '@fontsource/poppins/latin-400.css';
+@import '@fontsource/poppins/latin-500.css';
+@import '@fontsource/poppins/latin-600.css';
+@import '@fontsource/poppins/latin-700.css';
+@import '@fontsource-variable/outfit/wght.css';
+
 @tailwind base;
 @tailwind components;
 @tailwind utilities;

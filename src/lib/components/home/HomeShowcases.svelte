@@ -374,7 +374,7 @@
 					class="relative px-4 py-2 rounded-lg text-sm font-medium transition-all duration-300 flex items-center gap-2 whitespace-nowrap {selectedTab ===
 					tab.id
 						? 'text-black'
-						: 'text-black/50'}"
+						: 'text-black/65'}"
 					on:click={() => (selectedTab = tab.id)}
 				>
 					{#if selectedTab === tab.id}

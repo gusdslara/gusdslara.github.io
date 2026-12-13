@@ -37,7 +37,7 @@
 	<AnimatedSection customVariant={staggerContainer} className="max-w-4xl mx-auto">
 		<h2
 			class="w-full text-3xl md:text-5xl font-extralight font-display mb-6"
-			style="font-family: 'Outfit', sans-serif;"
+			style="font-family: 'Outfit Variable', 'Outfit', sans-serif;"
 		>
 			<ScrollText text={$t('home.contact.title')} />
 		</h2>

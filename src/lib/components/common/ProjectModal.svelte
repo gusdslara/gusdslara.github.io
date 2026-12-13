@@ -213,7 +213,7 @@
 	function handleImageError(e: Event) {
 		const target = e.currentTarget as HTMLImageElement | null;
 		if (target) {
-			target.src = '/assets/img/clients/simbium.jpg';
+			target.src = '/assets/img/clients/simbium.webp';
 		}
 	}
 

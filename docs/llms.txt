@@ -6,7 +6,9 @@ Languages: Portuguese (native), English, Spanish. Education: Technology degree i
 
 ## Profile
 
-- [Portfolio home](https://gustavolara.pro/): about, stack, experience, education, projects and contact
+- [Portfolio home (English)](https://gustavolara.pro/): about, stack, experience, education, projects and contact
+- [Portfólio (Português do Brasil)](https://gustavolara.pro/pt/)
+- [Portafolio (Español)](https://gustavolara.pro/es/)
 - [Curriculum Vitae (PT-BR, PDF)](https://gustavolara.pro/cv-gusdsl-ptbr.pdf)
 - [GitHub](https://github.com/gusdslara)
 - [LinkedIn](https://www.linkedin.com/in/gustavodslara/)

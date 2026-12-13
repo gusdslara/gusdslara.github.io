@@ -24,7 +24,7 @@
 						<p
 							use:motion
 							class="text-4xl md:text-6xl lg:text-7xl font-extralight font-display leading-tight text-black mb-1"
-							style="font-family: 'Outfit', sans-serif;"
+							style="font-family: 'Outfit Variable', 'Outfit', sans-serif;"
 						>
 							{$t('home.top.title1')}
 						</p>
@@ -33,7 +33,7 @@
 						<p
 							use:motion
 							class="text-4xl md:text-6xl lg:text-7xl font-extralight font-display leading-tight text-black mb-1"
-							style="font-family: 'Outfit', sans-serif;"
+							style="font-family: 'Outfit Variable', 'Outfit', sans-serif;"
 						>
 							{$t('home.top.title2')}
 						</p>
@@ -42,7 +42,7 @@
 						<p
 							use:motion
 							class="text-4xl md:text-6xl lg:text-7xl font-extralight font-display leading-tight text-black mb-6 md:mb-8"
-							style="font-family: 'Outfit', sans-serif;"
+							style="font-family: 'Outfit Variable', 'Outfit', sans-serif;"
 						>
 							{$t('home.top.title3')}
 						</p>
@@ -88,7 +88,7 @@
 									<source srcset="/assets/img/avatar/perfil-transparente.webp" type="image/webp" />
 									<img
 										use:motion
-										src="/assets/img/avatar/perfil-transparente.png"
+										src="/assets/img/avatar/perfil-transparente.webp"
 										alt="Gustavo Lara"
 										width="612"
 										height="816"

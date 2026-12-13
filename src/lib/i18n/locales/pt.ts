@@ -1,5 +1,6 @@
 export const pt = {
     nav: {
+        closeMenu: 'Fechar menu',
         home: 'Início',
         about: 'Sobre',
         experience: 'Experiência',

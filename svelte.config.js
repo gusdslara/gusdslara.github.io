@@ -21,7 +21,7 @@ const config = {
 			pages: 'docs',
 			assets: 'docs',
 			fallback: '404.html',
-			precompress: false,
+			precompress: true, // .br/.gz ao lado de cada arquivo; o Caddy serve com `precompressed`
 			strict: true
 		})
 	}

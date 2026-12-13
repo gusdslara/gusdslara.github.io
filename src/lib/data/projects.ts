@@ -5,7 +5,7 @@ export const clientApps: ClientApp[] = [
     {
         id: '1',
         name: 'Simbium: Plataforma de Atendimento & Gestão com IA',
-        image: '/assets/img/clients/simbium.jpg',
+        image: '/assets/img/clients/simbium.webp',
         link: 'https://simbium.com/',
         role: 'Tech Lead & Arquiteto de Software',
         year: '2026',
@@ -28,20 +28,20 @@ export const clientApps: ClientApp[] = [
         type: 'desktop',
         secondaryInFront: true,
         phoneImages: [
-            '/assets/img/clients/simbium-logo.png',
-            '/assets/img/clients/simbium.jpg'
+            '/assets/img/clients/simbium-logo.webp',
+            '/assets/img/clients/simbium.webp'
         ],
         additionalImages: [
-            '/assets/img/clients/simbium.jpg',
-            '/assets/img/clients/simbium-sga.jpg',
-            '/assets/img/clients/simbium-demo.jpg',
-            '/assets/img/clients/simbium-mobile.png'
+            '/assets/img/clients/simbium.webp',
+            '/assets/img/clients/simbium-sga.webp',
+            '/assets/img/clients/simbium-demo.webp',
+            '/assets/img/clients/simbium-mobile.webp'
         ]
     },
     {
         id: '2',
         name: 'EduCanoas: App de gestão educacional',
-        image: '/assets/img/clients/educanoas-preview.png',
+        image: '/assets/img/clients/educanoas-preview.webp',
         link: 'https://apkpure.com/br/educanoas/br.com.abaco.rs.canoas.educanoas',
         role: 'Lead Mobile Developer',
         year: '2022-2023',
@@ -63,17 +63,17 @@ export const clientApps: ClientApp[] = [
         backgroundColor: '#E1F0FF',
         titleColor: '#000000',
         type: 'mobile',
-        phoneImages: ['/assets/img/clients/educanoas1.png', '/assets/img/clients/educanoas2.png'],
+        phoneImages: ['/assets/img/clients/educanoas1.webp', '/assets/img/clients/educanoas2.webp'],
         additionalImages: [
-            '/assets/img/clients/educanoas-preview.png',
-            '/assets/img/clients/educanoas1.png',
-            '/assets/img/clients/educanoas2.png'
+            '/assets/img/clients/educanoas-preview.webp',
+            '/assets/img/clients/educanoas1.webp',
+            '/assets/img/clients/educanoas2.webp'
         ]
     },
     {
         id: '3',
         name: 'myQIMA: Certificações Internacionais & Gestão com IA',
-        image: '/assets/img/clients/myqima-dashboard.png',
+        image: '/assets/img/clients/myqima-dashboard.webp',
         link: 'https://www.qima.com.br/food/myqima-food-safety-certification-platform',
         role: 'Engenheiro de Software',
         year: '2024 - 2025',
@@ -94,16 +94,16 @@ export const clientApps: ClientApp[] = [
         backgroundColor: '#FFF0F2',
         titleColor: '#000000',
         type: 'desktop-left',
-        phoneImages: ['/assets/img/clients/myqima-dashboard.png', '/assets/img/clients/myqima-nc-screen.png'],
+        phoneImages: ['/assets/img/clients/myqima-dashboard.webp', '/assets/img/clients/myqima-nc-screen.webp'],
         additionalImages: [
-            '/assets/img/clients/myqima-dashboard.png',
-            '/assets/img/clients/myqima-nc-screen.png'
+            '/assets/img/clients/myqima-dashboard.webp',
+            '/assets/img/clients/myqima-nc-screen.webp'
         ]
     },
     {
         id: '4',
         name: 'Sucesso360: Plataforma de CRM & Pós-Vendas',
-        image: '/assets/img/clients/sucesso360-dashboard.png',
+        image: '/assets/img/clients/sucesso360-dashboard.webp',
         role: 'Líder Técnico & DevOps',
         year: '2022 - 2024',
         myRole:
@@ -123,10 +123,10 @@ export const clientApps: ClientApp[] = [
         backgroundColor: '#E8F7EC',
         titleColor: '#000000',
         type: 'desktop',
-        phoneImages: ['/assets/img/clients/sucesso360-login.png', '/assets/img/clients/sucesso360-dashboard.png'],
+        phoneImages: ['/assets/img/clients/sucesso360-login.webp', '/assets/img/clients/sucesso360-dashboard.webp'],
         additionalImages: [
-            '/assets/img/clients/sucesso360-dashboard.png',
-            '/assets/img/clients/sucesso360-login.png'
+            '/assets/img/clients/sucesso360-dashboard.webp',
+            '/assets/img/clients/sucesso360-login.webp'
         ]
     }
 ];
@@ -390,7 +390,7 @@ export const myApps: MyApp[] = [
         categories: ['games'],
         isWearOS: true,
         icon: '/assets/img/apps/wearos/icons/ctr.webp',
-        image: '/assets/img/apps/wearos/ctr-round-cove.png',
+        image: '/assets/img/apps/wearos/ctr-round-cove.webp',
         caption: 'Port nativo de Crash Team Racing (PS1) em C/SDL3 rodando a 60 FPS no pulso',
         role: 'Engenheiro de Sistemas Embarcados & Porting (C / SDL3 / Wear OS)',
         year: '2025 - 2026',
@@ -417,10 +417,10 @@ export const myApps: MyApp[] = [
         companionApkSize: '1.5 MB',
         companionApkVersion: '0.1.0-beta.7.5',
         wearosImages: [
-            '/assets/img/apps/wearos/ctr-round-controls.png',
-            '/assets/img/apps/wearos/ctr-round-cove.png',
-            '/assets/img/apps/wearos/ctr-round-boost.png',
-            '/assets/img/apps/wearos/ctr-round-trophy.png',
+            '/assets/img/apps/wearos/ctr-round-controls.webp',
+            '/assets/img/apps/wearos/ctr-round-cove.webp',
+            '/assets/img/apps/wearos/ctr-round-boost.webp',
+            '/assets/img/apps/wearos/ctr-round-trophy.webp',
             '/assets/img/apps/wearos/ctr-wear-01-main-menu.webp',
             '/assets/img/apps/wearos/ctr-wear-03-intro-3d.webp',
             '/assets/img/apps/wearos/ctr-wear-04-intro-oxide.webp',
@@ -432,9 +432,9 @@ export const myApps: MyApp[] = [
             '/assets/img/apps/wearos/ctr-wear-12-racing.webp'
         ],
         additionalImages: [
-            '/assets/img/apps/wearos/ctr-menu-title.png',
-            '/assets/img/apps/wearos/ctr-menu-kart.png',
-            '/assets/img/apps/wearos/ctr-menu-track.png'
+            '/assets/img/apps/wearos/ctr-menu-title.webp',
+            '/assets/img/apps/wearos/ctr-menu-kart.webp',
+            '/assets/img/apps/wearos/ctr-menu-track.webp'
         ]
     },
     {
@@ -444,7 +444,7 @@ export const myApps: MyApp[] = [
         categories: ['games'],
         isWearOS: true,
         icon: '/assets/img/apps/wearos/icons/smw.webp',
-        image: '/assets/img/apps/wearos/smw-round-1.png',
+        image: '/assets/img/apps/wearos/smw-round-1.webp',
         caption: 'Port nativo de Super Mario World adaptado para relógios Wear OS',
         role: 'Engenheiro de Software & Sistemas Móveis (C / SDL)',
         year: '2025',
@@ -471,10 +471,10 @@ export const myApps: MyApp[] = [
         companionApkSize: '1.5 MB',
         companionApkVersion: '1.0.5',
         wearosImages: [
-            '/assets/img/apps/wearos/smw-round-controls.png',
-            '/assets/img/apps/wearos/smw-round-1.png',
-            '/assets/img/apps/wearos/smw-round-map-1.png',
-            '/assets/img/apps/wearos/smw-round-3.png',
+            '/assets/img/apps/wearos/smw-round-controls.webp',
+            '/assets/img/apps/wearos/smw-round-1.webp',
+            '/assets/img/apps/wearos/smw-round-map-1.webp',
+            '/assets/img/apps/wearos/smw-round-3.webp',
             '/assets/img/apps/wearos/smw-wear-01-title.webp',
             '/assets/img/apps/wearos/smw-wear-02-menu.webp',
             '/assets/img/apps/wearos/smw-wear-03-yoshis-house.webp',
@@ -494,7 +494,7 @@ export const myApps: MyApp[] = [
         categories: ['games'],
         isWearOS: true,
         icon: '/assets/img/apps/wearos/icons/firered.webp',
-        image: '/assets/img/apps/wearos/pkmn-round-battle-charmander.png',
+        image: '/assets/img/apps/wearos/pkmn-round-battle-charmander.webp',
         caption: 'Port & Recompilação de Pokémon FireRed otimizado para display circular',
         role: 'Desenvolvedor & Engenheiro de Porting (Lua / C / Android)',
         year: '2025',
@@ -522,10 +522,10 @@ export const myApps: MyApp[] = [
         companionApkSize: '1.5 MB',
         companionApkVersion: '1.0.3',
         wearosImages: [
-            '/assets/img/apps/wearos/pkmn-round-controls.png',
-            '/assets/img/apps/wearos/pkmn-round-pokecenter.png',
-            '/assets/img/apps/wearos/pkmn-round-battle-charmander.png',
-            '/assets/img/apps/wearos/pkmn-round-oak-dialog.png'
+            '/assets/img/apps/wearos/pkmn-round-controls.webp',
+            '/assets/img/apps/wearos/pkmn-round-pokecenter.webp',
+            '/assets/img/apps/wearos/pkmn-round-battle-charmander.webp',
+            '/assets/img/apps/wearos/pkmn-round-oak-dialog.webp'
         ]
     },
     {
@@ -535,7 +535,7 @@ export const myApps: MyApp[] = [
         categories: ['games'],
         isWearOS: true,
         icon: '/assets/img/apps/wearos/icons/mgs.webp',
-        image: '/assets/img/apps/wearos/mgs-round-circular.png',
+        image: '/assets/img/apps/wearos/mgs-round-circular.webp',
         caption: 'Metal Gear Solid 1 (PS1) recompilado no próprio relógio a partir do seu disco, com controles furtivos e mira por giroscópio',
         role: 'Engenheiro de Porting & Sistemas Embarcados (C / C++ / NDK / Wear OS)',
         year: '2025 - 2026',
@@ -565,12 +565,12 @@ export const myApps: MyApp[] = [
         companionApkSize: '1.5 MB',
         companionApkVersion: '0.2.1',
         wearosImages: [
-            '/assets/img/apps/wearos/mgs-round-controls.png',
-            '/assets/img/apps/wearos/mgs-round-circular.png',
-            '/assets/img/apps/wearos/mgs-round-stealth.png',
-            '/assets/img/apps/wearos/mgs-round-raw.png',
-            '/assets/img/apps/wearos/mgs-round-preparing-translate.png',
-            '/assets/img/apps/wearos/mgs-round-preparing-compile.png'
+            '/assets/img/apps/wearos/mgs-round-controls.webp',
+            '/assets/img/apps/wearos/mgs-round-circular.webp',
+            '/assets/img/apps/wearos/mgs-round-stealth.webp',
+            '/assets/img/apps/wearos/mgs-round-raw.webp',
+            '/assets/img/apps/wearos/mgs-round-preparing-translate.webp',
+            '/assets/img/apps/wearos/mgs-round-preparing-compile.webp'
         ]
     },
     {
@@ -741,7 +741,7 @@ export const moreProjects: ProjectData[] = [
         name: 'memorycard.cloud',
         category: 'software',
         categories: ['software'],
-        image: '/assets/img/illustrations/memorycard-digital.png',
+        image: '/assets/img/illustrations/memorycard-digital.webp',
         color: '#E8F8EE',
         role: 'Criador Solo & Arquiteto Fullstack',
         year: '2025 - 2026',
@@ -799,14 +799,14 @@ export const moreProjects: ProjectData[] = [
         name: 'HomeStream',
         openSource: true,
         category: 'software',
-        image: '/assets/img/apps/homestream-desktop.png',
-        modalImage: '/assets/img/apps/homestream-library.png',
-        phoneImages: ['/assets/img/apps/homestream-mobile.png'],
+        image: '/assets/img/apps/homestream-desktop.webp',
+        modalImage: '/assets/img/apps/homestream-library.webp',
+        phoneImages: ['/assets/img/apps/homestream-mobile.webp'],
         additionalImages: [
-            '/assets/img/apps/homestream-real-desktop.png',
-            '/assets/img/apps/homestream-real-photos.png',
-            '/assets/img/apps/homestream-real-mobile.png',
-            '/assets/img/apps/homestream-real-mobile-music.png'
+            '/assets/img/apps/homestream-real-desktop.webp',
+            '/assets/img/apps/homestream-real-photos.webp',
+            '/assets/img/apps/homestream-real-mobile.webp',
+            '/assets/img/apps/homestream-real-mobile-music.webp'
         ],
         color: '#EDF2E8',
         role: 'Desenvolvedor Fullstack',
@@ -847,7 +847,7 @@ export const moreProjects: ProjectData[] = [
         name: 'Meta Quest 3',
         openSource: true,
         category: '3d',
-        image: '/assets/3dmodels/meta_quest_3.png',
+        image: '/assets/3dmodels/meta_quest_3.webp',
         color: '#EBE4FF',
         role: 'Modelador 3D',
         year: '2024',
@@ -860,7 +860,7 @@ export const moreProjects: ProjectData[] = [
         name: 'Catedral Basílica de Cuiabá',
         category: '3d',
         categories: ['3d', 'games'],
-        image: '/assets/3dmodels/cuiaba-catedral-bom-jesus.png',
+        image: '/assets/3dmodels/cuiaba-catedral-bom-jesus.webp',
         color: '#FFF5EB',
         role: 'Modelador 3D & Artista de Cenários',
         year: '2025 - 2026',
@@ -875,7 +875,7 @@ export const moreProjects: ProjectData[] = [
         name: 'Palácio da Instrução',
         category: '3d',
         categories: ['3d', 'games'],
-        image: '/assets/3dmodels/cuiaba-palacio-da-instrucao.png',
+        image: '/assets/3dmodels/cuiaba-palacio-da-instrucao.webp',
         color: '#E8F4F8',
         role: 'Modelador 3D & Artista de Cenários',
         year: '2025 - 2026',
@@ -890,7 +890,7 @@ export const moreProjects: ProjectData[] = [
         name: 'Ônibus Urbano de Cuiabá',
         category: '3d',
         categories: ['3d', 'games'],
-        image: '/assets/3dmodels/cuiaba-onibus-urbano.png',
+        image: '/assets/3dmodels/cuiaba-onibus-urbano.webp',
         color: '#E8F8EE',
         role: 'Modelador 3D & Hard Surface',
         year: '2025 - 2026',
@@ -905,7 +905,7 @@ export const moreProjects: ProjectData[] = [
         name: 'Casario Histórico Cuiabano',
         category: '3d',
         categories: ['3d', 'games'],
-        image: '/assets/3dmodels/cuiaba-casario-historico-row.png',
+        image: '/assets/3dmodels/cuiaba-casario-historico-row.webp',
         color: '#FEF9C3',
         role: 'Modelador 3D & Artista de Cenários',
         year: '2025 - 2026',

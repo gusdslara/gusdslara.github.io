@@ -1,4 +1,5 @@
 <script lang="ts">
+	import { readableOn } from '$lib/utils/color';
 	import { formatDescription } from '$lib/utils/richText';
 	import { onMount } from 'svelte';
 	import { Motion } from 'svelte-motion';
@@ -34,7 +35,7 @@
 		{
 			id: 1,
 			institution: 'Instituto Federal de Mato Grosso',
-			logo: '/assets/img/logos/ifmt_logo.png',
+			logo: '/assets/img/logos/ifmt_logo.webp',
 			degree: $t('education.1.degree'),
 			field: $t('education.1.field'),
 			startDate: '2018',
@@ -131,8 +132,8 @@
 										<h4 class="text-base md:text-lg font-medium text-black">{edu.degree}</h4>
 										{#if edu.status === 'in-progress'}
 											<span
-												class="text-xs px-2 py-0.5 rounded-full font-medium text-white"
-												style="background: {edu.color};"
+												class="text-xs px-2 py-0.5 rounded-full font-medium"
+												style="background: {edu.color}; color: {readableOn(edu.color)};"
 											>
 												{$t('home.education.inProgress')}
 											</span>

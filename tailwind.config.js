@@ -5,7 +5,7 @@ export default {
 		extend: {
 			fontFamily: {
 				sans: ['Poppins', '-apple-system', 'BlinkMacSystemFont', 'Segoe UI', 'Roboto', 'sans-serif'],
-				display: ['Outfit', 'sans-serif']
+				display: ['Outfit Variable', 'Outfit', 'sans-serif']
 			},
 			colors: {
 				primary: {

@@ -3,6 +3,9 @@
 
 <head>
 	<meta charset="utf-8" />
+	<!-- Idioma antes da pintura: na raiz (EN), leva para /pt/ ou /es/ quem já escolheu esse idioma
+	     ou tem o navegador nele. Roda antes de qualquer CSS/JS, então a página EN nunca aparece. -->
+	<script>(function(){try{if(location.pathname!=='/')return;var l=localStorage.getItem('user_language');if(!l){var n=navigator.languages&&navigator.languages.length?navigator.languages:[navigator.language||''];for(var i=0;i<n.length;i++){var c=String(n[i]).slice(0,2).toLowerCase();if(c==='en'||c==='pt'||c==='es'){l=c;break}}}if(l==='pt'||l==='es')location.replace('/'+l+'/'+location.search+location.hash)}catch(e){}})()</script>
 	<link rel="icon" href="/favicon.png" />
 	<meta name="viewport" content="width=device-width, initial-scale=1" />
 	<meta name="author" content="Gustavo Lara" />
@@ -11,14 +14,6 @@
 	<!-- Preload LCP Hero Avatar -->
 	<link rel="preload" as="image" href="/assets/img/avatar/perfil-transparente.webp" type="image/webp" fetchpriority="high" />
 
-	<!-- Google Fonts: Async Non-Render-Blocking -->
-	<link rel="preconnect" href="https://fonts.googleapis.com">
-	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-	<link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Outfit:wght@200;300;400;500;600;700&family=Poppins:wght@300;400;500;600;700&display=swap">
-	<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Outfit:wght@200;300;400;500;600;700&family=Poppins:wght@300;400;500;600;700&display=swap" media="print" onload="this.media='all'">
-	<noscript>
-		<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Outfit:wght@200;300;400;500;600;700&family=Poppins:wght@300;400;500;600;700&display=swap">
-	</noscript>
 
 	<meta name="theme-color" content="#f6f5f2" />
 	<link rel="apple-touch-icon" href="/favicon.png" />
@@ -30,31 +25,30 @@
 	<meta name="gl-version-url" content="/_app/version.json" />
 	<script src="/gl-web-update.js" defer></script>
 
-	<link href="/_app/immutable/entry/start.D6bIn3Ro.js" rel="modulepreload">
-		<link href="/_app/immutable/chunks/DWoCjL2J.js" rel="modulepreload">
-		<link href="/_app/immutable/chunks/DEK9WoQ2.js" rel="modulepreload">
-		<link href="/_app/immutable/chunks/BfN-Z8L-.js" rel="modulepreload">
-		<link href="/_app/immutable/entry/app.Dgs41VNy.js" rel="modulepreload">
-		<link href="/_app/immutable/chunks/CmsKOCeN.js" rel="modulepreload">
-		<link href="/_app/immutable/chunks/Cu8YugRk.js" rel="modulepreload">
-		<link href="/_app/immutable/nodes/0.R-GDcwvI.js" rel="modulepreload">
+	<link href="/_app/immutable/entry/start.rVNgYy8l.js" rel="modulepreload">
+		<link href="/_app/immutable/chunks/DbgfatEi.js" rel="modulepreload">
+		<link href="/_app/immutable/chunks/MeOU3f0B.js" rel="modulepreload">
+		<link href="/_app/immutable/entry/app.ChoTHhz0.js" rel="modulepreload">
+		<link href="/_app/immutable/chunks/B6xfjFe-.js" rel="modulepreload">
+		<link href="/_app/immutable/chunks/CcI-kF-J.js" rel="modulepreload">
+		<link href="/_app/immutable/nodes/0.Dzs2rf8D.js" rel="modulepreload">
 		
-		<link href="/_app/immutable/assets/0.BV9dwDi4.css" rel="stylesheet">
+		<link href="/_app/immutable/assets/0.Dx78Pq_H.css" rel="stylesheet">
 </head>
 
 <body data-sveltekit-preload-data="hover">
 	<div style="display: contents">
 			<script>
 				{
-					__sveltekit_1c2uac1 = {
+					__sveltekit_6fxb9x = {
 						base: ""
 					};
 
 					const element = document.currentScript.parentElement;
 
 					Promise.all([
-						import("/_app/immutable/entry/start.D6bIn3Ro.js"),
-						import("/_app/immutable/entry/app.Dgs41VNy.js")
+						import("/_app/immutable/entry/start.rVNgYy8l.js"),
+						import("/_app/immutable/entry/app.ChoTHhz0.js")
 					]).then(([kit, app]) => {
 						kit.start(app, element);
 					});
