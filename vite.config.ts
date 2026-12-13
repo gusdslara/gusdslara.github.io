@@ -6,6 +6,9 @@ export default defineConfig({
 	define: {
 		__SVELTEKIT_APP_VERSION__: JSON.stringify('1.0.0')
 	},
+	ssr: {
+		external: ['svelte']
+	},
 	server: {
 		watch: {
 			ignored: ['**/docs/**']

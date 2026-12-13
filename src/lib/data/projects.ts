@@ -820,6 +820,33 @@ export const moreProjects: ProjectData[] = [
         features: ['Biblioteca local de vídeos, músicas e fotos com coleções', 'Perfis e permissões de acesso por gênero e coleção', 'Reprodução direta e conversão compatível via FFmpeg', 'Pareamento por PIN e QR Code; clientes TV em desenvolvimento']
     },
     {
+        id: 'wearphone',
+        name: 'WearPhone',
+        openSource: true,
+        category: 'software',
+        categories: ['software'],
+        isWearOS: true,
+        image: '/assets/img/apps/wearos/icons/wearphone.svg',
+        color: '#E6F9F1',
+        role: 'Criador Solo & Desenvolvedor Wear OS / Android (Kotlin / Compose)',
+        year: '2026',
+        myRole:
+            '<p>Desenvolvi sozinho os aplicativos nativos de <strong>Wear OS</strong> e <strong>Android</strong> em <strong>Kotlin e Jetpack Compose</strong> com protocolo binário compartilhado em módulo <code>:core</code>, framing sobre TCP/WebSocket, handshake mútuo HMAC-SHA256 e criptografia <strong>AES-256-GCM</strong>.</p><p><strong>Espelhamento & Controle Remoto:</strong> Implementei modo leve sem permissão via <code>AccessibilityService</code> (funciona inclusive na tela de bloqueio) e modo fluido via <code>MediaProjection</code>, transmitindo apenas a região visível no tamanho da tela do relógio, com toques/arrastos, zoom até 9× pela coroa/bezel com minimapa, launcher de apps com 1 toque e desbloqueio remoto por teclado de PIN.</p><p><strong>3 Modos & Relay E2EE:</strong> Criei a seleção automática entre <strong>Bluetooth</strong> (Wear Data Layer), <strong>Wi-Fi LAN</strong> (TCP com AES-256-GCM) e acesso remoto fora da rede local via <strong>Relay WebSocket zero-knowledge</strong> open-source e self-hostable em <strong>Node.js / Docker</strong> (<code>room</code> derivada por SHA-256 e tráfego cifrado ponta a ponta).</p>',
+        description:
+            'Controle remoto estilo AnyDesk/RustDesk do smartphone Android (ex.: Galaxy S23) direto pelo smartwatch Wear OS (Galaxy Watch) — espelhamento leve sem permissão (via AccessibilityService) ou fluido (MediaProjection), desbloqueio remoto por PIN, zoom até 9× pela coroa/bezel com minimapa, launcher de apps com 1 toque e 3 modos de conexão automática: Bluetooth, Wi-Fi LAN (AES-256-GCM) e acesso remoto fora da rede local via Relay WebSocket E2EE (zero-knowledge, open-source e self-hostable).',
+        technologies: ['Kotlin', 'Jetpack Compose', 'Android', 'Wear OS', 'Node.js', 'Docker'],
+        features: [
+            'Espelhamento leve sem permissão via AccessibilityService (funciona na tela de bloqueio) ou fluido via MediaProjection',
+            'Desbloqueio remoto por teclado de PIN e atalhos rápidos (Voltar, Início, Recentes, Notificações, Volume e Energia)',
+            'Zoom até 9× pela coroa/bezel rotativo com minimapa e alternância rápida Tocar ↔ Mover',
+            'Launcher de apps com 1 toque para listar e abrir aplicativos instalados no smartphone direto do pulso',
+            '3 modos de conexão automática: Bluetooth (Wear Data Layer), Wi-Fi LAN (AES-256-GCM) e acesso remoto fora da LAN',
+            'Relay WebSocket E2EE zero-knowledge, open-source e self-hostable (Node.js / Docker) com handshake mútuo HMAC-SHA256'
+        ],
+        githubUrl: 'https://github.com/gusdslara/pulso-remote',
+        link: 'https://apps.gustavolara.pro/'
+    },
+    {
         id: 'm10',
         name: 'Tropicalia Server',
         category: 'hardware',

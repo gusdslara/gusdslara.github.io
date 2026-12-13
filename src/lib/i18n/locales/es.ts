@@ -478,6 +478,18 @@ export const es = {
             ]
         },
         "homestream": {"description": "Servidor personal de videos, música y fotos para tu red doméstica.", "features": ["Biblioteca local de videos, música y fotos con colecciones", "Perfiles y permisos por género y colección", "Reproducción directa y conversión compatible con FFmpeg", "Emparejamiento por PIN y QR; clientes TV en desarrollo"]},
+        'wearphone': {
+            name: 'WearPhone',
+            description: 'Control remoto estilo AnyDesk/RustDesk del smartphone Android (ej.: Galaxy S23) directo desde el smartwatch Wear OS (Galaxy Watch) — espejado ligero sin permisos (vía AccessibilityService) o fluido (MediaProjection), desbloqueo remoto por PIN, zoom de hasta 9× con la corona/bisel y minimapa, lanzador de apps en 1 toque y 3 modos de conexión automática: Bluetooth, Wi-Fi LAN (AES-256-GCM) y acceso remoto fuera de la red local vía Relay WebSocket E2EE (zero-knowledge, open-source y self-hostable).',
+            features: [
+                'Espejado ligero sin permisos vía AccessibilityService (funciona en pantalla de bloqueo) o modo fluido vía MediaProjection',
+                'Desbloqueo remoto con teclado PIN y atajos rápidos (Atrás, Inicio, Recientes, Notificaciones, Volumen y Encendido)',
+                'Zoom de hasta 9× con corona/bisel giratorio, minimapa y cambio rápido Tocar ↔ Mover',
+                'Lanzador de apps en 1 toque para listar y abrir aplicaciones del teléfono directo desde la muñeca',
+                '3 modos de conexión automática: Bluetooth (Wear Data Layer), Wi-Fi LAN (AES-256-GCM) y acceso remoto fuera de la LAN',
+                'Relay WebSocket E2EE zero-knowledge, open-source y self-hostable (Node.js / Docker) con handshake mutuo HMAC-SHA256'
+            ]
+        },
         'm10': {
             description: 'Infraestructura AWS (EC2 & EBS), Cross-play GeyserMC y SSO SQLite',
             features: [

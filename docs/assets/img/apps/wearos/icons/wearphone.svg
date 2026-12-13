@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128" role="img" aria-label="WearPhone">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="40%" r="65%">
+      <stop offset="0%" stop-color="#15201C" />
+      <stop offset="100%" stop-color="#0E1012" />
+    </radialGradient>
+    <linearGradient id="pulse" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#2DD4BF" />
+      <stop offset="50%" stop-color="#3DDC97" />
+      <stop offset="100%" stop-color="#10B981" />
+    </linearGradient>
+  </defs>
+  <circle cx="64" cy="64" r="64" fill="url(#bg)" />
+  <circle cx="64" cy="64" r="57" fill="none" stroke="#3DDC97" stroke-opacity="0.18" stroke-width="2" />
+  <rect x="44" y="24" width="40" height="80" rx="8" fill="#111820" stroke="#3DDC97" stroke-opacity="0.45" stroke-width="2.5" />
+  <rect x="48" y="32" width="32" height="60" rx="4" fill="#0A1310" />
+  <circle cx="64" cy="28" r="1.5" fill="#3DDC97" fill-opacity="0.55" />
+  <rect x="58" y="96" width="12" height="2.5" rx="1.25" fill="#3DDC97" fill-opacity="0.45" />
+  <path
+    d="M24 65 H43 L52 45 L63 83 L73 57 L80 65 H104"
+    fill="none"
+    stroke="url(#pulse)"
+    stroke-width="5.5"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  />
+</svg>

@@ -478,6 +478,18 @@ export const en = {
             ]
         },
         "homestream": {"description": "A personal video, music and photo server for your home network.", "features": ["Local video, music and photo library with collections", "Profiles and access permissions by genre and collection", "Direct playback and FFmpeg compatibility conversion", "PIN and QR pairing; TV clients in development"]},
+        'wearphone': {
+            name: 'WearPhone',
+            description: 'AnyDesk/RustDesk-style remote control of an Android smartphone (e.g., Galaxy S23) straight from a Wear OS smartwatch (Galaxy Watch) — permission-free lightweight mirroring (via AccessibilityService) or smooth mode (MediaProjection), remote PIN unlocking, up to 9× crown/bezel zoom with minimap, 1-tap app launcher, and 3 automatic connection modes: Bluetooth, Wi-Fi LAN (AES-256-GCM) and off-network remote access via an open-source, self-hostable zero-knowledge E2EE WebSocket Relay.',
+            features: [
+                'Permission-free lightweight mirroring via AccessibilityService (works on the lock screen) or smooth mode via MediaProjection',
+                'Remote PIN keypad unlocking and quick actions (Back, Home, Recents, Notifications, Volume and Power)',
+                'Up to 9× zoom via rotating crown/bezel with minimap and quick Tap ↔ Pan toggle',
+                '1-tap app launcher to list and launch smartphone apps straight from your wrist',
+                '3 automatic connection modes: Bluetooth (Wear Data Layer), Wi-Fi LAN (AES-256-GCM) and off-network remote access',
+                'Zero-knowledge, open-source, self-hostable E2EE WebSocket Relay (Node.js / Docker) with mutual HMAC-SHA256 handshake'
+            ]
+        },
         'm10': {
             description: 'AWS infrastructure (EC2 & EBS), GeyserMC cross-play, and SQLite SSO',
             features: [
