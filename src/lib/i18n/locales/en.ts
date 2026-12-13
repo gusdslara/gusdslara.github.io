@@ -357,7 +357,7 @@ export const en = {
         'games': 'Games',
         'memorycard': {
             name: 'memorycard.cloud',
-            description: 'Automatic cloud backup for game saves across all platforms, stores, and emulators. Open source solution to never lose your game progress again.',
+            description: 'Game launcher, automatic save backups and downloads of ports, recomps and decomps.',
             features: [
                 'Automatic cloud backup and synchronization for game saves across platforms, stores, and emulators',
                 'Real-time local save directory monitoring with SHA-256 validation and conflict resolution',

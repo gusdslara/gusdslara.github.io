@@ -357,7 +357,7 @@ export const es = {
         'games': 'Videojuegos',
         'memorycard': {
             name: 'memorycard.cloud',
-            description: 'Respaldo automático en la nube para guardados de juegos en todas las plataformas, tiendas y emuladores. Solución de código abierto para que nunca vuelvas a perder tu progreso en los juegos.',
+            description: 'Launcher de juegos, respaldos automáticos de partidas y descarga de ports, recomps y decomps.',
             features: [
                 'Sincronización y respaldo automático en la nube para guardados de juegos, tiendas y emuladores',
                 'Monitoreo en tiempo real de directorios locales con validación SHA-256 y resolución de conflictos',

@@ -748,7 +748,7 @@ export const moreProjects: ProjectData[] = [
         myRole:
             '<p>Idealizei e desenvolvi a plataforma open-source de ponta a ponta para sincronização automática de salvamentos de jogos na nuvem e catálogo curado de Recomps & Decomps nativos.</p><p><strong>Aplicação Multiplataforma:</strong> Desenvolvi o cliente desktop/mobile com <strong>Tauri v2 (Rust)</strong> e <strong>Svelte 5 / SvelteKit</strong>, monitorando diretórios de saves em tempo real com compactação determinística, validação de hash SHA-256 e resolução automática de conflitos.</p><p><strong>Backend & Infraestrutura Cloud:</strong> Construí a API RESTful em <strong>Go (Fiber)</strong> containerizada com <strong>Docker</strong> e hospedada na nuvem, gerenciando autenticação JWT, versionamento de backups e espelhamento automatizado de releases.</p>',
         description:
-            'Backup automático em nuvem para salvamentos de jogos em todas as plataformas, lojas e emuladores. Solução open source para nunca mais perder seu progresso nos jogos.',
+            'Launcher de games, backups de saves automáticos e download de ports, recomps e decomps.',
         technologies: ['Go', 'Docker', 'Azure', 'Svelte', 'Tauri', 'Rust'],
         features: [
             'Sincronização e backup automático em nuvem para saves de jogos, lojas e emuladores',
