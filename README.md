@@ -27,7 +27,7 @@
 - 🎨 **Premium UI/UX**: Minimalist and rounded components with smooth animations.
 - 🚀 **Performance Optimized**: Lazy-loaded components, optimized asset delivery, and minimal bundle size.
 - 📦 **Modular Architecture**: Highly organized component structure for scalability and maintainability.
-- 🌍 **Internationalization (i18n)**: Ready for multi-language support (PT-BR / EN / ES).
+- 🌍 **Internationalization (i18n)**: one prerendered URL per language: `/` (EN, x-default), `/pt/` (PT-BR), `/es/` (ES), each with its own `lang`, title, description, canonical, `hreflang` and JSON-LD. An inline `<head>` script sends visitors whose saved choice or browser language is PT/ES from `/` to their page before the first paint (no EN→PT flash). The switcher stores the choice in `localStorage` (`user_language`).
 - 🏗️ **SSG (Static Site Generation)**: Pre-rendered pages for maximum speed and SEO.
 - 🏗️ **Self-hosted**: Served from my own VPS (Caddy with automatic HTTPS) at [gustavolara.pro](https://gustavolara.pro).
 - 🤖 **AI & SEO Optimized**: Advanced Open Graph, Twitter Cards, GEO tags for regional targeting (Brazil), and rich JSON-LD schema for accurate indexing by Google's AI Overviews and ChatGPT Web Search.
@@ -86,6 +86,10 @@ bun run build
 ```
 The static site is generated in the `/docs` directory, which is what goes to the VPS.
 
+### Images
+
+Run `./scripts/optimize-images.sh` after adding PNG/JPG files to `static/assets`: it creates a `.webp` next to each one (max 1920px wide, via `cwebp`) and rewrites the references in `src/` when the WebP is smaller. Originals are kept. Requires `webp` and `imagemagick` (`ffmpeg` is installed too, for video).
+
 ### Serving locally with devctl
 
 `devctl` (in `~/dev/tools/devctl`) manages the local servers of all projects (dev, static/SSG, SSR), so no test server is left orphaned:
@@ -113,6 +117,8 @@ bun run build                                        # writes /docs
 git add -A && git commit && git push                 # docs/ is versioned with the source
 deployer upload docs/ /var/www/gustavolara.pro/      # incremental rsync, no --delete
 ```
+
+The build is precompressed (`.br`/`.gz` next to each file, gitignored) and Caddy serves them with `precompressed`. The `gustavolara.pro` block on the VPS (`/opt/caddy/Caddyfile`) has no SPA fallback: unknown URLs get `404.html` with status 404, `www` redirects to the apex, `/assets/*` is cached for 7 days and it sends HSTS/nosniff/Referrer-Policy/Permissions-Policy. Keep it that way: a `try_files … /index.html` fallback would serve the English home for `/pt/` and `/es/`.
 
 Do **not** use `deployer deploy static` or `--delete` here: the VPS keeps files that are not in `/docs` (old APKs in `assets/downloads`, `musicas/`, `wasm/`, `exported-models/`, `tropicaliacraft-launcher.apk`) and a mirrored delete would remove them.
 
