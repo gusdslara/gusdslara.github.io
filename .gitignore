@@ -17,3 +17,6 @@ docs/assets/downloads/tropicaliacraft-launcher.apk
 # Pré-compressão do build (gerada a cada build, enviada à VPS pelo rsync, fora do git)
 docs/**/*.br
 docs/**/*.gz
+
+# Material não lançado (fora do build e do GitHub público): ver unreleased/*/README.md
+/unreleased/
