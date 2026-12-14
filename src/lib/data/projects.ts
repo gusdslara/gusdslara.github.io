@@ -368,10 +368,10 @@ export const myApps: MyApp[] = [
         ],
         background: '#E6F6FD',
         githubUrl: 'https://github.com/gusdslara/kidtube',
-        // APK 2.2.1 universal, o mesmo da release v2.2.1 (portfolio/builds/kidtube). SHA-256 6a7c0199…a37b
+        // APK 2.2.3 universal, o mesmo da release v2.2.3 (link fixo do apps hub). SHA-256 56c7f7db…a963
         apkUrl: 'https://apps.gustavolara.pro/v1/kidtube/latest-android.apk',
         apkSize: '4.3 MB',
-        apkVersion: '2.2.2',
+        apkVersion: '2.2.3',
         additionalImages: [
             '/assets/img/apps/kidtube-tv-inicio.webp',
             '/assets/img/apps/kidtube-tv-configurar-celular.webp'
