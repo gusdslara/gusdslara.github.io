@@ -275,8 +275,8 @@ export const myApps: MyApp[] = [
         background: '#FFF2EB',
         link: 'https://tropicaliacraft.gustavolara.pro/downloads',
         apkUrl: 'https://apps.gustavolara.pro/v1/tropicalia-launcher/latest-android.apk',
-        apkVersion: '0.1.4',
-        apkSize: '124.5 MB',
+        apkVersion: '0.1.5',
+        apkSize: '140.6 MB',
         githubUrl: 'https://github.com/gusdslara/tropicaliacraft-launcher',
         additionalImages: [
             '/assets/img/apps/tropicalia-launcher-desktop-home.webp',
@@ -318,10 +318,10 @@ export const myApps: MyApp[] = [
         // v2.1 (portfolio/builds/wearai). SHA-256 relógio b32599ea…9fbe, celular d1a8902e…c474
         apkUrl: 'https://apps.gustavolara.pro/v1/wearos-ai-tool-wear/latest-wearos.apk',
         apkSize: '3.2 MB',
-        apkVersion: '2.1.1',
+        apkVersion: '2.1.2',
         companionApkUrl: 'https://apps.gustavolara.pro/v1/wearos-ai-tool/latest-android.apk',
-        companionApkSize: '1.9 MB',
-        companionApkVersion: '2.1.1',
+        companionApkSize: '1.8 MB',
+        companionApkVersion: '2.1.2',
         wearosImages: [
             '/assets/img/apps/wearos/wearai-01-home.webp',
             '/assets/img/apps/wearos/wearai-09-live-call-speaking.webp',
@@ -370,7 +370,7 @@ export const myApps: MyApp[] = [
         githubUrl: 'https://github.com/gusdslara/kidtube',
         // APK 2.2.4 universal, o mesmo da release v2.2.4 (link fixo do apps hub). SHA-256 238e4f83…38be
         apkUrl: 'https://apps.gustavolara.pro/v1/kidtube/latest-android.apk',
-        apkSize: '4.3 MB',
+        apkSize: '4.2 MB',
         apkVersion: '2.2.4',
         additionalImages: [
             '/assets/img/apps/kidtube-tv-inicio.webp',
@@ -411,11 +411,11 @@ export const myApps: MyApp[] = [
         githubUrl: 'https://github.com/gusdslara/ctr-wearos',
         // v0.1.0-beta.7.4 (portfolio/builds/ctr), bring your own ROM. SHA-256 relógio 7b5c482e…5854, celular 0b15b179…2093
         apkUrl: 'https://apps.gustavolara.pro/v1/ctr-wearos-wear/latest-wearos.apk',
-        apkSize: '9.3 MB',
-        apkVersion: '0.1.0-beta.7.5',
+        apkSize: '9.2 MB',
+        apkVersion: '0.1.0-beta.7.6',
         companionApkUrl: 'https://apps.gustavolara.pro/v1/ctr-wearos-companion/latest-android.apk',
         companionApkSize: '1.5 MB',
-        companionApkVersion: '0.1.0-beta.7.5',
+        companionApkVersion: '0.1.0-beta.7.6',
         wearosImages: [
             '/assets/img/apps/wearos/ctr-round-controls.webp',
             '/assets/img/apps/wearos/ctr-round-cove.webp',
@@ -466,10 +466,10 @@ export const myApps: MyApp[] = [
         // v1.0.4 (portfolio/builds/smw), bring your own ROM. SHA-256 relógio 51911949…ed7d, celular 5cddef3b…db6a
         apkUrl: 'https://apps.gustavolara.pro/v1/smw-wearos-wear/latest-wearos.apk',
         apkSize: '19.9 MB',
-        apkVersion: '1.0.5',
+        apkVersion: '1.0.6',
         companionApkUrl: 'https://apps.gustavolara.pro/v1/smw-wearos/latest-android.apk',
         companionApkSize: '1.5 MB',
-        companionApkVersion: '1.0.5',
+        companionApkVersion: '1.0.6',
         wearosImages: [
             '/assets/img/apps/wearos/smw-round-controls.webp',
             '/assets/img/apps/wearos/smw-round-1.webp',
@@ -517,10 +517,10 @@ export const myApps: MyApp[] = [
         // v1.0.2 (portfolio/builds/firered), bring your own ROM. SHA-256 relógio 03da558c…863d, celular 12076d8e…54ff
         apkUrl: 'https://apps.gustavolara.pro/v1/gen1recomp-wearos-wear/latest-wearos.apk',
         apkSize: '35.3 MB',
-        apkVersion: '1.0.3',
+        apkVersion: '1.0.4',
         companionApkUrl: 'https://apps.gustavolara.pro/v1/gen1recomp-wearos-companion/latest-android.apk',
         companionApkSize: '1.5 MB',
-        companionApkVersion: '1.0.3',
+        companionApkVersion: '1.0.4',
         wearosImages: [
             '/assets/img/apps/wearos/pkmn-round-controls.webp',
             '/assets/img/apps/wearos/pkmn-round-pokecenter.webp',
@@ -602,10 +602,10 @@ export const myApps: MyApp[] = [
         // v3.1-wear.4 (portfolio/builds/ffta), bring your own ROM. SHA-256 relógio fca52dae…07b3, celular 2a8ad473…42e2
         apkUrl: 'https://apps.gustavolara.pro/v1/fftarecomp-wearos-wear/latest-wearos.apk',
         apkSize: '9.6 MB',
-        apkVersion: '3.1-wear.5',
+        apkVersion: '3.1-wear.6',
         companionApkUrl: 'https://apps.gustavolara.pro/v1/fftarecomp-wearos-companion/latest-android.apk',
-        companionApkSize: '1.5 MB',
-        companionApkVersion: '3.1-wear.5',
+        companionApkSize: '1.6 MB',
+        companionApkVersion: '3.1-wear.6',
         wearosImages: [
             '/assets/img/apps/wearos/ffta-wear-05-story.webp',
             '/assets/img/apps/wearos/ffta-wear-07-battle-move.webp',
@@ -642,11 +642,11 @@ export const myApps: MyApp[] = [
         background: '#EEF8E6',
         // v1.0.3 (portfolio/builds/smbjr), bring your own ROM. SHA-256 relógio 695a3a51…7def, celular 3070e018…7e94
         apkUrl: 'https://apps.gustavolara.pro/v1/supermonkeyballjr-recomp/latest-wearos.apk',
-        apkSize: '5.7 MB',
-        apkVersion: '1.0.4',
+        apkSize: '5.5 MB',
+        apkVersion: '1.0.5',
         companionApkUrl: 'https://apps.gustavolara.pro/v1/supermonkeyballjr-recomp-companion/latest-android.apk',
         companionApkSize: '1.6 MB',
-        companionApkVersion: '1.0.4',
+        companionApkVersion: '1.0.5',
         wearosImages: [
             '/assets/img/apps/wearos/smbjr-wear-02-title.webp',
             '/assets/img/apps/wearos/smbjr-wear-12-rolling.webp',
@@ -725,7 +725,7 @@ export const moreProjects: ProjectData[] = [
         // v0.1.7 (portfolio/builds/memorycard). SHA-256 APK cad138d3…87de; Windows 0caf27d7…bccf; Linux 8a5d505e…fb04
         apkUrl: 'https://apps.gustavolara.pro/v1/memorycard/latest-android.apk',
         apkSize: '77.2 MB',
-        apkVersion: '0.1.8',
+        apkVersion: '0.1.9',
         extraDownloads: [
             { label: 'Windows · Linux', url: 'https://github.com/gusdslara/memorycardcloud-launcher/releases/tag/v0.1.8', kind: 'monitor' }
         ]
