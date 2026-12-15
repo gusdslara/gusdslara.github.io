@@ -666,48 +666,6 @@ export const myApps: MyApp[] = [
 
 /** Products shown in "Plataformas" (sold, closed source); they open the same project modal. */
 export const platformApps: MyApp[] = [
-    // OCULTO até o lançamento do WhatsCenter (não revelar ainda). Para reativar, descomente.
-    /*
-    {
-        // Origem: portfolio/texts/whatscenter.md e portfolio/screens/whatscenter/phone/.
-        // Repo privado e venda pela Google Play: sem GitHub, sem selo Open Source e sem APK grátis.
-        id: 11,
-        name: 'WhatsCenter',
-        category: 'software',
-        categories: ['software'],
-        icon: '/assets/img/apps/whatscenter-icon.webp',
-        image: '/assets/img/apps/whatscenter-mobile-disparos.webp',
-        caption: 'Um segundo WhatsApp no Android com disparos anti-ban e automações, sem servidor',
-        role: 'Criador Solo & Desenvolvedor Android (Kotlin)',
-        year: '2026',
-        myRole:
-            '<p>Desenvolvi sozinho o app nativo para <strong>Android</strong> em <strong>Kotlin</strong>, que se conecta à conta como dispositivo conectado, igual ao WhatsApp Web.</p><p><strong>Disparos anti-ban:</strong> intervalos aleatórios, lotes com pausa, limite diário por campanha e por conta, janela de horário comercial, digitação simulada, checagem de número e descadastro automático, com pausa sozinha depois de falhas seguidas.</p><p><strong>Automação estilo ManyChat:</strong> regras por palavra-chave, regex, primeira mensagem e fora do horário, com atraso, cooldown e etiquetas. Tudo é agendado no próprio aparelho e retoma depois de reiniciar.</p><p><strong>Recursos completos:</strong> grupos, privacidade, perfil, status, reações, edição, enquetes e webhook JSON para n8n, Make ou Zapier, tudo no celular.</p>',
-        description:
-            'Um segundo WhatsApp em qualquer Android que faz disparos em massa em ritmo humano, agenda mensagens e responde sozinho, sem servidor. Conecta à sua conta como dispositivo, igual ao WhatsApp Web. Regras por palavra-chave, boas-vindas e ausência respondem e etiquetam contatos, como um ManyChat no bolso.',
-        technologies: ['Kotlin', 'Android'],
-        features: [
-            'Disparos anti-ban: público de conversas, etiquetas, grupos ou lista colada, spintax {Oi|Olá} e {{primeiro_nome}} com prévia ao vivo',
-            'Presets Seguro, Equilibrado e Rápido, limite de 24 h por campanha e por conta e pausa automática após falhas',
-            'Automação estilo ManyChat: palavra-chave, exata, regex, primeira mensagem e fora do horário, com atraso, digitação e etiquetas',
-            'Agendamentos únicos ou recorrentes e respostas rápidas com atalho /',
-            'Cliente completo: responder, reagir, editar, apagar para todos, áudio, localização, contato, enquetes e busca',
-            'Recursos completos: grupos, privacidade, bloqueados, perfil, status, canais, sempre online, recusar chamadas e webhook',
-            'Sem servidor: sessão, mensagens e mídia ficam no armazenamento privado do app'
-        ],
-        background: '#E6F7F2',
-        playStoreSoon: true,
-        additionalImages: [
-            '/assets/img/apps/whatscenter-mobile-disparos.webp',
-            '/assets/img/apps/whatscenter-mobile-novo-disparo.webp',
-            '/assets/img/apps/whatscenter-mobile-cadencia.webp',
-            '/assets/img/apps/whatscenter-mobile-automacao.webp',
-            '/assets/img/apps/whatscenter-mobile-regra-boas-vindas.webp',
-            '/assets/img/apps/whatscenter-mobile-pareamento.webp',
-            '/assets/img/apps/whatscenter-mobile-conta.webp',
-            '/assets/img/apps/whatscenter-mobile-comportamento.webp'
-        ]
-    }
-    */
 ];
 
 export const tabs: Tab[] = [

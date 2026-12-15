@@ -59,11 +59,6 @@ export const en = {
         platforms: {
             unrenderDesc: 'Game studio specialized in VR games and immersive virtual reality experiences. Creating next-generation VR entertainment.',
             unrenderBtn: 'OUR PROJECTS',
-            // OCULTO até o lançamento do WhatsCenter (não revelar ainda). Para reativar, descomente.
-            /*
-            whatscenterDesc: 'A second WhatsApp on Android for sales and support: bulk campaigns at a human pace, ManyChat-style automations, scheduling and labels, with no server. Everything runs on the phone itself.',
-            whatscenterBtn: 'SEE THE APP'
-            */
         },
         contact: {
             title: 'Looking for the Software Architect?',
@@ -433,23 +428,6 @@ export const en = {
                 'Responsive and accessible design'
             ]
         },
-        // OCULTO até o lançamento do WhatsCenter (não revelar ainda). Para reativar, descomente.
-        /*
-        '11_my': {
-            name: 'WhatsCenter',
-            caption: 'A second WhatsApp on Android with anti-ban campaigns and automations, no server',
-            description: 'A second WhatsApp on any Android phone that sends bulk campaigns at a human pace, schedules messages and answers customers on its own, with no server. It links to your account as a companion device, like WhatsApp Web. Keyword, welcome and away rules reply and tag contacts, like a ManyChat in your pocket.',
-            features: [
-                'Anti-ban campaigns: audience from chats, tags, group members or a pasted list, spintax {Hi|Hello} and {{first_name}} with live preview',
-                'Safe, Balanced and Fast presets, 24 h limits per campaign and per account, and automatic pause after repeated failures',
-                'ManyChat-style automation: keyword, exact, regex, first-message and out-of-hours triggers with delay, simulated typing and tags',
-                'One-off or recurring scheduled messages and /shortcut quick replies',
-                'Full client: reply, react, edit, delete for everyone, voice notes, location, contact, polls and search',
-                'Full feature set: groups, privacy, blocklist, profile, status, channels, always-online, call rejection and webhook',
-                'No server: session, messages and media stay in the app\'s private storage'
-            ]
-        },
-        */
         '12_my': {
             name: 'AI Wear (Wear OS)',
             caption: 'Gemini, ChatGPT and Perplexity on the watch, with real-time voice calls, images, video and deep research',
