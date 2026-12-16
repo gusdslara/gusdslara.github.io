@@ -559,11 +559,11 @@ export const myApps: MyApp[] = [
         // v0.2.0 (portfolio/builds/mgs), bring your own ROM: recompila no relógio com TinyCC a partir do disco do usuário.
         // SHA-256 relógio 6a33cd64…7cde, celular d08ac390…7348. Os APKs v0.1.x (traziam a tradução do jogo) não voltam.
         apkUrl: 'https://apps.gustavolara.pro/v1/mgsone-wearos-wear/latest-wearos.apk',
-        apkSize: '15.0 MB',
-        apkVersion: '0.2.1',
+        apkSize: '14.9 MB',
+        apkVersion: '0.2.2',
         companionApkUrl: 'https://apps.gustavolara.pro/v1/mgsone-wearos-companion/latest-android.apk',
         companionApkSize: '1.5 MB',
-        companionApkVersion: '0.2.1',
+        companionApkVersion: '0.2.2',
         wearosImages: [
             '/assets/img/apps/wearos/mgs-round-controls.webp',
             '/assets/img/apps/wearos/mgs-round-circular.webp',
