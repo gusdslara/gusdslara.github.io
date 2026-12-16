@@ -757,25 +757,33 @@ export const moreProjects: ProjectData[] = [
     },
     {
         id: 'homestream',
-        name: 'HomeStream',
+        name: 'Sonam',
         openSource: true,
         category: 'software',
-        image: '/assets/img/apps/homestream-desktop.webp',
-        modalImage: '/assets/img/apps/homestream-library.webp',
-        phoneImages: ['/assets/img/apps/homestream-mobile.webp'],
+        image: '/assets/img/apps/sonam-desktop.webp',
+        modalImage: '/assets/img/apps/sonam-library.webp',
+        phoneImages: ['/assets/img/apps/sonam-mobile.webp'],
         additionalImages: [
-            '/assets/img/apps/homestream-real-desktop.webp',
-            '/assets/img/apps/homestream-real-photos.webp',
-            '/assets/img/apps/homestream-real-mobile.webp',
-            '/assets/img/apps/homestream-real-mobile-music.webp'
+            '/assets/img/apps/sonam-real-desktop.webp',
+            '/assets/img/apps/sonam-real-party.webp',
+            '/assets/img/apps/sonam-real-mobile.webp',
+            '/assets/img/apps/sonam-real-mobile-offline.webp'
         ],
         color: '#EDF2E8',
         role: 'Desenvolvedor Fullstack',
         year: '2026',
-        myRole: '<p>Projetei e desenvolvi o servidor de mídia local em <strong>Rust/Axum e SQLite</strong>, a interface responsiva em <strong>Svelte 5</strong> e o aplicativo desktop com <strong>Tauri 2</strong>. Implementei upload, coleções, pesquisa, perfis e permissões aplicadas pelo servidor.</p><p>Desenvolvi reprodução direta com HTTP Range, conversão compatível via FFmpeg, retomada de vídeos e pareamento de telas por PIN e QR Code. Criei clientes iniciais para Android TV e Roku e preparei a distribuição com Docker; a validação em TVs físicas continua pendente.</p>',
-        description: 'Servidor pessoal de vídeos, músicas e fotos para assistir em casa, na rede local.',
+        myRole: '<p>Projetei e desenvolvi o servidor de mídia local em <strong>Rust/Axum e SQLite</strong>, a interface responsiva em <strong>Svelte 5</strong> e o aplicativo desktop com <strong>Tauri 2</strong>. Implementei upload, coleções, pesquisa, perfis e permissões aplicadas pelo servidor.</p><p>Desenvolvi salas para <strong>assistir junto</strong> por WebSocket, com o servidor como relógio, cópias offline em IndexedDB com cota de espaço, envio retomável, torrents, lixeira e backup. A reprodução usa HTTP Range e conversão via FFmpeg. O mesmo servidor roda em PC, Docker e celular Android, e há clientes para Android TV, iOS e Roku; a validação em TVs físicas continua pendente.</p>',
+        description: 'Servidor pessoal de vídeos, músicas e fotos para assistir em casa, junto com outras pessoas ou sem conexão.',
+        githubUrl: 'https://github.com/gusdslara/sonam-media-server',
+        apkUrl: 'https://apps.gustavolara.pro/v1/sonam-android/latest-android.apk',
+        apkVersion: '0.2.0',
+        apkSize: '19.6 MB',
+        extraDownloads: [
+            { label: 'Android TV', url: 'https://apps.gustavolara.pro/v1/sonam-tv/latest-androidtv.apk', size: '43 KB' },
+            { label: 'Windows · Linux', url: 'https://github.com/gusdslara/sonam-media-server/releases/tag/v0.2.0', kind: 'monitor' }
+        ],
         technologies: ['Rust', 'Svelte', 'TypeScript', 'Tauri', 'SQLite', 'Docker', 'FFmpeg'],
-        features: ['Biblioteca local de vídeos, músicas e fotos com coleções', 'Perfis e permissões de acesso por gênero e coleção', 'Reprodução direta e conversão compatível via FFmpeg', 'Pareamento por PIN e QR Code; clientes TV em desenvolvimento']
+        features: ['Biblioteca de vídeos, músicas e fotos com coleções, perfis e permissões, acessível por um endereço em vez de IP', 'Assistir junto: salas sincronizadas para várias pessoas verem o mesmo vídeo', 'Salvar no aparelho com controle de espaço, tocando a cópia local e sincronizando a posição depois', 'Envio retomável, downloads por torrent com permissão por perfil, lixeira de 30 dias e backup guiado', 'Servidor para Windows, Linux, Docker ou celular Android, com app para Android TV']
     },
     {
         id: 'wearphone',

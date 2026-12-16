@@ -39,14 +39,6 @@
   "src": "/assets/img/apps/bitez-menu.w240.webp",
   "srcset": "/assets/img/apps/bitez-menu.w240.webp 1x, /assets/img/apps/bitez-menu.w480.webp 2x"
  },
- "/assets/img/apps/homestream-desktop.webp": {
-  "src": "/assets/img/apps/homestream-desktop.w320.webp",
-  "srcset": "/assets/img/apps/homestream-desktop.w320.webp 1x, /assets/img/apps/homestream-desktop.w640.webp 2x"
- },
- "/assets/img/apps/homestream-mobile.webp": {
-  "src": "/assets/img/apps/homestream-mobile.w80.webp",
-  "srcset": "/assets/img/apps/homestream-mobile.w80.webp 1x, /assets/img/apps/homestream-mobile.w160.webp 2x"
- },
  "/assets/img/apps/kidtube-icon.webp": {
   "src": "/assets/img/apps/kidtube-icon.w80.webp",
   "srcset": "/assets/img/apps/kidtube-icon.w80.webp 1x, /assets/img/apps/kidtube-icon.w160.webp 2x"
@@ -70,6 +62,14 @@
  "/assets/img/apps/server.webp": {
   "src": "/assets/img/apps/server.w120.webp",
   "srcset": "/assets/img/apps/server.w120.webp 1x, /assets/img/apps/server.w240.webp 2x"
+ },
+ "/assets/img/apps/sonam-desktop.webp": {
+  "src": "/assets/img/apps/sonam-desktop.w320.webp",
+  "srcset": "/assets/img/apps/sonam-desktop.w320.webp 1x, /assets/img/apps/sonam-desktop.w640.webp 2x"
+ },
+ "/assets/img/apps/sonam-mobile.webp": {
+  "src": "/assets/img/apps/sonam-mobile.w80.webp",
+  "srcset": "/assets/img/apps/sonam-mobile.w80.webp 1x, /assets/img/apps/sonam-mobile.w160.webp 2x"
  },
  "/assets/img/apps/tropicalia-landing-1.webp": {
   "src": "/assets/img/apps/tropicalia-landing-1.w80.webp",

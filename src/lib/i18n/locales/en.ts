@@ -455,7 +455,7 @@ export const en = {
                 "One APK for phones, tablets, Android TV and Fire TV (Android 8.0+); the phone also works as a TV remote"
             ]
         },
-        "homestream": {"description": "A personal video, music and photo server for your home network.", "features": ["Local video, music and photo library with collections", "Profiles and access permissions by genre and collection", "Direct playback and FFmpeg compatibility conversion", "PIN and QR pairing; TV clients in development"]},
+        "homestream": {"description": "A personal video, music and photo server to watch at home, together with others or offline.", "features": ["Video, music and photo library with collections, profiles and permissions, reached by an address instead of an IP", "Watch together: synchronized rooms so several people see the same video", "Save to the device with storage control, playing the local copy and syncing the position later", "Resumable uploads, torrent downloads with per-profile permission, 30-day trash and guided backup", "Server for Windows, Linux, Docker or an Android phone, with an Android TV app"]},
         'wearphone': {
             name: 'WearPhone',
             description: 'AnyDesk/RustDesk-style remote control of an Android smartphone (e.g., Galaxy S23) straight from a Wear OS smartwatch (Galaxy Watch) — permission-free lightweight mirroring (via AccessibilityService) or smooth mode (MediaProjection), remote PIN unlocking, up to 9× crown/bezel zoom with minimap, 1-tap app launcher, and 3 automatic connection modes: Bluetooth, Wi-Fi LAN (AES-256-GCM) and off-network remote access via an open-source, self-hostable zero-knowledge E2EE WebSocket Relay.',

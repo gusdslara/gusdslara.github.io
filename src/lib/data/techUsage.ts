@@ -292,7 +292,7 @@ export const techUsage: Record<string, TechUsage[]> = {
 			)
 		},
 		{
-			project: 'HomeStream',
+			project: 'Sonam',
 			how: l(
 				'Servidor de mídia local com transcodificação via FFmpeg.',
 				'Local media server with FFmpeg transcoding.',
@@ -627,7 +627,7 @@ export const techUsage: Record<string, TechUsage[]> = {
 			)
 		},
 		{
-			project: 'HomeStream',
+			project: 'Sonam',
 			how: l(
 				'App desktop do servidor de mídia doméstico.',
 				'Desktop app for the home media server.',
