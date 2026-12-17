@@ -374,6 +374,20 @@ export const en = {
                 'Discs sent from the phone app or from a page the watch serves behind a QR code; temporary files are deleted after compiling'
             ]
         },
+        '13_my': {
+            name: 'Metal Gear Solid: Portable Ops',
+            caption: 'Metal Gear Solid: Portable Ops (PSP) native on phone and watch, recompiled on the device itself from your own ISO',
+            description: 'Native port of Metal Gear Solid: Portable Ops for Android phones and Wear OS watches, based on <a href="https://github.com/zexk/portable-ops-native" target="_blank" rel="noopener noreferrer" class="text-emerald-600 underline font-medium hover:text-emerald-500">portable-ops-native</a>. The app carries no game code or data: on first launch it translates the PSP code in the player’s own ISO to C and compiles it on the device with TinyCC.',
+            features: [
+                'Bring your own game: no package contains an ISO, disc files or recompiled code, and the packaging step refuses any that would',
+                'A compiler in your pocket: the PortableKit recompiler emits C and TinyCC compiles it on the device; the APK is about 5 MB instead of 140 MB',
+                'First launch takes about 40 seconds on a Galaxy A23; each level is prepared in a second or two, only the first time',
+                'Translation 20 times faster on the phone: from 9 minutes to 25 seconds',
+                'Same game as the PC version: a test compares the C and C++ translations, and title and menu screens match pixel for pixel',
+                'Touch controls with action icons and a gyro camera',
+                'On the watch, the ISO is sent over Wi-Fi from a page opened with a QR code (tested on a Galaxy Watch7)'
+            ]
+        },
         '8_my': {
             name: 'Final Fantasy Tactics Advance (Wear OS)',
             caption: 'Native port of Final Fantasy Tactics Advance (GBA) with an undistorted round layout and crown cursor',

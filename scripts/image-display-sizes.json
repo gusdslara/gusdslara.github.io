@@ -646,5 +646,17 @@
  "/assets/svg/icons/social/linkedin.svg": {
   "w": 16,
   "h": 16
+ },
+ "/assets/img/apps/portable-ops-titulo.webp": {
+  "w": 230,
+  "h": 104
+ },
+ "/assets/img/apps/portable-ops-preparando.webp": {
+  "w": 230,
+  "h": 104
+ },
+ "/assets/img/apps/portable-ops-icon.webp": {
+  "w": 40,
+  "h": 40
  }
 }

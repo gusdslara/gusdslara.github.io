@@ -574,6 +574,45 @@ export const myApps: MyApp[] = [
         ]
     },
     {
+        id: 13,
+        name: 'Metal Gear Solid: Portable Ops',
+        category: 'games',
+        categories: ['games'],
+        icon: '/assets/img/apps/portable-ops-icon.webp',
+        image: '/assets/img/apps/portable-ops-titulo.webp',
+        caption: 'Metal Gear Solid: Portable Ops (PSP) nativo no celular e no relógio, recompilado no próprio aparelho a partir da sua ISO',
+        role: 'Engenheiro de Porting & Recompilação (C / C++ / NDK / Vulkan)',
+        year: '2026',
+        myRole:
+            '<p>Levei o port de PC <strong>portable-ops-native</strong> para <strong>celulares Android (arm64) e relógios Wear OS (armv7)</strong>, com controles de toque, câmera por giroscópio e, no relógio, envio da ISO por Wi-Fi com QR Code.</p><p><strong>Compilação no aparelho:</strong> fiz o recompilador de PSP do PortableKit gerar <strong>C</strong> e embarquei o <strong>TinyCC</strong> para compilar no próprio celular ou relógio. Assim o app não distribui código nem dados do jogo. Também reduzi a tradução de 9 minutos para 25 segundos no celular.</p>',
+        description:
+            'Port nativo de Metal Gear Solid: Portable Ops para celulares Android e relógios Wear OS, baseado no projeto <a href="https://github.com/zexk/portable-ops-native" target="_blank" rel="noopener noreferrer" class="text-emerald-600 underline font-medium hover:text-emerald-500">portable-ops-native</a>. O app não traz código nem dados do jogo: na primeira abertura ele traduz o código de PSP da ISO do jogador para C e compila no próprio aparelho com TinyCC.',
+        technologies: ['C', 'C++', 'TinyCC', 'Android', 'Wear OS'],
+        features: [
+            'Traga seu jogo: nenhum pacote contém ISO, arquivos do disco ou código recompilado, e o empacotador recusa qualquer um que contenha',
+            'Um compilador no bolso: o recompilador PortableKit gera C e o TinyCC compila no aparelho; o APK tem cerca de 5 MB em vez de 140 MB',
+            'Primeira abertura em cerca de 40 segundos num Galaxy A23; cada fase é preparada em um ou dois segundos, só na primeira vez',
+            'Tradução 20 vezes mais rápida no celular: de 9 minutos para 25 segundos',
+            'Mesmo jogo da versão de PC: um teste compara as traduções em C e C++, e as telas de título e menu são iguais pixel a pixel',
+            'Controles de toque com ícones de ação e câmera por giroscópio',
+            'No relógio, a ISO é enviada por Wi-Fi a partir de uma página aberta pelo QR Code (testado no Galaxy Watch7)'
+        ],
+        background: '#FBEDE6',
+        githubUrl: 'https://github.com/gusdslara/portable-ops-native-android',
+        // v0.2.2, bring your own game. SHA-256 celular fb0045d6…b367, relógio 260a9377…dcee
+        apkUrl: 'https://apps.gustavolara.pro/v1/portable-ops/latest-android.apk',
+        apkSize: '4.9 MB',
+        apkVersion: '0.2.2',
+        extraDownloads: [
+            { label: 'Wear OS', url: 'https://apps.gustavolara.pro/v1/portable-ops/latest-wearos.apk', size: '4.6 MB', kind: 'watch' }
+        ],
+        landscapeShots: true,
+        additionalImages: [
+            '/assets/img/apps/portable-ops-titulo.webp',
+            '/assets/img/apps/portable-ops-preparando.webp'
+        ]
+    },
+    {
         id: 8,
         name: 'Final Fantasy Tactics Advance (Wear OS)',
         openSource: true,

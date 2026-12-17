@@ -374,6 +374,20 @@ export const es = {
                 'Discos enviados desde la app del móvil o desde una página que el reloj sirve con un código QR; los temporales se borran tras compilar'
             ]
         },
+        '13_my': {
+            name: 'Metal Gear Solid: Portable Ops',
+            caption: 'Metal Gear Solid: Portable Ops (PSP) nativo en el móvil y el reloj, recompilado en el propio dispositivo a partir de tu ISO',
+            description: 'Port nativo de Metal Gear Solid: Portable Ops para móviles Android y relojes Wear OS, basado en el proyecto <a href="https://github.com/zexk/portable-ops-native" target="_blank" rel="noopener noreferrer" class="text-emerald-600 underline font-medium hover:text-emerald-500">portable-ops-native</a>. La app no incluye código ni datos del juego: en el primer inicio traduce a C el código de PSP de la ISO del jugador y lo compila en el propio dispositivo con TinyCC.',
+            features: [
+                'Trae tu juego: ningún paquete contiene ISO, archivos del disco ni código recompilado, y el empaquetador rechaza cualquiera que los tenga',
+                'Un compilador en el bolsillo: el recompilador PortableKit genera C y TinyCC lo compila en el dispositivo; el APK ocupa unos 5 MB en lugar de 140 MB',
+                'Primer inicio en unos 40 segundos en un Galaxy A23; cada nivel se prepara en uno o dos segundos, solo la primera vez',
+                'Traducción 20 veces más rápida en el móvil: de 9 minutos a 25 segundos',
+                'El mismo juego que la versión de PC: una prueba compara las traducciones en C y C++, y las pantallas de título y menú coinciden píxel a píxel',
+                'Controles táctiles con iconos de acción y cámara por giroscopio',
+                'En el reloj, la ISO se envía por Wi-Fi desde una página abierta con un código QR (probado en un Galaxy Watch7)'
+            ]
+        },
         '8_my': {
             name: 'Final Fantasy Tactics Advance (Wear OS)',
             caption: 'Port nativo de Final Fantasy Tactics Advance (GBA) con diseño circular sin distorsión y cursor por la corona',
