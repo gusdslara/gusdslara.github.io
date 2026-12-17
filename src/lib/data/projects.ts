@@ -825,6 +825,43 @@ export const moreProjects: ProjectData[] = [
         features: ['Biblioteca de vídeos, músicas e fotos com coleções, perfis e permissões, acessível por um endereço em vez de IP', 'Assistir junto: salas sincronizadas para várias pessoas verem o mesmo vídeo', 'Salvar no aparelho com controle de espaço, tocando a cópia local e sincronizando a posição depois', 'Envio retomável, downloads por torrent com permissão por perfil, lixeira de 30 dias e backup guiado', 'Servidor para Windows, Linux, Docker ou celular Android, com app para Android TV']
     },
     {
+        id: 'cloudpad',
+        name: 'CloudPad',
+        openSource: true,
+        category: 'software',
+        categories: ['software', 'games'],
+        image: '/assets/img/apps/cloudpad-panel.webp',
+        modalImage: '/assets/img/apps/cloudpad-xcloud.webp',
+        phoneImages: ['/assets/img/apps/cloudpad-gyro.webp'],
+        additionalImages: [
+            '/assets/img/apps/cloudpad-panel.webp',
+            '/assets/img/apps/cloudpad-gyro.webp',
+            '/assets/img/apps/cloudpad-output.webp',
+            '/assets/img/apps/cloudpad-quality.webp'
+        ],
+        color: '#E6F4EA',
+        role: 'Criador Solo',
+        year: '2026',
+        myRole:
+            '<p>Criei um cliente do Xbox Cloud Gaming para <strong>Android e Linux</strong> com <strong>Tauri</strong>, que abre o xbox.com/play com um fork do <strong>Better xCloud</strong> embutido, sem extensão nem Tampermonkey. No Linux ele roda sobre Chromium (CEF), que tem o WebRTC que falta no WebKitGTK.</p><p>Implementei a mira por giroscópio de ponta a ponta. No Android, um plugin em <strong>Kotlin</strong> lê o sensor de movimento de qualquer controle que o sistema expõe, por USB ou Bluetooth, e o do celular; no Linux, um módulo em <strong>Rust</strong> lê os sensores do controle pelo evdev. Em <strong>TypeScript</strong>, os dados viram movimento do analógico direito ou, em jogos com controles de toque próprios, um dedo arrastando na tela, com calibração automática por repouso.</p>',
+        description: 'Xbox Cloud Gaming no Android e no Linux, com Better xCloud embutido e mira por giroscópio do controle ou do celular.',
+        technologies: ['Tauri', 'Rust', 'Kotlin', 'TypeScript', 'Android'],
+        features: [
+            'Better xCloud embutido: abre o xbox.com/play pronto, sem extensão',
+            'Giroscópio do controle por USB ou Bluetooth (DualSense, DualShock 4, Switch Pro, Joy-Con) ou do celular',
+            'Mira no analógico direito ou por toque, em jogos com controles de toque próprios',
+            'Resolução até 1080p HQ, qualidade de imagem e limite de bitrate ajustáveis',
+            'Atualização automática pelo apps.gustavolara.pro no Android'
+        ],
+        githubUrl: 'https://github.com/gusdslara/cloudpad',
+        apkUrl: 'https://apps.gustavolara.pro/v1/cloudpad/latest-android.apk',
+        apkVersion: '0.2.1',
+        apkSize: '8.3 MB',
+        extraDownloads: [
+            { label: 'Linux', url: 'https://github.com/gusdslara/cloudpad/releases/tag/v0.1.1', kind: 'monitor' }
+        ]
+    },
+    {
         id: 'wearphone',
         name: 'WearPhone',
         openSource: true,
