@@ -1,5 +1,7 @@
 export interface ExtraDownload {
     label: string;
+    /** i18n key; when set it replaces label. */
+    labelKey?: string;
     url: string;
     size?: string;
     /** Lucide icon name hint: 'monitor' | 'tv' | 'external'. */

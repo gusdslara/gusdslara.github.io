@@ -552,7 +552,8 @@ export const myApps: MyApp[] = [
             'Botão dedicado CODEC no topo para comunicações táticas via rádio',
             'Bring your own ROM de verdade: o relógio traduz o executável do seu disco 1 para C e compila com TinyCC no próprio pulso; nenhum APK traz código ou dado do jogo',
             '"Preparando o jogo" só na primeira vez: menos de um minuto no Galaxy Watch 7, depois abre em ~1 s a partir de um cache selado por SHA-256',
-            'Discos enviados pelo app do celular ou por uma página que o relógio serve via QR Code; os temporários são apagados após compilar'
+            'Discos enviados pelo app do celular ou por uma página que o relógio serve via QR Code; os temporários são apagados após compilar',
+            'Também no celular Android: o mesmo jogo na horizontal, com o mesmo "traga sua ROM" (tradução e compilação com TinyCC no próprio celular), controles de toque e mira por giroscópio'
         ],
         background: '#EEF3EA',
         githubUrl: 'https://github.com/gusdslara/mgsone-recomp-wearos',
@@ -564,6 +565,10 @@ export const myApps: MyApp[] = [
         companionApkUrl: 'https://apps.gustavolara.pro/v1/mgsone-wearos-companion/latest-android.apk',
         companionApkSize: '1.5 MB',
         companionApkVersion: '0.2.2',
+        // Jogo completo no celular (com.mgsnative.phone), também bring your own ROM.
+        extraDownloads: [
+            { label: 'Android', labelKey: 'common.modal.downloadPhoneGame', url: 'https://apps.gustavolara.pro/v1/mgsone-wearos/latest-android.apk', size: '10.3 MB', kind: 'smartphone' }
+        ],
         wearosImages: [
             '/assets/img/apps/wearos/mgs-round-controls.webp',
             '/assets/img/apps/wearos/mgs-round-circular.webp',

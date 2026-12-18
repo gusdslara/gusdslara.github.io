@@ -121,7 +121,8 @@ export const pt = {
             appsHubHint: 'Ao abrir, o app confere se há versão nova e pergunta antes de instalar; com ele fechado, só avisa por notificação. A atualização só entra se o SHA-256, o pacote e a assinatura baterem com o app instalado, sem Play Store e sem Firebase.',
             playStoreSoon: 'Em breve na Google Play',
             reinstallNote: 'Já instalou uma versão antiga? Desinstale-a antes: a assinatura dos APKs mudou.',
-            downloadCompanion: 'App do celular (opcional)'
+            downloadCompanion: 'App do celular (opcional)',
+            downloadPhoneGame: 'Jogar no celular (Android)'
         },
         model3d: {
             loading: 'Carregando modelo 3D...',
@@ -371,7 +372,8 @@ export const pt = {
                 'Botão dedicado CODEC no topo para comunicações táticas via rádio',
                 'Bring your own ROM de verdade: o relógio traduz o executável do seu disco 1 para C e compila com TinyCC no próprio pulso; nenhum APK traz código ou dado do jogo',
                 '"Preparando o jogo" só na primeira vez: menos de um minuto no Galaxy Watch 7, depois abre em ~1 s a partir de um cache selado por SHA-256',
-                'Discos enviados pelo app do celular ou por uma página que o relógio serve via QR Code; os temporários são apagados após compilar'
+                'Discos enviados pelo app do celular ou por uma página que o relógio serve via QR Code; os temporários são apagados após compilar',
+                'Também no celular Android: o mesmo jogo na horizontal, com o mesmo "traga sua ROM" (tradução e compilação com TinyCC no próprio celular), controles de toque e mira por giroscópio'
             ]
         },
         '13_my': {

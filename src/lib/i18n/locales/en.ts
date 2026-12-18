@@ -121,7 +121,8 @@ export const en = {
             appsHubHint: 'When it opens, the app checks for a new version and asks before installing it; while it is closed, it only sends a notification. An update is installed only if its SHA-256, package and signature match the installed app, with no Play Store and no Firebase.',
             playStoreSoon: 'Coming soon to Google Play',
             reinstallNote: 'Have an older version installed? Uninstall it first: the APK signature changed.',
-            downloadCompanion: 'Phone app (optional)'
+            downloadCompanion: 'Phone app (optional)',
+            downloadPhoneGame: 'Play on phone (Android)'
         },
         model3d: {
             loading: 'Loading 3D model...',
@@ -371,7 +372,8 @@ export const en = {
                 'Dedicated CODEC button on top bezel for instant radio communication',
                 'Bring your own ROM, for real: the watch translates your disc 1 executable to C and compiles it with TinyCC on the wrist; no APK carries game code or data',
                 '"Preparing the game" only on first launch: under a minute on a Galaxy Watch 7, then it opens in ~1 s from a SHA-256 sealed cache',
-                'Discs sent from the phone app or from a page the watch serves behind a QR code; temporary files are deleted after compiling'
+                'Discs sent from the phone app or from a page the watch serves behind a QR code; temporary files are deleted after compiling',
+                'Also on Android phones: the same game in landscape, with the same bring-your-own-ROM flow (translated and compiled with TinyCC on the phone), touch controls and gyro aiming'
             ]
         },
         '13_my': {
