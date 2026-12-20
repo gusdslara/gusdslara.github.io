@@ -258,7 +258,7 @@ export const techUsage: Record<string, TechUsage[]> = {
 			)
 		},
 		{
-			project: 'Deadly BiteZ (Bitez)',
+			project: 'Deadly BiteZ',
 			how: l(
 				'Servidor multiplayer em tempo real com WebSocket e WebRTC.',
 				'Real-time multiplayer server with WebSocket and WebRTC.',
@@ -432,7 +432,7 @@ export const techUsage: Record<string, TechUsage[]> = {
 			)
 		},
 		{
-			project: 'Deadly BiteZ (Bitez)',
+			project: 'Deadly BiteZ',
 			how: l(
 				'Hardcore survival roguelike multiplayer 3D com mapa real em Svelte e Three.js.',
 				'Hardcore 3D real-time multiplayer zombie survival roguelike in Svelte and Three.js.',
@@ -1536,7 +1536,7 @@ export const techUsage: Record<string, TechUsage[]> = {
 			)
 		},
 		{
-			project: 'Deadly BiteZ (Bitez)',
+			project: 'Deadly BiteZ',
 			how: l(
 				'Texturas e sprites dos zumbis e construções.',
 				'Textures and sprites for zombies and buildings.',
@@ -1567,7 +1567,7 @@ export const techUsage: Record<string, TechUsage[]> = {
 			)
 		},
 		{
-			project: 'Deadly BiteZ (Bitez)',
+			project: 'Deadly BiteZ',
 			how: l(
 				'Modelos, rigging e animação de inimigos, sobreviventes e construções.',
 				'Models, rigging and animation for enemies, survivors and buildings.',
@@ -1593,7 +1593,7 @@ export const techUsage: Record<string, TechUsage[]> = {
 			)
 		},
 		{
-			project: 'Deadly BiteZ (Bitez)',
+			project: 'Deadly BiteZ',
 			how: l(
 				'Motor 3D com renderização de mapa real (OpenStreetMap), estúdio de customização e física de sobrevivência.',
 				'3D engine with real-world map rendering (OpenStreetMap), character studio, and survival physics.',

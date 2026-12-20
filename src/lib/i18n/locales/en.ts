@@ -292,7 +292,7 @@ export const en = {
             ]
         },
         '6_my': {
-            name: 'Deadly BiteZ (Bitez)',
+            name: 'Deadly BiteZ',
             caption: 'Hardcore Multiplayer Zombie Survival Roguelike in Svelte, Three.js & OpenStreetMap Real World',
             description: 'A hardcore real-time 3D multiplayer zombie survival roguelike built with Svelte and Three.js. Drawing inspiration from survival milestones like DayZ and Left 4 Dead, the game features a fully persistent world where your character remains vulnerable when logged off — sleep is true vulnerability. Incorporates a groundbreaking real-world map engine powered by OpenStreetMap and Overture Maps, rendering all of Brazil and Latin America at true 1:1 scale in a retro low-poly / PSX aesthetic.',
             features: [

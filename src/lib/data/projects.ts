@@ -198,7 +198,7 @@ export const myApps: MyApp[] = [
     },
     {
         id: 6,
-        name: 'Deadly BiteZ (Bitez)',
+        name: 'Deadly BiteZ',
         category: 'games',
         categories: ['games'],
         image: '/assets/img/apps/bitez-survival-street-tps.webp',
