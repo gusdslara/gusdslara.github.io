@@ -162,9 +162,9 @@ export const myApps: MyApp[] = [
         // v0.2.0 (app Android + desktop, release assinado)
         apkUrl: 'https://apps.gustavolara.pro/v1/meutempero/latest-android.apk',
         apkSize: '14.6 MB',
-        apkVersion: '0.2.0',
+        apkVersion: '0.2.1',
         extraDownloads: [
-            { label: 'Windows · Linux', url: 'https://github.com/gusdslara/meutempero-game/releases/tag/v0.2.0', kind: 'monitor' }
+            { label: 'Windows · Linux', url: 'https://github.com/gusdslara/meutempero-game/releases/tag/v0.2.1', kind: 'monitor' }
         ],
         landscapeShots: true,
         additionalImages: [
