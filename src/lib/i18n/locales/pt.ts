@@ -475,14 +475,16 @@ export const pt = {
         "cloudpad": {"description": "Xbox Cloud Gaming no Android e no Linux, com Better xCloud embutido e mira por giroscópio do controle ou do celular.", "features": ["Better xCloud oficial embutido: abre o xbox.com/play pronto, sem extensão", "No Android, os recursos do app do Better xCloud: vibração, mouse e teclado, atalhos de volume e brilho, capturas e atalhos na tela inicial", "Giroscópio do controle por USB ou Bluetooth (DualSense, DualShock 4, Switch Pro, Joy-Con) ou do celular", "Mira no analógico direito ou por toque, em jogos com controles de toque próprios", "Resolução até 1080p HQ, qualidade de imagem e limite de bitrate ajustáveis", "Atualização automática pelo apps.gustavolara.pro no Android"]},
         'wearphone': {
             name: 'WearPhone',
-            description: 'Controle remoto estilo AnyDesk/RustDesk do smartphone Android (ex.: Galaxy S23) direto pelo smartwatch Wear OS (Galaxy Watch) — espelhamento leve sem permissão (via AccessibilityService) ou fluido (MediaProjection), desbloqueio remoto por PIN, zoom até 9× pela coroa/bezel com minimapa, launcher de apps com 1 toque e 3 modos de conexão automática: Bluetooth, Wi-Fi LAN (AES-256-GCM) e acesso remoto fora da rede local via Relay WebSocket E2EE (zero-knowledge, open-source e self-hostable).',
+            description: 'Controle remoto estilo AnyDesk/RustDesk do smartphone Android (ex.: Galaxy S23) direto pelo smartwatch Wear OS (Galaxy Watch) — espelhamento leve sem permissão (via AccessibilityService) ou fluido (MediaProjection), desbloqueio remoto por PIN, tela inteira ou tela cheia circular, zoom até 9× por pinça, coroa/bezel ou botões, ditado e teclado para escrever no celular, launcher de apps com 1 toque e 3 modos de conexão automática: Bluetooth, Wi-Fi LAN (AES-256-GCM) e acesso remoto fora da rede local via Relay WebSocket E2EE (zero-knowledge, open-source e self-hostable).',
             features: [
                 'Espelhamento leve sem permissão via AccessibilityService (funciona na tela de bloqueio) ou fluido via MediaProjection',
                 'Desbloqueio remoto por teclado de PIN e atalhos rápidos (Voltar, Início, Recentes, Notificações, Volume e Energia)',
-                'Zoom até 9× pela coroa/bezel rotativo com minimapa e alternância rápida Tocar ↔ Mover',
+                'Tela inteira ou tela cheia preenchendo o círculo, com zoom até 9× por pinça, coroa/bezel ou botões e minimapa',
                 'Launcher de apps com 1 toque para listar e abrir aplicativos instalados no smartphone direto do pulso',
                 '3 modos de conexão automática: Bluetooth (Wear Data Layer), Wi-Fi LAN (AES-256-GCM) e acesso remoto fora da LAN',
-                'Relay WebSocket E2EE zero-knowledge, open-source e self-hostable (Node.js / Docker) com handshake mútuo HMAC-SHA256'
+                'Relay WebSocket E2EE zero-knowledge, open-source e self-hostable (Node.js / Docker) com handshake mútuo HMAC-SHA256',
+                'Tela Escrever com ditado, teclado do relógio, correção no meio do texto e respostas rápidas; senhas nunca vão como texto',
+                'Botão para desconectar o relógio nos dois apps, que corta o acesso na hora e troca a chave'
             ]
         },
         'm10': {

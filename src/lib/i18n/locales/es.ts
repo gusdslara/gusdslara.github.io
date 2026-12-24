@@ -475,14 +475,16 @@ export const es = {
         "cloudpad": {"description": "Xbox Cloud Gaming en Android y Linux, con Better xCloud integrado y puntería con el giroscopio del mando o del teléfono.", "features": ["Better xCloud oficial integrado: abre xbox.com/play listo, sin extensión", "En Android, las funciones de la app de Better xCloud: vibración, ratón y teclado, atajos de volumen y brillo, capturas y accesos directos en la pantalla de inicio", "Giroscopio del mando por USB o Bluetooth (DualSense, DualShock 4, Switch Pro, Joy-Con) o del teléfono", "Puntería con el stick derecho o táctil, en juegos con controles táctiles propios", "Resolución de hasta 1080p HQ, calidad de imagen y límite de bitrate ajustables", "Actualizaciones automáticas desde apps.gustavolara.pro en Android"]},
         'wearphone': {
             name: 'WearPhone',
-            description: 'Control remoto estilo AnyDesk/RustDesk del smartphone Android (ej.: Galaxy S23) directo desde el smartwatch Wear OS (Galaxy Watch) — espejado ligero sin permisos (vía AccessibilityService) o fluido (MediaProjection), desbloqueo remoto por PIN, zoom de hasta 9× con la corona/bisel y minimapa, lanzador de apps en 1 toque y 3 modos de conexión automática: Bluetooth, Wi-Fi LAN (AES-256-GCM) y acceso remoto fuera de la red local vía Relay WebSocket E2EE (zero-knowledge, open-source y self-hostable).',
+            description: 'Control remoto estilo AnyDesk/RustDesk del smartphone Android (ej.: Galaxy S23) directo desde el smartwatch Wear OS (Galaxy Watch) — espejado ligero sin permisos (vía AccessibilityService) o fluido (MediaProjection), desbloqueo remoto por PIN, pantalla completa o vista circular que llena el reloj, zoom de hasta 9× con pellizco, corona/bisel o botones, dictado y teclado para escribir en el teléfono, lanzador de apps en 1 toque y 3 modos de conexión automática: Bluetooth, Wi-Fi LAN (AES-256-GCM) y acceso remoto fuera de la red local vía Relay WebSocket E2EE (zero-knowledge, open-source y self-hostable).',
             features: [
                 'Espejado ligero sin permisos vía AccessibilityService (funciona en pantalla de bloqueo) o modo fluido vía MediaProjection',
                 'Desbloqueo remoto con teclado PIN y atajos rápidos (Atrás, Inicio, Recientes, Notificaciones, Volumen y Encendido)',
-                'Zoom de hasta 9× con corona/bisel giratorio, minimapa y cambio rápido Tocar ↔ Mover',
+                'Pantalla entera o vista circular que llena el reloj, con zoom de hasta 9× con pellizco, corona/bisel o botones y minimapa',
                 'Lanzador de apps en 1 toque para listar y abrir aplicaciones del teléfono directo desde la muñeca',
                 '3 modos de conexión automática: Bluetooth (Wear Data Layer), Wi-Fi LAN (AES-256-GCM) y acceso remoto fuera de la LAN',
-                'Relay WebSocket E2EE zero-knowledge, open-source y self-hostable (Node.js / Docker) con handshake mutuo HMAC-SHA256'
+                'Relay WebSocket E2EE zero-knowledge, open-source y self-hostable (Node.js / Docker) con handshake mutuo HMAC-SHA256',
+                'Pantalla Escribir con dictado, teclado del reloj, corrección en medio del texto y respuestas rápidas; las contraseñas nunca se envían como texto',
+                'Botón para desconectar el reloj en ambas apps, que corta el acceso al instante y cambia la clave'
             ]
         },
         'm10': {

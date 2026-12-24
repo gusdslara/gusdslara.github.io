@@ -475,14 +475,16 @@ export const en = {
         "cloudpad": {"description": "Xbox Cloud Gaming on Android and Linux, with Better xCloud built in and gyro aiming from the controller or the phone.", "features": ["Official Better xCloud built in: opens xbox.com/play ready to play, no extension", "On Android, the features of the Better xCloud app: vibration, mouse and keyboard, volume and brightness shortcuts, screenshots and home screen shortcuts", "Controller gyro over USB or Bluetooth (DualSense, DualShock 4, Switch Pro, Joy-Con) or the phone's own", "Aim with the right stick, or by touch in games with their own touch controls", "Resolution up to 1080p HQ, adjustable image quality and bitrate limit", "Automatic updates from apps.gustavolara.pro on Android"]},
         'wearphone': {
             name: 'WearPhone',
-            description: 'AnyDesk/RustDesk-style remote control of an Android smartphone (e.g., Galaxy S23) straight from a Wear OS smartwatch (Galaxy Watch) — permission-free lightweight mirroring (via AccessibilityService) or smooth mode (MediaProjection), remote PIN unlocking, up to 9× crown/bezel zoom with minimap, 1-tap app launcher, and 3 automatic connection modes: Bluetooth, Wi-Fi LAN (AES-256-GCM) and off-network remote access via an open-source, self-hostable zero-knowledge E2EE WebSocket Relay.',
+            description: 'AnyDesk/RustDesk-style remote control of an Android smartphone (e.g., Galaxy S23) straight from a Wear OS smartwatch (Galaxy Watch) — permission-free lightweight mirroring (via AccessibilityService) or smooth mode (MediaProjection), remote PIN unlocking, full-screen or edge-to-edge circular view, up to 9× zoom by pinch, crown/bezel or buttons, dictation and keyboard to write on the phone, 1-tap app launcher, and 3 automatic connection modes: Bluetooth, Wi-Fi LAN (AES-256-GCM) and off-network remote access via an open-source, self-hostable zero-knowledge E2EE WebSocket Relay.',
             features: [
                 'Permission-free lightweight mirroring via AccessibilityService (works on the lock screen) or smooth mode via MediaProjection',
                 'Remote PIN keypad unlocking and quick actions (Back, Home, Recents, Notifications, Volume and Power)',
-                'Up to 9× zoom via rotating crown/bezel with minimap and quick Tap ↔ Pan toggle',
+                'Whole screen or circular view filling the watch, with up to 9× zoom by pinch, crown/bezel or buttons and a minimap',
                 '1-tap app launcher to list and launch smartphone apps straight from your wrist',
                 '3 automatic connection modes: Bluetooth (Wear Data Layer), Wi-Fi LAN (AES-256-GCM) and off-network remote access',
-                'Zero-knowledge, open-source, self-hostable E2EE WebSocket Relay (Node.js / Docker) with mutual HMAC-SHA256 handshake'
+                'Zero-knowledge, open-source, self-hostable E2EE WebSocket Relay (Node.js / Docker) with mutual HMAC-SHA256 handshake',
+                'Write screen with dictation, watch keyboard, mid-text editing and quick replies; passwords are never sent as text',
+                'Disconnect-watch button in both apps that cuts access instantly and rotates the key'
             ]
         },
         'm10': {
