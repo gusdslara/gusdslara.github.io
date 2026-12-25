@@ -482,7 +482,8 @@ export const en = {
                 "States with the same color and icon on every screen: working, has a question, asks permission, blocked, interrupted, done",
                 "Questions and permissions answered straight from the notification, on the phone and the watch",
                 "Terminal, files and git on the PC without SSH and without opening ports at home",
-                "Wear OS app with board, conversations, zoomable screenshots, voice commands, tile and complication"
+                "Wear OS app with board, conversations, zoomable screenshots, voice commands, tile and complication",
+                "Speak instead of typing messages, answers, cards and commands, transcribed on your own PC with no API key and no audio sent elsewhere"
             ]
         },
         'wearphone': {

@@ -932,7 +932,8 @@ export const moreProjects: ProjectData[] = [
             "Estados com a mesma cor e o mesmo ícone em todas as telas: trabalhando, tem pergunta, pede permissão, impedida, interrompida, concluída",
             "Perguntas e permissões respondidas direto da notificação, no celular e no relógio",
             "Terminal, arquivos e git do PC sem SSH e sem abrir portas em casa",
-            "App de Wear OS com quadro, conversas, prints com ampliação, comando por voz, bloco e complicação"
+            "App de Wear OS com quadro, conversas, prints com ampliação, comando por voz, bloco e complicação",
+            "Voz no lugar do teclado em mensagens, respostas, cards e comandos, transcrita no próprio PC, sem chave e sem enviar o áudio para fora"
         ],
         githubUrl: 'https://github.com/gusdslara/project-otg',
         link: 'https://apps.gustavolara.pro/'

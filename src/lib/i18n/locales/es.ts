@@ -482,7 +482,8 @@ export const es = {
                 "Estados con el mismo color e icono en todas las pantallas: trabajando, tiene una pregunta, pide permiso, bloqueada, interrumpida, terminada",
                 "Preguntas y permisos respondidos desde la notificación, en el teléfono y en el reloj",
                 "Terminal, archivos y git del PC sin SSH y sin abrir puertos en casa",
-                "App de Wear OS con tablero, conversaciones, capturas con zoom, comandos de voz, tarjeta y complicación"
+                "App de Wear OS con tablero, conversaciones, capturas con zoom, comandos de voz, tarjeta y complicación",
+                "Voz en lugar del teclado en mensajes, respuestas, tarjetas y comandos, transcrita en tu propio PC, sin clave y sin enviar el audio fuera"
             ]
         },
         'wearphone': {
