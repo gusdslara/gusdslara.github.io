@@ -473,6 +473,18 @@ export const pt = {
         },
         "homestream": {"description": "Servidor pessoal de vídeos, músicas e fotos para assistir em casa, junto com outras pessoas ou sem conexão.", "features": ["Biblioteca de vídeos, músicas e fotos com coleções, perfis e permissões, acessível por um endereço em vez de IP", "Assistir junto: salas sincronizadas para várias pessoas verem o mesmo vídeo", "Salvar no aparelho com controle de espaço, tocando a cópia local e sincronizando a posição depois", "Envio retomável, downloads por torrent com permissão por perfil, lixeira de 30 dias e backup guiado", "Servidor para Windows, Linux, Docker ou celular Android, com app para Android TV"]},
         "cloudpad": {"description": "Xbox Cloud Gaming no Android e no Linux, com Better xCloud embutido e mira por giroscópio do controle ou do celular.", "features": ["Better xCloud oficial embutido: abre o xbox.com/play pronto, sem extensão", "No Android, os recursos do app do Better xCloud: vibração, mouse e teclado, atalhos de volume e brilho, capturas e atalhos na tela inicial", "Giroscópio do controle por USB ou Bluetooth (DualSense, DualShock 4, Switch Pro, Joy-Con) ou do celular", "Mira no analógico direito ou por toque, em jogos com controles de toque próprios", "Resolução até 1080p HQ, qualidade de imagem e limite de bitrate ajustáveis", "Atualização automática pelo apps.gustavolara.pro no Android"]},
+        'project-otg': {
+            name: 'Project OTG',
+            description: "Programe e cuide dos seus projetos com Claude Code, Codex e Antigravity a partir do relógio, do celular ou do navegador. As IAs trabalham no PC e um quadro Kanban mostra o progresso de 0 a 100%, os testes, os prints e o que espera por você.",
+            features: [
+                "Kanban em que a IA programa, testa, abre o PR, passa por review de outra IA, faz merge e publica",
+                "Toda conversa vira um card, com nome dado por IA, atividades, comentários, testes e progresso",
+                "Estados com a mesma cor e o mesmo ícone em todas as telas: trabalhando, tem pergunta, pede permissão, impedida, interrompida, concluída",
+                "Perguntas e permissões respondidas direto da notificação, no celular e no relógio",
+                "Terminal, arquivos e git do PC sem SSH e sem abrir portas em casa",
+                "App de Wear OS com quadro, conversas, prints com ampliação, comando por voz, bloco e complicação"
+            ]
+        },
         'wearphone': {
             name: 'WearPhone',
             description: 'Controle remoto estilo AnyDesk/RustDesk do smartphone Android (ex.: Galaxy S23) direto pelo smartwatch Wear OS (Galaxy Watch) — espelhamento leve sem permissão (via AccessibilityService) ou fluido (MediaProjection), desbloqueio remoto por PIN, tela inteira ou tela cheia circular, zoom até 9× por pinça, coroa/bezel ou botões, ditado e teclado para escrever no celular, launcher de apps com 1 toque e 3 modos de conexão automática: Bluetooth, Wi-Fi LAN (AES-256-GCM) e acesso remoto fora da rede local via Relay WebSocket E2EE (zero-knowledge, open-source e self-hostable).',

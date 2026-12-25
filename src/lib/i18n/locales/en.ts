@@ -473,6 +473,18 @@ export const en = {
         },
         "homestream": {"description": "A personal video, music and photo server to watch at home, together with others or offline.", "features": ["Video, music and photo library with collections, profiles and permissions, reached by an address instead of an IP", "Watch together: synchronized rooms so several people see the same video", "Save to the device with storage control, playing the local copy and syncing the position later", "Resumable uploads, torrent downloads with per-profile permission, 30-day trash and guided backup", "Server for Windows, Linux, Docker or an Android phone, with an Android TV app"]},
         "cloudpad": {"description": "Xbox Cloud Gaming on Android and Linux, with Better xCloud built in and gyro aiming from the controller or the phone.", "features": ["Official Better xCloud built in: opens xbox.com/play ready to play, no extension", "On Android, the features of the Better xCloud app: vibration, mouse and keyboard, volume and brightness shortcuts, screenshots and home screen shortcuts", "Controller gyro over USB or Bluetooth (DualSense, DualShock 4, Switch Pro, Joy-Con) or the phone's own", "Aim with the right stick, or by touch in games with their own touch controls", "Resolution up to 1080p HQ, adjustable image quality and bitrate limit", "Automatic updates from apps.gustavolara.pro on Android"]},
+        'project-otg': {
+            name: 'Project OTG',
+            description: "Build and look after your projects with Claude Code, Codex and Antigravity from your watch, phone or browser. The AIs work on your PC while a Kanban board shows progress from 0 to 100%, tests, screenshots and what is waiting for you.",
+            features: [
+                "Kanban where the AI codes, tests, opens the PR, gets reviewed by another AI, merges and publishes",
+                "Every conversation becomes a card, with an AI-written title, activity, comments, tests and progress",
+                "States with the same color and icon on every screen: working, has a question, asks permission, blocked, interrupted, done",
+                "Questions and permissions answered straight from the notification, on the phone and the watch",
+                "Terminal, files and git on the PC without SSH and without opening ports at home",
+                "Wear OS app with board, conversations, zoomable screenshots, voice commands, tile and complication"
+            ]
+        },
         'wearphone': {
             name: 'WearPhone',
             description: 'AnyDesk/RustDesk-style remote control of an Android smartphone (e.g., Galaxy S23) straight from a Wear OS smartwatch (Galaxy Watch) — permission-free lightweight mirroring (via AccessibilityService) or smooth mode (MediaProjection), remote PIN unlocking, full-screen or edge-to-edge circular view, up to 9× zoom by pinch, crown/bezel or buttons, dictation and keyboard to write on the phone, 1-tap app launcher, and 3 automatic connection modes: Bluetooth, Wi-Fi LAN (AES-256-GCM) and off-network remote access via an open-source, self-hostable zero-knowledge E2EE WebSocket Relay.',

@@ -911,6 +911,33 @@ export const moreProjects: ProjectData[] = [
         link: 'https://apps.gustavolara.pro/'
     },
     {
+        id: 'project-otg',
+        name: 'Project OTG',
+        openSource: true,
+        category: 'software',
+        categories: ['software'],
+        isWearOS: true,
+        image: '/assets/img/apps/wearos/icons/project-otg.svg',
+        color: '#E3F7EE',
+        role: 'Criador & Desenvolvedor Full Stack / Wear OS',
+        year: '2026',
+        myRole:
+            "<p>Criei uma plataforma para acompanhar e comandar agentes de programação de qualquer lugar: um serviço em <strong>Node.js e TypeScript</strong> no PC, um intermediador em <strong>Docker com PostgreSQL</strong> na VPS, console em <strong>React 19</strong> e aplicativos nativos de <strong>Android e Wear OS</strong> em <strong>Kotlin e Jetpack Compose</strong>.</p><p><strong>Orquestração:</strong> o motor do Kanban isola cada card em um worktree do git, roda os testes, abre o PR, entrega a review a outra sessão de IA e só então faz merge e publica. O progresso sai de fatos, como etapa, critérios, tarefas e testes, e não de estimativa.</p><p><strong>Tempo real e segurança:</strong> eventos por SSE com retomada, avisos cifrados no navegador, uma credencial revogável por aparelho e senha pedida de novo para abrir o terminal ou mudar comandos.</p>",
+        description:
+            "Programe e cuide dos seus projetos com Claude Code, Codex e Antigravity a partir do relógio, do celular ou do navegador. As IAs trabalham no PC e um quadro Kanban mostra o progresso de 0 a 100%, os testes, os prints e o que espera por você.",
+        technologies: ['TypeScript', 'React', 'Node.js', 'PostgreSQL', 'Kotlin', 'Jetpack Compose', 'Wear OS', 'Docker'],
+        features: [
+            "Kanban em que a IA programa, testa, abre o PR, passa por review de outra IA, faz merge e publica",
+            "Toda conversa vira um card, com nome dado por IA, atividades, comentários, testes e progresso",
+            "Estados com a mesma cor e o mesmo ícone em todas as telas: trabalhando, tem pergunta, pede permissão, impedida, interrompida, concluída",
+            "Perguntas e permissões respondidas direto da notificação, no celular e no relógio",
+            "Terminal, arquivos e git do PC sem SSH e sem abrir portas em casa",
+            "App de Wear OS com quadro, conversas, prints com ampliação, comando por voz, bloco e complicação"
+        ],
+        githubUrl: 'https://github.com/gusdslara/project-otg',
+        link: 'https://apps.gustavolara.pro/'
+    },
+    {
         id: 'm10',
         name: 'Tropicalia Server',
         category: 'hardware',
