@@ -31,6 +31,7 @@ Languages: Portuguese (native), English, Spanish. Education: Technology degree i
 - [Deadly BiteZ (Bitez)](https://bitez.gustavolara.pro/)
 - [Tropicalia Launcher](https://tropicaliacraft.gustavolara.pro/downloads)
 - [AI Wear](https://github.com/gusdslara/wearos-ai-tool): Gemini, ChatGPT and Perplexity on Wear OS, with real-time voice calls, images, video and deep research
+- [Wear Remote Desktop](https://apps.gustavolara.pro/#wear-remote-desktop): view and control a computer from a Wear OS watch, through RustDesk or a Rust host for Windows and Linux
 - [Manilha](https://truco.gustavolara.pro/): real-time online truco (Go, WebSocket, Svelte 5), with free practice against bots; prototype with test payments
 - [NetLog](https://netlog.gustavolara.pro/): shows which apps on an Android phone access the internet, with a password-protected dashboard
 - [KidTube](https://github.com/gusdslara/kidtube): kid-safe video app for Android TV, Fire TV and phones where parents pick every video

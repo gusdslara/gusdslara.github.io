@@ -510,6 +510,19 @@ export const pt = {
                 "Painel instalável como aplicativo"
             ]
         },
+        'wear-remote-desktop': {
+            name: 'Wear Remote Desktop',
+            description: "Mostra e controla o computador pelo relógio Wear OS, com toque, zoom, teclado e voz. Conecta pelo RustDesk, com servidor público ou próprio, ou por um programa de PC feito em Rust, na rede local.",
+            features: [
+                "Conexão com o RustDesk que já está no PC, em casa ou na rua, por ID e senha",
+                "Programa de PC em Rust para Windows e Linux (X11), pareado por um código de 6 dígitos",
+                "Tela inteira ou preenchendo o círculo, com zoom até 9× por pinça, coroa/bezel ou botões",
+                "Toque, botão direito, rolagem, arrasto, atalhos de teclado e troca de monitor",
+                "Escrita pelo teclado do relógio ou por ditado",
+                "Reconexão automática quando a rede cai",
+                "Senhas cifradas no Android Keystore e sessão cifrada de ponta a ponta"
+            ]
+        },
         'wearphone': {
             name: 'WearPhone',
             description: 'Controle remoto estilo AnyDesk/RustDesk do smartphone Android (ex.: Galaxy S23) direto pelo smartwatch Wear OS (Galaxy Watch) — espelhamento leve sem permissão (via AccessibilityService) ou fluido (MediaProjection), desbloqueio remoto por PIN, tela inteira ou tela cheia circular, zoom até 9× por pinça, coroa/bezel ou botões, ditado e teclado para escrever no celular, launcher de apps com 1 toque e 3 modos de conexão automática: Bluetooth, Wi-Fi LAN (AES-256-GCM) e acesso remoto fora da rede local via Relay WebSocket E2EE (zero-knowledge, open-source e self-hostable).',

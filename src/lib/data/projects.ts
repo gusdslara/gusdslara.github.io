@@ -911,6 +911,42 @@ export const moreProjects: ProjectData[] = [
         link: 'https://apps.gustavolara.pro/'
     },
     {
+        id: 'wear-remote-desktop',
+        name: 'Wear Remote Desktop',
+        category: 'software',
+        categories: ['software'],
+        isWearOS: true,
+        image: '/assets/img/apps/wearos/icons/wear-remote-desktop.svg',
+        apkUrl: 'https://apps.gustavolara.pro/v1/wear-remote-desktop/latest-wearos.apk',
+        apkSize: '3.2 MB',
+        apkVersion: '1.0.0',
+        wearosImages: [
+            '/assets/img/apps/wearos/wrd-01.webp',
+            '/assets/img/apps/wearos/wrd-02.webp',
+            '/assets/img/apps/wearos/wrd-03.webp',
+            '/assets/img/apps/wearos/wrd-04.webp',
+            '/assets/img/apps/wearos/wrd-05.webp'
+        ],
+        color: '#E4EFFC',
+        role: 'Criador Solo & Desenvolvedor Wear OS / Rust',
+        year: '2026',
+        myRole:
+            "<p>Desenvolvi sozinho o aplicativo nativo de <strong>Wear OS</strong> em <strong>Kotlin e Jetpack Compose</strong> e o programa de PC em <strong>Rust</strong>, para Windows e Linux.</p><p><strong>Cliente RustDesk:</strong> escrevi do zero, em Kotlin, o protocolo de conexão: busca pelo ID, caminho direto ou por relay, conferência da identidade do PC e vídeo decodificado pelo próprio relógio.</p><p><strong>Host próprio:</strong> pareamento <strong>X25519</strong> com comparação de código, sessão com prova mútua e <strong>AES-256-GCM</strong>, e envio só da região que está à vista, no tamanho da tela do relógio.</p>",
+        description:
+            "Mostra e controla o computador pelo relógio Wear OS, com toque, zoom, teclado e voz. Conecta pelo RustDesk, com servidor público ou próprio, ou por um programa de PC feito em Rust, na rede local.",
+        technologies: ['Kotlin', 'Jetpack Compose', 'Wear OS', 'Rust', 'Windows', 'Linux'],
+        features: [
+            "Conexão com o RustDesk que já está no PC, em casa ou na rua, por ID e senha",
+            "Programa de PC em Rust para Windows e Linux (X11), pareado por um código de 6 dígitos",
+            "Tela inteira ou preenchendo o círculo, com zoom até 9× por pinça, coroa/bezel ou botões",
+            "Toque, botão direito, rolagem, arrasto, atalhos de teclado e troca de monitor",
+            "Escrita pelo teclado do relógio ou por ditado",
+            "Reconexão automática quando a rede cai",
+            "Senhas cifradas no Android Keystore e sessão cifrada de ponta a ponta"
+        ],
+        link: 'https://apps.gustavolara.pro/#wear-remote-desktop'
+    },
+    {
         id: 'project-otg',
         name: 'Project OTG',
         openSource: true,
