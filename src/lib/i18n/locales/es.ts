@@ -486,6 +486,30 @@ export const es = {
                 "Voz en lugar del teclado en mensajes, respuestas, tarjetas y comandos, transcrita en tu propio PC, sin clave y sin enviar el audio fuera"
             ]
         },
+        'manilha': {
+            name: 'Manilha: Truco en línea',
+            description: "Truco en línea en tiempo real, con reglas Paulista y Mineiro, práctica gratis contra bots y estética de bar impreso. Prototipo con Pix de prueba.",
+            features: [
+                "Mesas por parejas en tiempo real, con señas al compañero y reacciones",
+                "Práctica gratis contra bots de tres estilos",
+                "Arena de 8 jugadores por eliminación",
+                "Barajado verificable con commit-reveal en SHA-256",
+                "Tour guiado para quien nunca ha jugado",
+                "Se instala como aplicación en el teléfono y el ordenador"
+            ]
+        },
+        'netlog': {
+            name: 'NetLog',
+            description: "Muestra qué apps de tu teléfono Android acceden a internet, a dónde y cuándo. La app registra y el panel, protegido por contraseña, organiza.",
+            features: [
+                "Registro en el propio dispositivo mediante una VPN local, sin root",
+                "Panel con búsqueda y filtros por app, tipo, red y período",
+                "Captura activada, desactivada y ajustada a distancia",
+                "Envío en lotes, sin perder ni duplicar eventos",
+                "Acceso al panel solo con usuario y contraseña",
+                "Panel instalable como aplicación"
+            ]
+        },
         'wearphone': {
             name: 'WearPhone',
             description: 'Control remoto estilo AnyDesk/RustDesk del smartphone Android (ej.: Galaxy S23) directo desde el smartwatch Wear OS (Galaxy Watch) — espejado ligero sin permisos (vía AccessibilityService) o fluido (MediaProjection), desbloqueo remoto por PIN, pantalla completa o vista circular que llena el reloj, zoom de hasta 9× con pellizco, corona/bisel o botones, dictado y teclado para escribir en el teléfono, lanzador de apps en 1 toque y 3 modos de conexión automática: Bluetooth, Wi-Fi LAN (AES-256-GCM) y acceso remoto fuera de la red local vía Relay WebSocket E2EE (zero-knowledge, open-source y self-hostable).',

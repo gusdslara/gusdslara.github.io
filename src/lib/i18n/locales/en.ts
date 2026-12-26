@@ -486,6 +486,30 @@ export const en = {
                 "Speak instead of typing messages, answers, cards and commands, transcribed on your own PC with no API key and no audio sent elsewhere"
             ]
         },
+        'manilha': {
+            name: 'Manilha: Online Truco',
+            description: "Real-time online truco with Paulista and Mineiro rules, free practice against bots and a printed-bar look. Prototype with test Pix payments.",
+            features: [
+                "Real-time team tables, with signals to your partner and reactions",
+                "Free practice against bots with three playing styles",
+                "8-player knockout Arena",
+                "Verifiable shuffling with SHA-256 commit-reveal",
+                "Guided tour for first-time players",
+                "Installs as an app on phones and computers"
+            ]
+        },
+        'netlog': {
+            name: 'NetLog',
+            description: "Shows which apps on your Android phone access the internet, where they connect and when. The app records it and a password-protected dashboard organizes it.",
+            features: [
+                "Recorded on the device itself through a local VPN, no root",
+                "Dashboard with search and filters by app, type, network and period",
+                "Capture switched on, off and adjusted remotely",
+                "Batch delivery with no lost or duplicated events",
+                "Dashboard only opens with a username and password",
+                "Dashboard installs as an app"
+            ]
+        },
         'wearphone': {
             name: 'WearPhone',
             description: 'AnyDesk/RustDesk-style remote control of an Android smartphone (e.g., Galaxy S23) straight from a Wear OS smartwatch (Galaxy Watch) — permission-free lightweight mirroring (via AccessibilityService) or smooth mode (MediaProjection), remote PIN unlocking, full-screen or edge-to-edge circular view, up to 9× zoom by pinch, crown/bezel or buttons, dictation and keyboard to write on the phone, 1-tap app launcher, and 3 automatic connection modes: Bluetooth, Wi-Fi LAN (AES-256-GCM) and off-network remote access via an open-source, self-hostable zero-knowledge E2EE WebSocket Relay.',

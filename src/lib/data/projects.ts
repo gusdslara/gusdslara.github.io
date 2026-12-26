@@ -939,6 +939,63 @@ export const moreProjects: ProjectData[] = [
         link: 'https://apps.gustavolara.pro/'
     },
     {
+        id: 'manilha',
+        name: 'Manilha: Truco Online',
+        category: 'games',
+        categories: ['games'],
+        image: '/assets/img/apps/manilha-mesa.webp',
+        additionalImages: [
+            '/assets/img/apps/manilha-mesa-celular.webp',
+            '/assets/img/apps/manilha-salao-celular.webp',
+            '/assets/img/apps/manilha-salao.webp'
+        ],
+        color: '#F3E7CF',
+        role: 'Criador & Desenvolvedor Full Stack',
+        year: '2026',
+        myRole:
+            "<p>Desenvolvi o truco online de ponta a ponta: motor de regras puro e determinístico em <strong>Go</strong> (Paulista e Mineiro), mesas em tempo real por <strong>WebSocket</strong> com o servidor como autoridade e interface em <strong>Svelte 5</strong> com identidade própria, o \"Boteco Impresso\".</p><p><strong>Jogo justo:</strong> o embaralhamento usa sorteio criptográfico com commit-reveal em SHA-256, e cada jogador só recebe do servidor o que pode ver. Os bots seguem a mesma regra.</p><p><strong>Carteira:</strong> livro-razão de partidas dobradas em SQLite, com lançamentos que sempre somam zero e não se repetem, desenvolvido com testes antes do código. O Pix ainda é de teste.</p>",
+        description:
+            "Truco online em tempo real, nas regras Paulista e Mineiro, com treino grátis contra bots e visual de boteco impresso. Protótipo com Pix de teste.",
+        technologies: ['Go', 'Svelte', 'TypeScript', 'TailwindCSS', 'SQLite'],
+        features: [
+            "Mesas de dupla em tempo real, com sinais para o parceiro e reações",
+            "Treino grátis contra bots de três estilos",
+            "Arena de 8 jogadores em mata-mata",
+            "Embaralhamento verificável com commit-reveal em SHA-256",
+            "Tour guiado para quem nunca jogou",
+            "Instala como aplicativo no celular e no computador"
+        ],
+        link: 'https://truco.gustavolara.pro/'
+    },
+    {
+        id: 'netlog',
+        name: 'NetLog',
+        category: 'software',
+        categories: ['software'],
+        image: '/assets/img/apps/netlog-login.webp',
+        additionalImages: [
+            '/assets/img/apps/netlog-login.webp',
+            '/assets/img/apps/netlog-login-celular.webp'
+        ],
+        color: '#E3F7EE',
+        role: 'Criador & Desenvolvedor Full Stack',
+        year: '2026',
+        myRole:
+            "<p>Criei o conjunto completo: um app <strong>Android</strong> que usa uma VPN local para registrar os acessos de rede do próprio aparelho, uma API em <strong>Go (Fiber)</strong> com <strong>PostgreSQL</strong> e um painel em <strong>SvelteKit</strong>.</p><p><strong>Entrega confiável:</strong> os eventos chegam em lotes, sem duplicar, e só são confirmados depois de gravados. A captura e os filtros podem ser ajustados à distância.</p><p><strong>Acesso restrito:</strong> o aparelho usa um token e o painel pede usuário e senha. Tudo roda em Docker na minha VPS, com backup diário.</p>",
+        description:
+            "Mostra quais apps do seu celular Android acessam a internet, para onde e quando. O app registra e o painel, protegido por senha, organiza.",
+        technologies: ['Kotlin', 'Android', 'Go', 'PostgreSQL', 'Svelte', 'Docker'],
+        features: [
+            "Registro feito no próprio aparelho por uma VPN local, sem root",
+            "Painel com busca e filtros por app, tipo, rede e período",
+            "Captura ligada, desligada e ajustada à distância",
+            "Envio em lotes, sem perder nem duplicar eventos",
+            "Acesso ao painel só com usuário e senha",
+            "Painel instalável como aplicativo"
+        ],
+        link: 'https://netlog.gustavolara.pro/'
+    },
+    {
         id: 'm10',
         name: 'Tropicalia Server',
         category: 'hardware',

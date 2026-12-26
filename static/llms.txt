@@ -31,6 +31,8 @@ Languages: Portuguese (native), English, Spanish. Education: Technology degree i
 - [Deadly BiteZ (Bitez)](https://bitez.gustavolara.pro/)
 - [Tropicalia Launcher](https://tropicaliacraft.gustavolara.pro/downloads)
 - [AI Wear](https://github.com/gusdslara/wearos-ai-tool): Gemini, ChatGPT and Perplexity on Wear OS, with real-time voice calls, images, video and deep research
+- [Manilha](https://truco.gustavolara.pro/): real-time online truco (Go, WebSocket, Svelte 5), with free practice against bots; prototype with test payments
+- [NetLog](https://netlog.gustavolara.pro/): shows which apps on an Android phone access the internet, with a password-protected dashboard
 - [KidTube](https://github.com/gusdslara/kidtube): kid-safe video app for Android TV, Fire TV and phones where parents pick every video
 - [apps.gustavolara.pro](https://apps.gustavolara.pro/): self-hosted update server; every app above updates itself from it (SHA-256, package and signing key checked before installing), no Play Store or Firebase
 - Wear OS game ports, all "bring your own ROM" (no file ships game data or code; the ROM goes to the watch over Wi-Fi with a QR code or from the phone companion, and is picked from a file on phone/desktop):

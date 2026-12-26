@@ -486,6 +486,30 @@ export const pt = {
                 "Voz no lugar do teclado em mensagens, respostas, cards e comandos, transcrita no próprio PC, sem chave e sem enviar o áudio para fora"
             ]
         },
+        'manilha': {
+            name: 'Manilha: Truco Online',
+            description: "Truco online em tempo real, nas regras Paulista e Mineiro, com treino grátis contra bots e visual de boteco impresso. Protótipo com Pix de teste.",
+            features: [
+                "Mesas de dupla em tempo real, com sinais para o parceiro e reações",
+                "Treino grátis contra bots de três estilos",
+                "Arena de 8 jogadores em mata-mata",
+                "Embaralhamento verificável com commit-reveal em SHA-256",
+                "Tour guiado para quem nunca jogou",
+                "Instala como aplicativo no celular e no computador"
+            ]
+        },
+        'netlog': {
+            name: 'NetLog',
+            description: "Mostra quais apps do seu celular Android acessam a internet, para onde e quando. O app registra e o painel, protegido por senha, organiza.",
+            features: [
+                "Registro feito no próprio aparelho por uma VPN local, sem root",
+                "Painel com busca e filtros por app, tipo, rede e período",
+                "Captura ligada, desligada e ajustada à distância",
+                "Envio em lotes, sem perder nem duplicar eventos",
+                "Acesso ao painel só com usuário e senha",
+                "Painel instalável como aplicativo"
+            ]
+        },
         'wearphone': {
             name: 'WearPhone',
             description: 'Controle remoto estilo AnyDesk/RustDesk do smartphone Android (ex.: Galaxy S23) direto pelo smartwatch Wear OS (Galaxy Watch) — espelhamento leve sem permissão (via AccessibilityService) ou fluido (MediaProjection), desbloqueio remoto por PIN, tela inteira ou tela cheia circular, zoom até 9× por pinça, coroa/bezel ou botões, ditado e teclado para escrever no celular, launcher de apps com 1 toque e 3 modos de conexão automática: Bluetooth, Wi-Fi LAN (AES-256-GCM) e acesso remoto fora da rede local via Relay WebSocket E2EE (zero-knowledge, open-source e self-hostable).',
