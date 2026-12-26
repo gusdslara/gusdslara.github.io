@@ -1008,10 +1008,10 @@ export const moreProjects: ProjectData[] = [
         name: 'NetLog',
         category: 'software',
         categories: ['software'],
-        image: '/assets/img/apps/netlog-login.webp',
+        image: '/assets/img/apps/netlog-entrada.webp',
         additionalImages: [
-            '/assets/img/apps/netlog-login.webp',
-            '/assets/img/apps/netlog-login-celular.webp'
+            '/assets/img/apps/netlog-entrada.webp',
+            '/assets/img/apps/netlog-entrada-celular.webp'
         ],
         color: '#E3F7EE',
         role: 'Criador & Desenvolvedor Full Stack',
