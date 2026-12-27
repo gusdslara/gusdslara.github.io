@@ -530,7 +530,7 @@ export const en = {
                 'Permission-free lightweight mirroring via AccessibilityService (works on the lock screen) or smooth mode via MediaProjection',
                 'Remote unlocking by PIN or password, with a notice when the phone refuses it, and quick actions (Back, Home, Recents, Notifications, Volume and Power)',
                 'Whole screen or circular view filling the watch, with up to 9× zoom by pinch, crown/bezel or buttons and a minimap',
-                '1-tap app launcher to list and launch smartphone apps straight from your wrist',
+                'Menus on the watch edges, with no buttons over the image, and a list to open the phone apps',
                 '3 automatic connection modes: Bluetooth (Wear Data Layer), Wi-Fi LAN (AES-256-GCM) and off-network remote access',
                 'Zero-knowledge, open-source, self-hostable E2EE WebSocket Relay (Node.js / Docker) with an access password and mutual HMAC-SHA256 handshake',
                 'Write screen with dictation, watch keyboard, mid-text editing and quick replies; passwords are never sent as text',

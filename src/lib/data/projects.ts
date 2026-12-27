@@ -901,7 +901,7 @@ export const moreProjects: ProjectData[] = [
             'Espelhamento leve sem permissão via AccessibilityService (funciona na tela de bloqueio) ou fluido via MediaProjection',
             'Desbloqueio remoto por PIN ou senha, com aviso quando o celular recusa, e atalhos rápidos (Voltar, Início, Recentes, Notificações, Volume e Energia)',
             'Tela inteira ou tela cheia preenchendo o círculo, com zoom até 9× por pinça, coroa/bezel ou botões e minimapa',
-            'Launcher de apps com 1 toque para listar e abrir aplicativos instalados no smartphone direto do pulso',
+            'Menus nas bordas do relógio, sem botões sobre a imagem, com lista para abrir os apps do celular',
             '3 modos de conexão automática: Bluetooth (Wear Data Layer), Wi-Fi LAN (AES-256-GCM) e acesso remoto fora da LAN',
             'Relay WebSocket E2EE zero-knowledge, open-source e self-hostable (Node.js / Docker), com senha de acesso e handshake mútuo HMAC-SHA256',
             'Tela Escrever com ditado, teclado do relógio, correção no meio do texto e respostas rápidas; senhas nunca vão como texto',

@@ -530,7 +530,7 @@ export const es = {
                 'Espejado ligero sin permisos vía AccessibilityService (funciona en pantalla de bloqueo) o modo fluido vía MediaProjection',
                 'Desbloqueo remoto por PIN o contraseña, con aviso cuando el teléfono lo rechaza, y atajos rápidos (Atrás, Inicio, Recientes, Notificaciones, Volumen y Encendido)',
                 'Pantalla entera o vista circular que llena el reloj, con zoom de hasta 9× con pellizco, corona/bisel o botones y minimapa',
-                'Lanzador de apps en 1 toque para listar y abrir aplicaciones del teléfono directo desde la muñeca',
+                'Menús en los bordes del reloj, sin botones sobre la imagen, con lista para abrir las apps del teléfono',
                 '3 modos de conexión automática: Bluetooth (Wear Data Layer), Wi-Fi LAN (AES-256-GCM) y acceso remoto fuera de la LAN',
                 'Relay WebSocket E2EE zero-knowledge, open-source y self-hostable (Node.js / Docker), con contraseña de acceso y handshake mutuo HMAC-SHA256',
                 'Pantalla Escribir con dictado, teclado del reloj, corrección en medio del texto y respuestas rápidas; las contraseñas nunca se envían como texto',
