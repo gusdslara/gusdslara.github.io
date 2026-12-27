@@ -883,7 +883,7 @@ export const moreProjects: ProjectData[] = [
     },
     {
         id: 'wearphone',
-        name: 'WearPhone',
+        name: 'Wear Remote Phone',
         openSource: true,
         category: 'software',
         categories: ['software'],
@@ -893,21 +893,21 @@ export const moreProjects: ProjectData[] = [
         role: 'Criador Solo & Desenvolvedor Wear OS / Android (Kotlin / Compose)',
         year: '2026',
         myRole:
-            '<p>Desenvolvi sozinho os aplicativos nativos de <strong>Wear OS</strong> e <strong>Android</strong> em <strong>Kotlin e Jetpack Compose</strong> com protocolo binário compartilhado em módulo <code>:core</code>, framing sobre TCP/WebSocket, handshake mútuo HMAC-SHA256 e criptografia <strong>AES-256-GCM</strong>.</p><p><strong>Espelhamento & Controle Remoto:</strong> Implementei modo leve sem permissão via <code>AccessibilityService</code> (funciona inclusive na tela de bloqueio) e modo fluido via <code>MediaProjection</code>, transmitindo apenas a região visível no tamanho da tela do relógio, com toques/arrastos, zoom até 9× pela coroa/bezel com minimapa, launcher de apps com 1 toque e desbloqueio remoto por teclado de PIN.</p><p><strong>3 Modos & Relay E2EE:</strong> Criei a seleção automática entre <strong>Bluetooth</strong> (Wear Data Layer), <strong>Wi-Fi LAN</strong> (TCP com AES-256-GCM) e acesso remoto fora da rede local via <strong>Relay WebSocket zero-knowledge</strong> open-source e self-hostable em <strong>Node.js / Docker</strong> (<code>room</code> derivada por SHA-256 e tráfego cifrado ponta a ponta).</p>',
+            '<p>Desenvolvi sozinho os aplicativos nativos de <strong>Wear OS</strong> e <strong>Android</strong> em <strong>Kotlin e Jetpack Compose</strong> com protocolo binário compartilhado em módulo <code>:core</code>, framing sobre TCP/WebSocket, handshake mútuo HMAC-SHA256 e criptografia <strong>AES-256-GCM</strong>.</p><p><strong>Espelhamento & Controle Remoto:</strong> Implementei modo leve sem permissão via <code>AccessibilityService</code> (funciona inclusive na tela de bloqueio) e modo fluido via <code>MediaProjection</code>, transmitindo apenas a região visível no tamanho da tela do relógio, com toques/arrastos, zoom até 9× pela coroa/bezel com minimapa, launcher de apps com 1 toque e desbloqueio remoto por PIN ou senha.</p><p><strong>3 Modos & Relay E2EE:</strong> Criei a seleção automática entre <strong>Bluetooth</strong> (Wear Data Layer), <strong>Wi-Fi LAN</strong> (TCP com AES-256-GCM) e acesso remoto fora da rede local via <strong>Relay WebSocket zero-knowledge</strong> open-source e self-hostable em <strong>Node.js / Docker</strong> (<code>room</code> derivada por SHA-256 e tráfego cifrado ponta a ponta).</p>',
         description:
-            'Controle remoto estilo AnyDesk/RustDesk do smartphone Android (ex.: Galaxy S23) direto pelo smartwatch Wear OS (Galaxy Watch) — espelhamento leve sem permissão (via AccessibilityService) ou fluido (MediaProjection), desbloqueio remoto por PIN, tela inteira ou tela cheia circular, zoom até 9× por pinça, coroa/bezel ou botões, ditado e teclado para escrever no celular, launcher de apps com 1 toque e 3 modos de conexão automática: Bluetooth, Wi-Fi LAN (AES-256-GCM) e acesso remoto fora da rede local via Relay WebSocket E2EE (zero-knowledge, open-source e self-hostable).',
+            'Controle remoto estilo AnyDesk/RustDesk do smartphone Android (ex.: Galaxy S23) direto pelo smartwatch Wear OS (Galaxy Watch) — espelhamento leve sem permissão (via AccessibilityService) ou fluido (MediaProjection), desbloqueio remoto por PIN ou senha, tela inteira ou tela cheia circular, zoom até 9× por pinça, coroa/bezel ou botões, ditado e teclado para escrever no celular, launcher de apps com 1 toque e 3 modos de conexão automática: Bluetooth, Wi-Fi LAN (AES-256-GCM) e acesso remoto fora da rede local via Relay WebSocket E2EE (zero-knowledge, open-source e self-hostable).',
         technologies: ['Kotlin', 'Jetpack Compose', 'Android', 'Wear OS', 'Node.js', 'Docker'],
         features: [
             'Espelhamento leve sem permissão via AccessibilityService (funciona na tela de bloqueio) ou fluido via MediaProjection',
-            'Desbloqueio remoto por teclado de PIN e atalhos rápidos (Voltar, Início, Recentes, Notificações, Volume e Energia)',
+            'Desbloqueio remoto por PIN ou senha, com aviso quando o celular recusa, e atalhos rápidos (Voltar, Início, Recentes, Notificações, Volume e Energia)',
             'Tela inteira ou tela cheia preenchendo o círculo, com zoom até 9× por pinça, coroa/bezel ou botões e minimapa',
             'Launcher de apps com 1 toque para listar e abrir aplicativos instalados no smartphone direto do pulso',
             '3 modos de conexão automática: Bluetooth (Wear Data Layer), Wi-Fi LAN (AES-256-GCM) e acesso remoto fora da LAN',
-            'Relay WebSocket E2EE zero-knowledge, open-source e self-hostable (Node.js / Docker) com handshake mútuo HMAC-SHA256',
+            'Relay WebSocket E2EE zero-knowledge, open-source e self-hostable (Node.js / Docker), com senha de acesso e handshake mútuo HMAC-SHA256',
             'Tela Escrever com ditado, teclado do relógio, correção no meio do texto e respostas rápidas; senhas nunca vão como texto',
             'Botão para desconectar o relógio nos dois apps, que corta o acesso na hora e troca a chave'
         ],
-        githubUrl: 'https://github.com/gusdslara/pulso-remote',
+        githubUrl: 'https://github.com/gusdslara/wear-remote-phone',
         link: 'https://apps.gustavolara.pro/'
     },
     {
@@ -919,7 +919,7 @@ export const moreProjects: ProjectData[] = [
         image: '/assets/img/apps/wearos/icons/wear-remote-desktop.svg',
         apkUrl: 'https://apps.gustavolara.pro/v1/wear-remote-desktop/latest-wearos.apk',
         apkSize: '3.2 MB',
-        apkVersion: '1.0.0',
+        apkVersion: '1.1.0',
         wearosImages: [
             '/assets/img/apps/wearos/wrd-01.webp',
             '/assets/img/apps/wearos/wrd-02.webp',
@@ -933,7 +933,7 @@ export const moreProjects: ProjectData[] = [
         myRole:
             "<p>Desenvolvi sozinho o aplicativo nativo de <strong>Wear OS</strong> em <strong>Kotlin e Jetpack Compose</strong> e o programa de PC em <strong>Rust</strong>, para Windows e Linux.</p><p><strong>Cliente RustDesk:</strong> escrevi do zero, em Kotlin, o protocolo de conexão: busca pelo ID, caminho direto ou por relay, conferência da identidade do PC e vídeo decodificado pelo próprio relógio.</p><p><strong>Host próprio:</strong> pareamento <strong>X25519</strong> com comparação de código, sessão com prova mútua e <strong>AES-256-GCM</strong>, e envio só da região que está à vista, no tamanho da tela do relógio.</p>",
         description:
-            "Mostra e controla o computador pelo relógio Wear OS, com toque, zoom, teclado e voz. Conecta pelo RustDesk, com servidor público ou próprio, ou por um programa de PC feito em Rust, na rede local.",
+            "Mostra e controla o computador pelo relógio Wear OS, com toque, zoom, teclado e voz. Conecta pelo RustDesk, com servidor público ou próprio, ou por um programa de PC feito em Rust, na rede local ou, de longe, por um servidor próprio com senha.",
         technologies: ['Kotlin', 'Jetpack Compose', 'Wear OS', 'Rust', 'Windows', 'Linux'],
         features: [
             "Conexão com o RustDesk que já está no PC, em casa ou na rua, por ID e senha",

@@ -512,7 +512,7 @@ export const pt = {
         },
         'wear-remote-desktop': {
             name: 'Wear Remote Desktop',
-            description: "Mostra e controla o computador pelo relógio Wear OS, com toque, zoom, teclado e voz. Conecta pelo RustDesk, com servidor público ou próprio, ou por um programa de PC feito em Rust, na rede local.",
+            description: "Mostra e controla o computador pelo relógio Wear OS, com toque, zoom, teclado e voz. Conecta pelo RustDesk, com servidor público ou próprio, ou por um programa de PC feito em Rust, na rede local ou, de longe, por um servidor próprio com senha.",
             features: [
                 "Conexão com o RustDesk que já está no PC, em casa ou na rua, por ID e senha",
                 "Programa de PC em Rust para Windows e Linux (X11), pareado por um código de 6 dígitos",
@@ -524,15 +524,15 @@ export const pt = {
             ]
         },
         'wearphone': {
-            name: 'WearPhone',
-            description: 'Controle remoto estilo AnyDesk/RustDesk do smartphone Android (ex.: Galaxy S23) direto pelo smartwatch Wear OS (Galaxy Watch) — espelhamento leve sem permissão (via AccessibilityService) ou fluido (MediaProjection), desbloqueio remoto por PIN, tela inteira ou tela cheia circular, zoom até 9× por pinça, coroa/bezel ou botões, ditado e teclado para escrever no celular, launcher de apps com 1 toque e 3 modos de conexão automática: Bluetooth, Wi-Fi LAN (AES-256-GCM) e acesso remoto fora da rede local via Relay WebSocket E2EE (zero-knowledge, open-source e self-hostable).',
+            name: 'Wear Remote Phone',
+            description: 'Controle remoto estilo AnyDesk/RustDesk do smartphone Android (ex.: Galaxy S23) direto pelo smartwatch Wear OS (Galaxy Watch) — espelhamento leve sem permissão (via AccessibilityService) ou fluido (MediaProjection), desbloqueio remoto por PIN ou senha, tela inteira ou tela cheia circular, zoom até 9× por pinça, coroa/bezel ou botões, ditado e teclado para escrever no celular, launcher de apps com 1 toque e 3 modos de conexão automática: Bluetooth, Wi-Fi LAN (AES-256-GCM) e acesso remoto fora da rede local via Relay WebSocket E2EE (zero-knowledge, open-source e self-hostable).',
             features: [
                 'Espelhamento leve sem permissão via AccessibilityService (funciona na tela de bloqueio) ou fluido via MediaProjection',
-                'Desbloqueio remoto por teclado de PIN e atalhos rápidos (Voltar, Início, Recentes, Notificações, Volume e Energia)',
+                'Desbloqueio remoto por PIN ou senha, com aviso quando o celular recusa, e atalhos rápidos (Voltar, Início, Recentes, Notificações, Volume e Energia)',
                 'Tela inteira ou tela cheia preenchendo o círculo, com zoom até 9× por pinça, coroa/bezel ou botões e minimapa',
                 'Launcher de apps com 1 toque para listar e abrir aplicativos instalados no smartphone direto do pulso',
                 '3 modos de conexão automática: Bluetooth (Wear Data Layer), Wi-Fi LAN (AES-256-GCM) e acesso remoto fora da LAN',
-                'Relay WebSocket E2EE zero-knowledge, open-source e self-hostable (Node.js / Docker) com handshake mútuo HMAC-SHA256',
+                'Relay WebSocket E2EE zero-knowledge, open-source e self-hostable (Node.js / Docker), com senha de acesso e handshake mútuo HMAC-SHA256',
                 'Tela Escrever com ditado, teclado do relógio, correção no meio do texto e respostas rápidas; senhas nunca vão como texto',
                 'Botão para desconectar o relógio nos dois apps, que corta o acesso na hora e troca a chave'
             ]

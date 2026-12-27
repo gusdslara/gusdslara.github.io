@@ -512,7 +512,7 @@ export const en = {
         },
         'wear-remote-desktop': {
             name: 'Wear Remote Desktop',
-            description: "Shows and controls your computer from a Wear OS watch, with touch, zoom, keyboard and voice. It connects through RustDesk, on a public or self-hosted server, or through a PC program written in Rust on the local network.",
+            description: "Shows and controls your computer from a Wear OS watch, with touch, zoom, keyboard and voice. It connects through RustDesk, on a public or self-hosted server, or through a PC program written in Rust, on the local network or, from afar, through a self-hosted server with a password.",
             features: [
                 "Connects to the RustDesk already on your PC, at home or away, with ID and password",
                 "PC program in Rust for Windows and Linux (X11), paired with a 6-digit code",
@@ -524,15 +524,15 @@ export const en = {
             ]
         },
         'wearphone': {
-            name: 'WearPhone',
-            description: 'AnyDesk/RustDesk-style remote control of an Android smartphone (e.g., Galaxy S23) straight from a Wear OS smartwatch (Galaxy Watch) — permission-free lightweight mirroring (via AccessibilityService) or smooth mode (MediaProjection), remote PIN unlocking, full-screen or edge-to-edge circular view, up to 9× zoom by pinch, crown/bezel or buttons, dictation and keyboard to write on the phone, 1-tap app launcher, and 3 automatic connection modes: Bluetooth, Wi-Fi LAN (AES-256-GCM) and off-network remote access via an open-source, self-hostable zero-knowledge E2EE WebSocket Relay.',
+            name: 'Wear Remote Phone',
+            description: 'AnyDesk/RustDesk-style remote control of an Android smartphone (e.g., Galaxy S23) straight from a Wear OS smartwatch (Galaxy Watch) — permission-free lightweight mirroring (via AccessibilityService) or smooth mode (MediaProjection), remote unlocking by PIN or password, full-screen or edge-to-edge circular view, up to 9× zoom by pinch, crown/bezel or buttons, dictation and keyboard to write on the phone, 1-tap app launcher, and 3 automatic connection modes: Bluetooth, Wi-Fi LAN (AES-256-GCM) and off-network remote access via an open-source, self-hostable zero-knowledge E2EE WebSocket Relay.',
             features: [
                 'Permission-free lightweight mirroring via AccessibilityService (works on the lock screen) or smooth mode via MediaProjection',
-                'Remote PIN keypad unlocking and quick actions (Back, Home, Recents, Notifications, Volume and Power)',
+                'Remote unlocking by PIN or password, with a notice when the phone refuses it, and quick actions (Back, Home, Recents, Notifications, Volume and Power)',
                 'Whole screen or circular view filling the watch, with up to 9× zoom by pinch, crown/bezel or buttons and a minimap',
                 '1-tap app launcher to list and launch smartphone apps straight from your wrist',
                 '3 automatic connection modes: Bluetooth (Wear Data Layer), Wi-Fi LAN (AES-256-GCM) and off-network remote access',
-                'Zero-knowledge, open-source, self-hostable E2EE WebSocket Relay (Node.js / Docker) with mutual HMAC-SHA256 handshake',
+                'Zero-knowledge, open-source, self-hostable E2EE WebSocket Relay (Node.js / Docker) with an access password and mutual HMAC-SHA256 handshake',
                 'Write screen with dictation, watch keyboard, mid-text editing and quick replies; passwords are never sent as text',
                 'Disconnect-watch button in both apps that cuts access instantly and rotates the key'
             ]
