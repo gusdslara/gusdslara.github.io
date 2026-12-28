@@ -973,7 +973,7 @@ export const moreProjects: ProjectData[] = [
             "Voz no lugar do teclado em mensagens, respostas, cards e comandos, transcrita no próprio PC, sem chave e sem enviar o áudio para fora"
         ],
         githubUrl: 'https://github.com/gusdslara/project-otg',
-        link: 'https://apps.gustavolara.pro/'
+        link: 'https://apps.gustavolara.pro/#project-otg'
     },
     {
         id: 'manilha',
