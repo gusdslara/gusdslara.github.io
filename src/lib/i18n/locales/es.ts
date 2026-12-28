@@ -483,6 +483,7 @@ export const es = {
                 "Preguntas y permisos respondidos desde la notificación, en el teléfono y en el reloj",
                 "Terminal, archivos y git del PC sin SSH y sin abrir puertos en casa",
                 "App de Wear OS con tablero, conversaciones, capturas con zoom, comandos de voz, tarjeta y complicación",
+                "Cuentas con roles, panel de cada máquina y la misma conversación continuada en la consola o en la terminal",
                 "Voz en lugar del teclado en mensajes, respuestas, tarjetas y comandos, transcrita en tu propio PC, sin clave y sin enviar el audio fuera"
             ]
         },

@@ -483,6 +483,7 @@ export const en = {
                 "Questions and permissions answered straight from the notification, on the phone and the watch",
                 "Terminal, files and git on the PC without SSH and without opening ports at home",
                 "Wear OS app with board, conversations, zoomable screenshots, voice commands, tile and complication",
+                "Accounts with roles, a panel for each machine, and the same conversation continued in the console or the terminal",
                 "Speak instead of typing messages, answers, cards and commands, transcribed on your own PC with no API key and no audio sent elsewhere"
             ]
         },

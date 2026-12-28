@@ -969,6 +969,7 @@ export const moreProjects: ProjectData[] = [
             "Perguntas e permissões respondidas direto da notificação, no celular e no relógio",
             "Terminal, arquivos e git do PC sem SSH e sem abrir portas em casa",
             "App de Wear OS com quadro, conversas, prints com ampliação, comando por voz, bloco e complicação",
+            "Contas com papéis, painel de cada máquina e a mesma conversa continuada no console ou no terminal",
             "Voz no lugar do teclado em mensagens, respostas, cards e comandos, transcrita no próprio PC, sem chave e sem enviar o áudio para fora"
         ],
         githubUrl: 'https://github.com/gusdslara/project-otg',
