@@ -348,8 +348,8 @@ export const es = {
         },
         '5_my': {
             name: 'Pokémon FireRed (Wear OS)',
-            caption: 'Port & Recompilación de Pokémon FireRed optimizado para smartwatch circular',
-            description: 'Port y recompilación de Pokémon FireRed para relojes Wear OS impulsado por el motor open-source <a href="https://github.com/bryanthaboi/gen1recomp" target="_blank" rel="noopener noreferrer" class="text-emerald-600 underline font-medium hover:text-emerald-500">gen1recomp</a> (LÖVE2D/Lua). Estandarizado con la misma interfaz y paleta de alto contraste que SMW, optimizado para diálogos redondos y control con corona digital.',
+            caption: 'Port de Pokémon FireRed optimizado para smartwatch circular',
+            description: 'Port de Pokémon FireRed para relojes Wear OS, con el juego reescrito en Lua (ni recompilación ni emulador), impulsado por el motor open-source <a href="https://github.com/bryanthaboi/gen1recomp" target="_blank" rel="noopener noreferrer" class="text-emerald-600 underline font-medium hover:text-emerald-500">gen1recomp</a> (LÖVE2D/Lua). Estandarizado con la misma interfaz y paleta de alto contraste que SMW, optimizado para diálogos redondos y control con corona digital.',
             features: [
                 'Interfaz estandarizada idéntica a SMW: Arriba (L, SELECT, R), Izquierda (B), Derecha (A) e Abajo (START)',
                 'Gesto direcional y botón B desacoplados sin conflictos de entrada',
@@ -363,7 +363,7 @@ export const es = {
         '7_my': {
             name: 'Metal Gear Solid (Wear OS)',
             caption: 'Metal Gear Solid 1 (PS1) recompilado en el propio reloj a partir de tu disco, con controles de sigilo y apuntado por giroscopio',
-            description: 'Port y recompilación nativa de Metal Gear Solid 1 para smartwatches Wear OS basado en el proyecto <a href="https://github.com/coccofresco/mgsone-recomp" target="_blank" rel="noopener noreferrer" class="text-emerald-600 underline font-medium hover:text-emerald-500">mgsone-recomp</a>. Cuenta con renderizado 4:3 circular auténtico, stick analógico virtual dinámico para sigilo, apuntado en primera persona mediante el giroscopio del reloj y sintonización de radio CODEC. Ningún código del juego viene en la app: en la primera apertura el reloj recompila el juego a partir del disco del jugador con TinyCC.',
+            description: 'Port y recompilación nativa de Metal Gear Solid 1 para smartwatches Wear OS basado en el proyecto <a href="https://github.com/coccofresco/mgsone-recomp" target="_blank" rel="noopener noreferrer" class="text-emerald-600 underline font-medium hover:text-emerald-500">mgsone-recomp</a>. Cuenta con renderizado 4:3 circular auténtico, stick analógico virtual dinámico para sigilo, apuntado en primera persona mediante el giroscopio del reloj y sintonización de radio CODEC. Ningún código del juego viene en la app: en la primera apertura el reloj recompila el juego a partir del disco del jugador con TinyCC. El programa principal y las primeras fases pasan a código nativo; las demás fases aún se interpretan, salvo que el APK se compile en el PC.',
             features: [
                 'Dynamic Stealth Stick: pasos sigilosos sin hacer ruido e inclinación total para correr',
                 'Apuntado en 1ª persona con giroscopio de muñeca al activar FPP (△)',

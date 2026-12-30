@@ -510,13 +510,13 @@ export const myApps: MyApp[] = [
         isWearOS: true,
         icon: '/assets/img/apps/wearos/icons/firered.webp',
         image: '/assets/img/apps/wearos/pkmn-round-battle-charmander.webp',
-        caption: 'Port & Recompilação de Pokémon FireRed otimizado para display circular',
+        caption: 'Port de Pokémon FireRed otimizado para display circular',
         role: 'Desenvolvedor & Engenheiro de Porting (Lua / C / Android)',
         year: '2025',
         myRole:
-            '<p>Recompilei e adaptei o motor open-source gen1recomp (LÖVE2D/Lua e C) para o ecossistema Android Wear OS.</p><p><strong>Interface Circular & Aro Digital:</strong> Reprogramei a renderização das caixas de diálogo e telas de batalha Pokémon para máxima legibilidade em displays circulares, implementando suporte nativo à navegação por aro rotativo (rotary input) e gestos rápidos.</p>',
+            '<p>Adaptei o motor open-source gen1recomp (LÖVE2D/Lua e C) para o ecossistema Android Wear OS.</p><p><strong>Interface Circular & Aro Digital:</strong> Reprogramei a renderização das caixas de diálogo e telas de batalha Pokémon para máxima legibilidade em displays circulares, implementando suporte nativo à navegação por aro rotativo (rotary input) e gestos rápidos.</p>',
         description:
-            'Port e recompilação estendida de Pokémon FireRed para relógios Wear OS baseada na engine open-source <a href="https://github.com/bryanthaboi/gen1recomp" target="_blank" rel="noopener noreferrer" class="text-emerald-600 underline font-medium hover:text-emerald-500">gen1recomp</a> (LÖVE2D/Lua). Padronizada rigorosamente com a mesma UI e paleta de alto contraste do SMW, otimizada para diálogos em telas circulares e navegação via aro digital.',
+            'Port de Pokémon FireRed para relógios Wear OS, com o jogo reescrito em Lua (não é recompilação nem emulador), baseado na engine open-source <a href="https://github.com/bryanthaboi/gen1recomp" target="_blank" rel="noopener noreferrer" class="text-emerald-600 underline font-medium hover:text-emerald-500">gen1recomp</a> (LÖVE2D/Lua). Mesma UI e paleta de alto contraste do SMW, com ajustes para diálogos em telas circulares e navegação via aro digital.',
         technologies: ['Lua', 'C', 'Android', 'Wear OS'],
         features: [
             'Padronização de UI idêntica ao SMW: Topo (L, SELECT, R), Esquerda (B), Direita (A) e Base (START)',
@@ -559,7 +559,7 @@ export const myApps: MyApp[] = [
         myRole:
             '<p>Portei e compilei nativamente o código de recompilação estática de <strong>Metal Gear Solid 1 (SLUS-005.94)</strong> em <strong>C / C++</strong> com Android NDK para smartwatches Wear OS (Samsung Galaxy Watch e Google Pixel Watch), integrando aceleração de hardware e otimizando o consumo energético.</p><p><strong>Dynamic Stealth Stick & Giroscópio:</strong> Implementei um analógico virtual flutuante com sensibilidade dinâmica (inclinação suave para caminhada furtiva silenciosa em grades metálicas e inclinação total para corrida de escape). Adicionei suporte a mira em 1ª pessoa via giroscópio do pulso (FPP com △).</p><p><strong>Interface Tátil Circular & CODEC:</strong> Projetei os botões clássicos de PlayStation (□ atirar/imobilizar, ○ socos/ações, ✕ agachar/rastejar, △ visão 1ª pessoa) ao longo do arco da tela circular, atalhos rápidos de inventário (L) e armas (R) na borda superior, e acesso instantâneo ao rádio CODEC no topo.</p>',
         description:
-            'Port e recompilação nativa de Metal Gear Solid 1 para smartwatches Wear OS. Roda com renderização 4:3 circular autêntica, overlay tátil de alta precisão com analógico furtivo dinâmico, mira em primeira pessoa com giroscópio do relógio e sintonia de rádio CODEC. Nenhum código do jogo vem no app: na primeira abertura o relógio recompila o jogo a partir do disco do jogador com TinyCC.',
+            'Port e recompilação nativa de Metal Gear Solid 1 para smartwatches Wear OS. Roda com renderização 4:3 circular autêntica, overlay tátil de alta precisão com analógico furtivo dinâmico, mira em primeira pessoa com giroscópio do relógio e sintonia de rádio CODEC. Nenhum código do jogo vem no app: na primeira abertura o relógio recompila o jogo a partir do disco do jogador com TinyCC. O programa principal e as primeiras fases viram código nativo; as demais fases ainda são interpretadas, a menos que o APK seja compilado no PC.',
         technologies: ['C', 'C++', 'TinyCC', 'Android', 'Wear OS'],
         features: [
             'Dynamic Stealth Stick com toque dinâmico: passos suaves sem barulho e corrida',
@@ -578,10 +578,10 @@ export const myApps: MyApp[] = [
         // SHA-256 relógio 6a33cd64…7cde, celular d08ac390…7348. Os APKs v0.1.x (traziam a tradução do jogo) não voltam.
         apkUrl: 'https://apps.gustavolara.pro/v1/mgsone-wearos-wear/latest-wearos.apk',
         apkSize: '15.6 MB',
-        apkVersion: '0.2.3',
+        apkVersion: '0.2.4',
         companionApkUrl: 'https://apps.gustavolara.pro/v1/mgsone-wearos-companion/latest-android.apk',
         companionApkSize: '1.5 MB',
-        companionApkVersion: '0.2.3',
+        companionApkVersion: '0.2.4',
         // Jogo completo no celular (com.mgsnative.phone), também bring your own ROM.
         extraDownloads: [
             { label: 'Android', labelKey: 'common.modal.downloadPhoneGame', url: 'https://apps.gustavolara.pro/v1/mgsone-wearos/latest-android.apk', size: '15.7 MB', kind: 'smartphone' }
@@ -661,10 +661,10 @@ export const myApps: MyApp[] = [
         background: '#FBF4E4',
         apkUrl: 'https://apps.gustavolara.pro/v1/fftarecomp-wearos-wear/latest-wearos.apk',
         apkSize: '11.1 MB',
-        apkVersion: '3.1-wear.7',
+        apkVersion: '3.1-wear.8',
         companionApkUrl: 'https://apps.gustavolara.pro/v1/fftarecomp-wearos-companion/latest-android.apk',
         companionApkSize: '1.6 MB',
-        companionApkVersion: '3.1-wear.6',
+        companionApkVersion: '3.1-wear.8',
         extraDownloads: [
             { label: 'Android', labelKey: 'common.modal.downloadPhoneGame', url: 'https://apps.gustavolara.pro/v1/fftarecomp-phone/latest-android.apk', size: '13.7 MB', kind: 'smartphone' }
         ],
@@ -704,10 +704,10 @@ export const myApps: MyApp[] = [
         background: '#EEF8E6',
         apkUrl: 'https://apps.gustavolara.pro/v1/supermonkeyballjr-recomp/latest-wearos.apk',
         apkSize: '7.4 MB',
-        apkVersion: '1.0.6',
+        apkVersion: '1.0.7',
         companionApkUrl: 'https://apps.gustavolara.pro/v1/supermonkeyballjr-recomp-companion/latest-android.apk',
         companionApkSize: '1.7 MB',
-        companionApkVersion: '1.0.6',
+        companionApkVersion: '1.0.7',
         extraDownloads: [
             { label: 'Android', labelKey: 'common.modal.downloadPhoneGame', url: 'https://apps.gustavolara.pro/v1/supermonkeyballjr-recomp/latest-android.apk', size: '7.4 MB', kind: 'smartphone' }
         ],

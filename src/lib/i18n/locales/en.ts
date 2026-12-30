@@ -348,8 +348,8 @@ export const en = {
         },
         '5_my': {
             name: 'Pokémon FireRed (Wear OS)',
-            caption: 'Port & Recompilation of Pokémon FireRed optimized for circular smartwatch screen',
-            description: 'Native port and recompilation of Pokémon FireRed for Wear OS smartwatches powered by the open-source <a href="https://github.com/bryanthaboi/gen1recomp" target="_blank" rel="noopener noreferrer" class="text-emerald-600 underline font-medium hover:text-emerald-500">gen1recomp</a> engine (LÖVE2D/Lua). Rigorously standardized to the exact same high-contrast UI and color scheme as SMW, optimized for round dialogs and rotating crown navigation.',
+            caption: 'Port of Pokémon FireRed optimized for circular smartwatch screen',
+            description: 'Port of Pokémon FireRed for Wear OS smartwatches, with the game rewritten in Lua (neither a recompilation nor an emulator), powered by the open-source <a href="https://github.com/bryanthaboi/gen1recomp" target="_blank" rel="noopener noreferrer" class="text-emerald-600 underline font-medium hover:text-emerald-500">gen1recomp</a> engine (LÖVE2D/Lua). Rigorously standardized to the exact same high-contrast UI and color scheme as SMW, optimized for round dialogs and rotating crown navigation.',
             features: [
                 'Standardized UI matching SMW: Top (L, SELECT, R), Left (B), Right (A), and Bottom (START)',
                 'Decoupled directional swipe and B button area eliminating input conflicts',
@@ -363,7 +363,7 @@ export const en = {
         '7_my': {
             name: 'Metal Gear Solid (Wear OS)',
             caption: 'Metal Gear Solid 1 (PS1) recompiled on the watch itself from your own disc, with stealth controls and wrist gyro aiming',
-            description: 'Native port and recompilation of Metal Gear Solid 1 for Wear OS smartwatches based on <a href="https://github.com/coccofresco/mgsone-recomp" target="_blank" rel="noopener noreferrer" class="text-emerald-600 underline font-medium hover:text-emerald-500">mgsone-recomp</a>. Features authentic 4:3 circular rendering, precision touch overlay with dynamic stealth analog stick, first-person wrist gyroscope aiming, and CODEC radio communications. No game code ships in the app: on first launch the watch recompiles the game from the player disc with TinyCC.',
+            description: 'Native port and recompilation of Metal Gear Solid 1 for Wear OS smartwatches based on <a href="https://github.com/coccofresco/mgsone-recomp" target="_blank" rel="noopener noreferrer" class="text-emerald-600 underline font-medium hover:text-emerald-500">mgsone-recomp</a>. Features authentic 4:3 circular rendering, precision touch overlay with dynamic stealth analog stick, first-person wrist gyroscope aiming, and CODEC radio communications. No game code ships in the app: on first launch the watch recompiles the game from the player disc with TinyCC. The main program and the first stages become native code; the other stages are still interpreted unless the APK is built on a computer.',
             features: [
                 'Dynamic Stealth Stick: soft tilt for silent walking on grates and full tilt for escape sprinting',
                 '1st Person Gyro Aiming: natural wrist tilt precision view when entering FPP (△)',
