@@ -789,9 +789,9 @@ export const moreProjects: ProjectData[] = [
         // v0.1.7 (portfolio/builds/memorycard). SHA-256 APK cad138d3…87de; Windows 0caf27d7…bccf; Linux 8a5d505e…fb04
         apkUrl: 'https://apps.gustavolara.pro/v1/memorycard/latest-android.apk',
         apkSize: '77.2 MB',
-        apkVersion: '0.1.10',
+        apkVersion: '0.1.11',
         extraDownloads: [
-            { label: 'Windows · Linux', url: 'https://github.com/gusdslara/memorycardcloud-launcher/releases/tag/v0.1.10', kind: 'monitor' }
+            { label: 'Windows · Linux', url: 'https://github.com/gusdslara/memorycardcloud-launcher/releases/tag/v0.1.11', kind: 'monitor' }
         ]
     },
     {
