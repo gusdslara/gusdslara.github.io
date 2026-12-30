@@ -382,7 +382,7 @@ export const es = {
             description: 'Port nativo de Metal Gear Solid: Portable Ops para móviles Android y relojes Wear OS, basado en el proyecto <a href="https://github.com/zexk/portable-ops-native" target="_blank" rel="noopener noreferrer" class="text-emerald-600 underline font-medium hover:text-emerald-500">portable-ops-native</a>. La app no incluye código ni datos del juego: en el primer inicio traduce a C el código de PSP de la ISO del jugador y lo compila en el propio dispositivo con TinyCC.',
             features: [
                 'Trae tu juego: ningún paquete contiene ISO, archivos del disco ni código recompilado, y el empaquetador rechaza cualquiera que los tenga',
-                'Un compilador en el bolsillo: el recompilador PortableKit genera C y TinyCC lo compila en el dispositivo; el APK ocupa unos 5 MB en lugar de 140 MB',
+                'Un compilador en el bolsillo: el recompilador PortableKit genera C y TinyCC lo compila en el dispositivo; el APK ocupa unos 9 MB en lugar de 140 MB',
                 'Primer inicio en unos 40 segundos en un Galaxy A23; cada nivel se prepara en uno o dos segundos, solo la primera vez',
                 'Traducción 20 veces más rápida en el móvil: de 9 minutos a 25 segundos',
                 'El mismo juego que la versión de PC: una prueba compara las traducciones en C y C++, y las pantallas de título y menú coinciden píxel a píxel',
@@ -393,7 +393,7 @@ export const es = {
         '8_my': {
             name: 'Final Fantasy Tactics Advance (Wear OS)',
             caption: 'Port nativo de Final Fantasy Tactics Advance (GBA) con diseño circular sin distorsión y cursor por la corona',
-            description: 'Port nativo de Final Fantasy Tactics Advance para smartwatches Wear OS, con el núcleo libmgba en un shell SDL3 propio. Diseño circular sin distorsión con botones en las zonas libres del cristal, gestos de toque y arrastre pensados para la cuadrícula táctica, cursor por la corona y transferencia de la ROM sin internet (Wi-Fi con QR o la app del celular vía Bluetooth).',
+            description: 'Final Fantasy Tactics Advance recompilado a código nativo en el reloj y en el celular, en 32 y 64 bits, sin emulador, a partir de FFTARecomp de Jorge Rios. Diseño circular sin distorsión con botones en las zonas libres del cristal, gestos de toque y arrastre pensados para la cuadrícula táctica, cursor por la corona y transferencia de la ROM sin internet (Wi-Fi con QR o la app del celular vía Bluetooth).',
             features: [
                 'Cuadro 3:2 completo en el cristal redondo, sin recortes ni distorsión, con 3 niveles de zoom',
                 'Botones en los casquetes libres (L/M/R, B/>>/A, SELECT/START) sin tapar la imagen',
@@ -406,7 +406,7 @@ export const es = {
         '9_my': {
             name: 'Super Monkey Ball Jr. (Wear OS)',
             caption: 'Port nativo de Super Monkey Ball Jr. (GBA) controlado inclinando la muñeca',
-            description: 'Port nativo de Super Monkey Ball Jr. para smartwatches Wear OS, con el núcleo libmgba en un shell SDL3 propio. Control por inclinación de la muñeca con giroscopio, lente redonda que llena todo el disco durante las fases y HUD redibujado de forma nativa para la pantalla circular.',
+            description: 'Super Monkey Ball Jr. recompilado a código nativo en el reloj y en el celular, en 32 y 64 bits, sin emulador, en un shell SDL3 propio. Control por inclinación de la muñeca con giroscopio, lente redonda que llena todo el disco durante las fases y HUD redibujado de forma nativa para la pantalla circular.',
             features: [
                 'Control por inclinación de la muñeca con calibración automática en cada fase',
                 'Stick de dedo sumado al giroscopio para correcciones finas',

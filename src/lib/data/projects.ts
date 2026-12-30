@@ -423,13 +423,12 @@ export const myApps: MyApp[] = [
         ],
         background: '#FFF2EB',
         githubUrl: 'https://github.com/gusdslara/ctr-wearos',
-        // v0.1.0-beta.7.4 (portfolio/builds/ctr), bring your own ROM. SHA-256 relógio 7b5c482e…5854, celular 0b15b179…2093
         apkUrl: 'https://apps.gustavolara.pro/v1/ctr-wearos-wear/latest-wearos.apk',
-        apkSize: '9.2 MB',
-        apkVersion: '0.1.0-beta.7.6',
+        apkSize: '13.3 MB',
+        apkVersion: '0.1.0-beta.8',
         companionApkUrl: 'https://apps.gustavolara.pro/v1/ctr-wearos-companion/latest-android.apk',
         companionApkSize: '1.5 MB',
-        companionApkVersion: '0.1.0-beta.7.6',
+        companionApkVersion: '0.1.0-beta.8',
         wearosImages: [
             '/assets/img/apps/wearos/ctr-round-controls.webp',
             '/assets/img/apps/wearos/ctr-round-cove.webp',
@@ -477,13 +476,15 @@ export const myApps: MyApp[] = [
         ],
         background: '#E8F8EE',
         githubUrl: 'https://github.com/gusdslara/smw-wearos',
-        // v1.0.4 (portfolio/builds/smw), bring your own ROM. SHA-256 relógio 51911949…ed7d, celular 5cddef3b…db6a
         apkUrl: 'https://apps.gustavolara.pro/v1/smw-wearos-wear/latest-wearos.apk',
-        apkSize: '19.9 MB',
-        apkVersion: '1.0.6',
+        apkSize: '20.9 MB',
+        apkVersion: '1.0.7',
         companionApkUrl: 'https://apps.gustavolara.pro/v1/smw-wearos/latest-android.apk',
         companionApkSize: '1.5 MB',
-        companionApkVersion: '1.0.6',
+        companionApkVersion: '1.0.7',
+        extraDownloads: [
+            { label: 'Android', labelKey: 'common.modal.downloadPhoneGame', url: 'https://apps.gustavolara.pro/v1/smw-phone/latest-android.apk', size: '4.7 MB', kind: 'smartphone' }
+        ],
         wearosImages: [
             '/assets/img/apps/wearos/smw-round-controls.webp',
             '/assets/img/apps/wearos/smw-round-1.webp',
@@ -528,13 +529,15 @@ export const myApps: MyApp[] = [
         ],
         background: '#FFF0F0',
         githubUrl: 'https://github.com/gusdslara/gen1recomp-wearos',
-        // v1.0.2 (portfolio/builds/firered), bring your own ROM. SHA-256 relógio 03da558c…863d, celular 12076d8e…54ff
         apkUrl: 'https://apps.gustavolara.pro/v1/gen1recomp-wearos-wear/latest-wearos.apk',
-        apkSize: '35.3 MB',
-        apkVersion: '1.0.4',
+        apkSize: '37.0 MB',
+        apkVersion: '1.0.5',
         companionApkUrl: 'https://apps.gustavolara.pro/v1/gen1recomp-wearos-companion/latest-android.apk',
-        companionApkSize: '1.5 MB',
-        companionApkVersion: '1.0.4',
+        companionApkSize: '1.6 MB',
+        companionApkVersion: '1.0.5',
+        extraDownloads: [
+            { label: 'Android', labelKey: 'common.modal.downloadPhoneGame', url: 'https://apps.gustavolara.pro/v1/firered-phone/latest-android.apk', size: '26.0 MB', kind: 'smartphone' }
+        ],
         wearosImages: [
             '/assets/img/apps/wearos/pkmn-round-controls.webp',
             '/assets/img/apps/wearos/pkmn-round-pokecenter.webp',
@@ -574,14 +577,14 @@ export const myApps: MyApp[] = [
         // v0.2.0 (portfolio/builds/mgs), bring your own ROM: recompila no relógio com TinyCC a partir do disco do usuário.
         // SHA-256 relógio 6a33cd64…7cde, celular d08ac390…7348. Os APKs v0.1.x (traziam a tradução do jogo) não voltam.
         apkUrl: 'https://apps.gustavolara.pro/v1/mgsone-wearos-wear/latest-wearos.apk',
-        apkSize: '14.9 MB',
-        apkVersion: '0.2.2',
+        apkSize: '15.6 MB',
+        apkVersion: '0.2.3',
         companionApkUrl: 'https://apps.gustavolara.pro/v1/mgsone-wearos-companion/latest-android.apk',
         companionApkSize: '1.5 MB',
-        companionApkVersion: '0.2.2',
+        companionApkVersion: '0.2.3',
         // Jogo completo no celular (com.mgsnative.phone), também bring your own ROM.
         extraDownloads: [
-            { label: 'Android', labelKey: 'common.modal.downloadPhoneGame', url: 'https://apps.gustavolara.pro/v1/mgsone-wearos/latest-android.apk', size: '10.3 MB', kind: 'smartphone' }
+            { label: 'Android', labelKey: 'common.modal.downloadPhoneGame', url: 'https://apps.gustavolara.pro/v1/mgsone-wearos/latest-android.apk', size: '15.7 MB', kind: 'smartphone' }
         ],
         wearosImages: [
             '/assets/img/apps/wearos/mgs-round-controls.webp',
@@ -603,13 +606,13 @@ export const myApps: MyApp[] = [
         role: 'Engenheiro de Porting & Recompilação (C / C++ / NDK / Vulkan)',
         year: '2026',
         myRole:
-            '<p>Levei o port de PC <strong>portable-ops-native</strong> para <strong>celulares Android (arm64) e relógios Wear OS (armv7)</strong>, com controles de toque, câmera por giroscópio e, no relógio, envio da ISO por Wi-Fi com QR Code.</p><p><strong>Compilação no aparelho:</strong> fiz o recompilador de PSP do PortableKit gerar <strong>C</strong> e embarquei o <strong>TinyCC</strong> para compilar no próprio celular ou relógio. Assim o app não distribui código nem dados do jogo. Também reduzi a tradução de 9 minutos para 25 segundos no celular.</p>',
+            '<p>Levei o port de PC <strong>portable-ops-native</strong> para <strong>celulares Android e relógios Wear OS, em 32 e 64 bits</strong>, com controles de toque, câmera por giroscópio e, no relógio, envio da ISO por Wi-Fi com QR Code.</p><p><strong>Compilação no aparelho:</strong> fiz o recompilador de PSP do PortableKit gerar <strong>C</strong> e embarquei o <strong>TinyCC</strong> para compilar no próprio celular ou relógio. Assim o app não distribui código nem dados do jogo. Também reduzi a tradução de 9 minutos para 25 segundos no celular.</p>',
         description:
             'Port nativo de Metal Gear Solid: Portable Ops para celulares Android e relógios Wear OS, baseado no projeto <a href="https://github.com/zexk/portable-ops-native" target="_blank" rel="noopener noreferrer" class="text-emerald-600 underline font-medium hover:text-emerald-500">portable-ops-native</a>. O app não traz código nem dados do jogo: na primeira abertura ele traduz o código de PSP da ISO do jogador para C e compila no próprio aparelho com TinyCC.',
         technologies: ['C', 'C++', 'TinyCC', 'Android', 'Wear OS'],
         features: [
             'Traga seu jogo: nenhum pacote contém ISO, arquivos do disco ou código recompilado, e o empacotador recusa qualquer um que contenha',
-            'Um compilador no bolso: o recompilador PortableKit gera C e o TinyCC compila no aparelho; o APK tem cerca de 5 MB em vez de 140 MB',
+            'Um compilador no bolso: o recompilador PortableKit gera C e o TinyCC compila no aparelho; o APK tem cerca de 9 MB em vez de 140 MB',
             'Primeira abertura em cerca de 40 segundos num Galaxy A23; cada fase é preparada em um ou dois segundos, só na primeira vez',
             'Tradução 20 vezes mais rápida no celular: de 9 minutos para 25 segundos',
             'Mesmo jogo da versão de PC: um teste compara as traduções em C e C++, e as telas de título e menu são iguais pixel a pixel',
@@ -618,12 +621,11 @@ export const myApps: MyApp[] = [
         ],
         background: '#FBEDE6',
         githubUrl: 'https://github.com/gusdslara/portable-ops-native-android',
-        // v0.2.2, bring your own game. SHA-256 celular fb0045d6…b367, relógio 260a9377…dcee
         apkUrl: 'https://apps.gustavolara.pro/v1/portable-ops/latest-android.apk',
-        apkSize: '4.9 MB',
-        apkVersion: '0.2.2',
+        apkSize: '9.4 MB',
+        apkVersion: '0.2.3',
         extraDownloads: [
-            { label: 'Wear OS', url: 'https://apps.gustavolara.pro/v1/portable-ops/latest-wearos.apk', size: '4.6 MB', kind: 'watch' }
+            { label: 'Wear OS', url: 'https://apps.gustavolara.pro/v1/portable-ops/latest-wearos.apk', size: '9.7 MB', kind: 'watch' }
         ],
         landscapeShots: true,
         additionalImages: [
@@ -641,13 +643,13 @@ export const myApps: MyApp[] = [
         icon: '/assets/img/apps/wearos/icons/ffta.webp',
         image: '/assets/img/apps/wearos/ffta-wear-07-battle-move.webp',
         caption: 'Port nativo de Final Fantasy Tactics Advance (GBA) com layout circular sem distorção e cursor pela coroa',
-        role: 'Engenheiro de Porting & Sistemas Embarcados (C / SDL3 / Wear OS)',
+        role: 'Engenheiro de Porting & Sistemas Embarcados (Rust / Kotlin / Wear OS)',
         year: '2026',
         myRole:
-            '<p>Construí um shell nativo em <strong>C</strong> com <strong>SDL3</strong> embarcando o núcleo <strong>libmgba</strong> para rodar Final Fantasy Tactics Advance em smartwatches Wear OS, além de Android e desktop.</p><p><strong>Layout Circular sem Distorção:</strong> O quadro 240×160 é desenhado como o maior retângulo 3:2 que cabe no vidro redondo, sem cortes nem esticamentos, e os botões ocupam as calotas livres ao redor, com a borda interna acompanhando a imagem para nunca cobrir um pixel do jogo.</p><p><strong>Controles para Tática no Pulso:</strong> Implementei D-pad por arraste com âncora que segue o polegar e histerese anti-tremor, toque rápido como A, toque com dois dedos como B, modo diagonal para os mapas isométricos, velocidade 3× e cursor pela coroa/aro rotativo. Também criei o auto-resume do estado e a transferência da ROM sem internet: Wi-Fi com QR Code, rede própria do relógio ou app do celular via Bluetooth.</p>',
+            '<p>Levei o <a href="https://github.com/Jorge262007/FFTARecomp" target="_blank" rel="noopener noreferrer">FFTARecomp</a> de Jorge Rios para relógios Wear OS e portei o recompilador, em <strong>Rust</strong>, para <strong>32 bits</strong> (armeabi-v7a), o sistema da maioria dos Galaxy Watch. O jogo é traduzido e compilado no próprio aparelho ou, para aparelho lento, no computador, a partir da ROM do jogador.</p><p><strong>Layout Circular sem Distorção:</strong> O quadro 240×160 é desenhado como o maior retângulo 3:2 que cabe no vidro redondo, sem cortes nem esticamentos, e os botões ocupam as calotas livres ao redor, com a borda interna acompanhando a imagem para nunca cobrir um pixel do jogo.</p><p><strong>Controles para Tática no Pulso:</strong> Implementei D-pad por arraste com âncora que segue o polegar e histerese anti-tremor, toque rápido como A, toque com dois dedos como B, modo diagonal para os mapas isométricos, velocidade 3× e cursor pela coroa/aro rotativo. Também criei o auto-resume do estado e a transferência da ROM sem internet: Wi-Fi com QR Code, rede própria do relógio ou app do celular via Bluetooth.</p>',
         description:
-            'Port nativo de Final Fantasy Tactics Advance para smartwatches Wear OS com núcleo libmgba em um shell SDL3 próprio. Layout circular sem distorção com botões nas áreas livres do vidro, gestos de toque e arraste pensados para o grid tático, cursor pela coroa e transferência da ROM sem internet (Wi-Fi com QR Code ou app do celular via Bluetooth).',
-        technologies: ['C', 'SDL', 'Android', 'Wear OS'],
+            'Final Fantasy Tactics Advance recompilado para código nativo no relógio e no celular, em 32 e 64 bits, sem emulador, a partir do FFTARecomp de Jorge Rios. Layout circular sem distorção com botões nas áreas livres do vidro, gestos de toque e arraste pensados para o grid tático, cursor pela coroa e transferência da ROM sem internet (Wi-Fi com QR Code ou app do celular via Bluetooth).',
+        technologies: ['Rust', 'Kotlin', 'Android', 'Wear OS'],
         features: [
             'Quadro 3:2 inteiro no vidro redondo, sem cortes nem distorção, com 3 presets de zoom',
             'Botões nas calotas livres (L/M/R, B/>>/A, SELECT/START) sem cobrir a imagem do jogo',
@@ -657,13 +659,15 @@ export const myApps: MyApp[] = [
             'Auto-resume do estado; ROM enviada por Wi-Fi com QR Code, rede do próprio relógio ou app do celular via Bluetooth, sem internet'
         ],
         background: '#FBF4E4',
-        // v3.1-wear.4 (portfolio/builds/ffta), bring your own ROM. SHA-256 relógio fca52dae…07b3, celular 2a8ad473…42e2
         apkUrl: 'https://apps.gustavolara.pro/v1/fftarecomp-wearos-wear/latest-wearos.apk',
-        apkSize: '9.6 MB',
-        apkVersion: '3.1-wear.6',
+        apkSize: '11.1 MB',
+        apkVersion: '3.1-wear.7',
         companionApkUrl: 'https://apps.gustavolara.pro/v1/fftarecomp-wearos-companion/latest-android.apk',
         companionApkSize: '1.6 MB',
         companionApkVersion: '3.1-wear.6',
+        extraDownloads: [
+            { label: 'Android', labelKey: 'common.modal.downloadPhoneGame', url: 'https://apps.gustavolara.pro/v1/fftarecomp-phone/latest-android.apk', size: '13.7 MB', kind: 'smartphone' }
+        ],
         wearosImages: [
             '/assets/img/apps/wearos/ffta-wear-05-story.webp',
             '/assets/img/apps/wearos/ffta-wear-07-battle-move.webp',
@@ -685,9 +689,9 @@ export const myApps: MyApp[] = [
         role: 'Engenheiro de Porting & Sistemas Embarcados (C / SDL3 / Wear OS)',
         year: '2026',
         myRole:
-            '<p>Desenvolvi o port de Super Monkey Ball Jr. para smartwatches Wear OS, Android, desktop e web (WebAssembly), com o núcleo <strong>libmgba</strong> em um shell <strong>SDL3</strong> próprio escrito em <strong>C</strong>.</p><p><strong>Giroscópio do Pulso:</strong> O macaco rola pela inclinação do pulso, com calibração automática da pose neutra a cada fase, stick de dedo somado à inclinação para correções finas e conversão analógico → D-pad por PWM (sigma-delta), como um analógico de verdade.</p><p><strong>Lente Redonda & HUD Nativo:</strong> Durante a fase, a cena 3D preenche o disco inteiro com zoom sem distorção no centro e compressão só na borda. Os sprites do HUD são lidos da OAM a cada quadro e redesenhados para a tela redonda: bomba e pavio curvados no topo, placar e bananas próximos à borda e mensagens como GOAL! passando pela mesma lente.</p>',
+            '<p>Desenvolvi o port de Super Monkey Ball Jr. para smartwatches Wear OS, Android, desktop e web (WebAssembly), em um shell <strong>SDL3</strong> próprio escrito em <strong>C</strong>. No relógio e no celular o jogo é <strong>recompilado</strong> para código nativo no próprio aparelho; no desktop e na web ele roda sobre o núcleo libmgba.</p><p><strong>Giroscópio do Pulso:</strong> O macaco rola pela inclinação do pulso, com calibração automática da pose neutra a cada fase, stick de dedo somado à inclinação para correções finas e conversão analógico → D-pad por PWM (sigma-delta), como um analógico de verdade.</p><p><strong>Lente Redonda & HUD Nativo:</strong> Durante a fase, a cena 3D preenche o disco inteiro com zoom sem distorção no centro e compressão só na borda. Os sprites do HUD são lidos da OAM a cada quadro e redesenhados para a tela redonda: bomba e pavio curvados no topo, placar e bananas próximos à borda e mensagens como GOAL! passando pela mesma lente.</p>',
         description:
-            'Port nativo de Super Monkey Ball Jr. para smartwatches Wear OS com núcleo libmgba em um shell SDL3 próprio. Controle pela inclinação do pulso via giroscópio, lente redonda que preenche o disco durante as fases e HUD redesenhado nativamente para o display circular.',
+            'Super Monkey Ball Jr. recompilado para código nativo no relógio e no celular, em 32 e 64 bits, sem emulador, em um shell SDL3 próprio. Controle pela inclinação do pulso via giroscópio, lente redonda que preenche o disco durante as fases e HUD redesenhado nativamente para o display circular.',
         technologies: ['C', 'SDL', 'Android', 'Wear OS'],
         features: [
             'Controle por inclinação do pulso com calibração automática a cada fase',
@@ -698,13 +702,15 @@ export const myApps: MyApp[] = [
             'Coroa ajusta a força da lente; ROM enviada por Wi-Fi com QR Code, rede do relógio ou app do celular via Bluetooth'
         ],
         background: '#EEF8E6',
-        // v1.0.3 (portfolio/builds/smbjr), bring your own ROM. SHA-256 relógio 695a3a51…7def, celular 3070e018…7e94
         apkUrl: 'https://apps.gustavolara.pro/v1/supermonkeyballjr-recomp/latest-wearos.apk',
-        apkSize: '5.5 MB',
-        apkVersion: '1.0.5',
+        apkSize: '7.4 MB',
+        apkVersion: '1.0.6',
         companionApkUrl: 'https://apps.gustavolara.pro/v1/supermonkeyballjr-recomp-companion/latest-android.apk',
-        companionApkSize: '1.6 MB',
-        companionApkVersion: '1.0.5',
+        companionApkSize: '1.7 MB',
+        companionApkVersion: '1.0.6',
+        extraDownloads: [
+            { label: 'Android', labelKey: 'common.modal.downloadPhoneGame', url: 'https://apps.gustavolara.pro/v1/supermonkeyballjr-recomp/latest-android.apk', size: '7.4 MB', kind: 'smartphone' }
+        ],
         wearosImages: [
             '/assets/img/apps/wearos/smbjr-wear-02-title.webp',
             '/assets/img/apps/wearos/smbjr-wear-12-rolling.webp',
