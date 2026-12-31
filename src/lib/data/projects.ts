@@ -289,8 +289,8 @@ export const myApps: MyApp[] = [
         background: '#FFF2EB',
         link: 'https://tropicaliacraft.gustavolara.pro/downloads',
         apkUrl: 'https://apps.gustavolara.pro/v1/tropicalia-launcher/latest-android.apk',
-        apkVersion: '0.1.5',
-        apkSize: '140.6 MB',
+        apkVersion: '0.1.6',
+        apkSize: '142.1 MB',
         githubUrl: 'https://github.com/gusdslara/tropicaliacraft-launcher',
         additionalImages: [
             '/assets/img/apps/tropicalia-launcher-desktop-home.webp',
