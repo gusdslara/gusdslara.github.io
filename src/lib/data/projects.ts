@@ -888,6 +888,41 @@ export const moreProjects: ProjectData[] = [
         ]
     },
     {
+        id: 'gamepadman',
+        name: 'GamepadMan',
+        openSource: true,
+        category: 'software',
+        categories: ['software', 'games'],
+        image: '/assets/img/apps/gamepadman-xbox.webp',
+        modalImage: '/assets/img/apps/gamepadman-editor-playstation.webp',
+        phoneImages: ['/assets/img/apps/gamepadman-bluetooth.webp'],
+        additionalImages: [
+            '/assets/img/apps/gamepadman-xbox.webp',
+            '/assets/img/apps/gamepadman-editor-playstation.webp',
+            '/assets/img/apps/gamepadman-nintendo.webp',
+            '/assets/img/apps/gamepadman-bluetooth.webp'
+        ],
+        color: '#F0F7E1',
+        role: 'Criador Solo',
+        year: '2026',
+        myRole:
+            '<p>Desenvolvi em <strong>Kotlin</strong> um app que cria um controle virtual no Android pelo <strong>uhid</strong>, então os jogos o leem como um controle de verdade. O próprio app se ativa pela Depuração sem fio, sem root e sem PC.</p><p>No modo <strong>Bluetooth LE</strong>, implementei um servidor HID over GATT que apresenta o celular como controle Xbox ou DualSense. O driver oficial da Sony no Linux reconhece o DualSense, com os relatórios assinados. Também fiz o editor de layout sobre o jogo, com ícones por botão, e o arrasto na tela que vira analógico direito.</p>',
+        description: 'Controles na tela que os jogos leem como um controle de verdade. Também transforma o celular num controle Xbox ou DualSense por Bluetooth, sem ADB.',
+        technologies: ['Kotlin', 'Jetpack Compose', 'Android', 'Bluetooth LE'],
+        features: [
+            'Bluetooth sem ativação nem ADB: o celular aparece como Xbox Wireless Controller, DualSense (experimental) ou controle padrão',
+            'Layouts Xbox, PlayStation e Nintendo, editáveis por cima do jogo',
+            'Ícone pronto ou PNG próprio em cada botão, com selo opcional do botão original',
+            'Mira arrastando em qualquer área livre da tela, ou com analógico visível',
+            'Botões de volume como LB, RB ou qualquer outro',
+            'No próprio celular: sem root e sem PC, com ativação única pela Depuração sem fio'
+        ],
+        githubUrl: 'https://github.com/gusdslara/gamepadman-android',
+        apkUrl: 'https://apps.gustavolara.pro/v1/gamepadman/latest-android.apk',
+        apkVersion: '1.4.0',
+        apkSize: '7.5 MB'
+    },
+    {
         id: 'wearphone',
         name: 'Wear Remote Phone',
         openSource: true,
