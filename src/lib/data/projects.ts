@@ -162,7 +162,7 @@ export const myApps: MyApp[] = [
         // v0.2.0 (app Android + desktop, release assinado)
         apkUrl: 'https://apps.gustavolara.pro/v1/meutempero/latest-android.apk',
         apkSize: '14.6 MB',
-        apkVersion: '0.2.1',
+        apkVersion: '0.2.2',
         extraDownloads: [
             { label: 'Windows · Linux', url: 'https://github.com/gusdslara/meutempero-game/releases/tag/v0.2.1', kind: 'monitor' }
         ],
@@ -233,7 +233,7 @@ export const myApps: MyApp[] = [
         // v1.0.0: app Android + desktop com o jogo inteiro embutido (joga offline)
         apkUrl: 'https://apps.gustavolara.pro/v1/deadlybitez/latest-android.apk',
         apkSize: '57.2 MB',
-        apkVersion: '1.0.1',
+        apkVersion: '1.0.2',
         extraDownloads: [
             { label: 'Windows · Linux', url: 'https://github.com/gusdslara/deadlybitez-game/releases/tag/v1.0.1', kind: 'monitor' }
         ],
@@ -289,8 +289,8 @@ export const myApps: MyApp[] = [
         background: '#FFF2EB',
         link: 'https://tropicaliacraft.gustavolara.pro/downloads',
         apkUrl: 'https://apps.gustavolara.pro/v1/tropicalia-launcher/latest-android.apk',
-        apkVersion: '0.1.6',
-        apkSize: '142.1 MB',
+        apkVersion: '0.1.7.1',
+        apkSize: '142.2 MB',
         githubUrl: 'https://github.com/gusdslara/tropicaliacraft-launcher',
         additionalImages: [
             '/assets/img/apps/tropicalia-launcher-desktop-home.webp',
@@ -331,11 +331,11 @@ export const myApps: MyApp[] = [
         githubUrl: 'https://github.com/gusdslara/wearos-ai-tool',
         // v2.1 (portfolio/builds/wearai). SHA-256 relógio b32599ea…9fbe, celular d1a8902e…c474
         apkUrl: 'https://apps.gustavolara.pro/v1/wearos-ai-tool-wear/latest-wearos.apk',
-        apkSize: '3.2 MB',
-        apkVersion: '2.1.2',
+        apkSize: '3.7 MB',
+        apkVersion: '2.2.1',
         companionApkUrl: 'https://apps.gustavolara.pro/v1/wearos-ai-tool/latest-android.apk',
         companionApkSize: '1.8 MB',
-        companionApkVersion: '2.1.2',
+        companionApkVersion: '2.2.1',
         wearosImages: [
             '/assets/img/apps/wearos/wearai-01-home.webp',
             '/assets/img/apps/wearos/wearai-09-live-call-speaking.webp',
@@ -382,10 +382,10 @@ export const myApps: MyApp[] = [
         ],
         background: '#E6F6FD',
         githubUrl: 'https://github.com/gusdslara/kidtube',
-        // APK 2.2.4 universal, o mesmo da release v2.2.4 (link fixo do apps hub). SHA-256 238e4f83…38be
+        // APK 2.2.5 universal, o mesmo da release v2.2.5 (link fixo do apps hub). SHA-256 8ffe58ce…3f5d
         apkUrl: 'https://apps.gustavolara.pro/v1/kidtube/latest-android.apk',
         apkSize: '4.2 MB',
-        apkVersion: '2.2.4',
+        apkVersion: '2.2.5',
         additionalImages: [
             '/assets/img/apps/kidtube-tv-inicio.webp',
             '/assets/img/apps/kidtube-tv-configurar-celular.webp'
@@ -425,10 +425,10 @@ export const myApps: MyApp[] = [
         githubUrl: 'https://github.com/gusdslara/ctr-wearos',
         apkUrl: 'https://apps.gustavolara.pro/v1/ctr-wearos-wear/latest-wearos.apk',
         apkSize: '13.3 MB',
-        apkVersion: '0.1.0-beta.8',
+        apkVersion: '0.1.0-beta.8.1',
         companionApkUrl: 'https://apps.gustavolara.pro/v1/ctr-wearos-companion/latest-android.apk',
         companionApkSize: '1.5 MB',
-        companionApkVersion: '0.1.0-beta.8',
+        companionApkVersion: '0.1.0-beta.8.1',
         wearosImages: [
             '/assets/img/apps/wearos/ctr-round-controls.webp',
             '/assets/img/apps/wearos/ctr-round-cove.webp',
@@ -478,10 +478,10 @@ export const myApps: MyApp[] = [
         githubUrl: 'https://github.com/gusdslara/smw-wearos',
         apkUrl: 'https://apps.gustavolara.pro/v1/smw-wearos-wear/latest-wearos.apk',
         apkSize: '20.9 MB',
-        apkVersion: '1.0.7',
+        apkVersion: '1.0.8',
         companionApkUrl: 'https://apps.gustavolara.pro/v1/smw-wearos/latest-android.apk',
         companionApkSize: '1.5 MB',
-        companionApkVersion: '1.0.7',
+        companionApkVersion: '1.0.8',
         extraDownloads: [
             { label: 'Android', labelKey: 'common.modal.downloadPhoneGame', url: 'https://apps.gustavolara.pro/v1/smw-phone/latest-android.apk', size: '4.7 MB', kind: 'smartphone' }
         ],
@@ -531,10 +531,10 @@ export const myApps: MyApp[] = [
         githubUrl: 'https://github.com/gusdslara/gen1recomp-wearos',
         apkUrl: 'https://apps.gustavolara.pro/v1/gen1recomp-wearos-wear/latest-wearos.apk',
         apkSize: '37.0 MB',
-        apkVersion: '1.0.5',
+        apkVersion: '1.0.6',
         companionApkUrl: 'https://apps.gustavolara.pro/v1/gen1recomp-wearos-companion/latest-android.apk',
         companionApkSize: '1.6 MB',
-        companionApkVersion: '1.0.5',
+        companionApkVersion: '1.0.6',
         extraDownloads: [
             { label: 'Android', labelKey: 'common.modal.downloadPhoneGame', url: 'https://apps.gustavolara.pro/v1/firered-phone/latest-android.apk', size: '26.0 MB', kind: 'smartphone' }
         ],
@@ -577,11 +577,11 @@ export const myApps: MyApp[] = [
         // v0.2.0 (portfolio/builds/mgs), bring your own ROM: recompila no relógio com TinyCC a partir do disco do usuário.
         // SHA-256 relógio 6a33cd64…7cde, celular d08ac390…7348. Os APKs v0.1.x (traziam a tradução do jogo) não voltam.
         apkUrl: 'https://apps.gustavolara.pro/v1/mgsone-wearos-wear/latest-wearos.apk',
-        apkSize: '15.6 MB',
-        apkVersion: '0.2.4',
+        apkSize: '15.7 MB',
+        apkVersion: '0.2.5',
         companionApkUrl: 'https://apps.gustavolara.pro/v1/mgsone-wearos-companion/latest-android.apk',
         companionApkSize: '1.5 MB',
-        companionApkVersion: '0.2.4',
+        companionApkVersion: '0.2.5',
         // Jogo completo no celular (com.mgsnative.phone), também bring your own ROM.
         extraDownloads: [
             { label: 'Android', labelKey: 'common.modal.downloadPhoneGame', url: 'https://apps.gustavolara.pro/v1/mgsone-wearos/latest-android.apk', size: '15.7 MB', kind: 'smartphone' }
@@ -622,8 +622,8 @@ export const myApps: MyApp[] = [
         background: '#FBEDE6',
         githubUrl: 'https://github.com/gusdslara/portable-ops-native-android',
         apkUrl: 'https://apps.gustavolara.pro/v1/portable-ops/latest-android.apk',
-        apkSize: '9.4 MB',
-        apkVersion: '0.2.3',
+        apkSize: '9.5 MB',
+        apkVersion: '0.2.4',
         extraDownloads: [
             { label: 'Wear OS', url: 'https://apps.gustavolara.pro/v1/portable-ops/latest-wearos.apk', size: '9.7 MB', kind: 'watch' }
         ],
@@ -661,10 +661,10 @@ export const myApps: MyApp[] = [
         background: '#FBF4E4',
         apkUrl: 'https://apps.gustavolara.pro/v1/fftarecomp-wearos-wear/latest-wearos.apk',
         apkSize: '11.1 MB',
-        apkVersion: '3.1-wear.8',
+        apkVersion: '3.1-wear.9',
         companionApkUrl: 'https://apps.gustavolara.pro/v1/fftarecomp-wearos-companion/latest-android.apk',
         companionApkSize: '1.6 MB',
-        companionApkVersion: '3.1-wear.8',
+        companionApkVersion: '3.1-wear.9',
         extraDownloads: [
             { label: 'Android', labelKey: 'common.modal.downloadPhoneGame', url: 'https://apps.gustavolara.pro/v1/fftarecomp-phone/latest-android.apk', size: '13.7 MB', kind: 'smartphone' }
         ],
@@ -704,10 +704,10 @@ export const myApps: MyApp[] = [
         background: '#EEF8E6',
         apkUrl: 'https://apps.gustavolara.pro/v1/supermonkeyballjr-recomp/latest-wearos.apk',
         apkSize: '7.4 MB',
-        apkVersion: '1.0.7',
+        apkVersion: '1.0.8',
         companionApkUrl: 'https://apps.gustavolara.pro/v1/supermonkeyballjr-recomp-companion/latest-android.apk',
         companionApkSize: '1.7 MB',
-        companionApkVersion: '1.0.7',
+        companionApkVersion: '1.0.8',
         extraDownloads: [
             { label: 'Android', labelKey: 'common.modal.downloadPhoneGame', url: 'https://apps.gustavolara.pro/v1/supermonkeyballjr-recomp/latest-android.apk', size: '7.4 MB', kind: 'smartphone' }
         ],
@@ -789,7 +789,7 @@ export const moreProjects: ProjectData[] = [
         // v0.1.7 (portfolio/builds/memorycard). SHA-256 APK cad138d3…87de; Windows 0caf27d7…bccf; Linux 8a5d505e…fb04
         apkUrl: 'https://apps.gustavolara.pro/v1/memorycard/latest-android.apk',
         apkSize: '77.2 MB',
-        apkVersion: '0.1.11',
+        apkVersion: '0.1.12',
         extraDownloads: [
             { label: 'Windows · Linux', url: 'https://github.com/gusdslara/memorycardcloud-launcher/releases/tag/v0.1.11', kind: 'monitor' }
         ]
@@ -840,10 +840,10 @@ export const moreProjects: ProjectData[] = [
         description: 'Servidor pessoal de vídeos, músicas e fotos para assistir em casa, junto com outras pessoas ou sem conexão.',
         githubUrl: 'https://github.com/gusdslara/sonam-media-server',
         apkUrl: 'https://apps.gustavolara.pro/v1/sonam-android/latest-android.apk',
-        apkVersion: '0.2.0',
-        apkSize: '19.6 MB',
+        apkVersion: '0.2.1',
+        apkSize: '19.7 MB',
         extraDownloads: [
-            { label: 'Android TV', url: 'https://apps.gustavolara.pro/v1/sonam-tv/latest-androidtv.apk', size: '43 KB' },
+            { label: 'Android TV', url: 'https://apps.gustavolara.pro/v1/sonam-tv/latest-androidtv.apk', size: '50 KB' },
             { label: 'Windows · Linux', url: 'https://github.com/gusdslara/sonam-media-server/releases/tag/v0.2.0', kind: 'monitor' }
         ],
         technologies: ['Rust', 'Svelte', 'TypeScript', 'Tauri', 'SQLite', 'Docker', 'FFmpeg'],
@@ -881,7 +881,7 @@ export const moreProjects: ProjectData[] = [
         ],
         githubUrl: 'https://github.com/gusdslara/cloudpad',
         apkUrl: 'https://apps.gustavolara.pro/v1/cloudpad/latest-android.apk',
-        apkVersion: '0.3.0',
+        apkVersion: '0.3.1',
         apkSize: '8.4 MB',
         extraDownloads: [
             { label: 'Linux', url: 'https://github.com/gusdslara/cloudpad/releases/tag/v0.1.1', kind: 'monitor' }
@@ -925,7 +925,7 @@ export const moreProjects: ProjectData[] = [
         image: '/assets/img/apps/wearos/icons/wear-remote-desktop.svg',
         apkUrl: 'https://apps.gustavolara.pro/v1/wear-remote-desktop/latest-wearos.apk',
         apkSize: '3.2 MB',
-        apkVersion: '1.1.0',
+        apkVersion: '1.1.1',
         wearosImages: [
             '/assets/img/apps/wearos/wrd-01.webp',
             '/assets/img/apps/wearos/wrd-02.webp',
