@@ -920,7 +920,7 @@ export const moreProjects: ProjectData[] = [
         ],
         githubUrl: 'https://github.com/gusdslara/gamepadman-android',
         apkUrl: 'https://apps.gustavolara.pro/v1/gamepadman/latest-android.apk',
-        apkVersion: '1.5.0',
+        apkVersion: '1.6.0',
         apkSize: '7.6 MB'
     },
     {
