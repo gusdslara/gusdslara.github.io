@@ -895,12 +895,13 @@ export const moreProjects: ProjectData[] = [
         categories: ['software', 'games'],
         image: '/assets/img/apps/gamepadman-xbox.webp',
         modalImage: '/assets/img/apps/gamepadman-editor-playstation.webp',
-        phoneImages: ['/assets/img/apps/gamepadman-bluetooth.webp'],
+        phoneImages: ['/assets/img/apps/gamepadman-home.webp', '/assets/img/apps/gamepadman-bluetooth-2.webp'],
         additionalImages: [
             '/assets/img/apps/gamepadman-xbox.webp',
             '/assets/img/apps/gamepadman-editor-playstation.webp',
             '/assets/img/apps/gamepadman-nintendo.webp',
-            '/assets/img/apps/gamepadman-bluetooth.webp'
+            '/assets/img/apps/gamepadman-home.webp',
+            '/assets/img/apps/gamepadman-bluetooth-2.webp'
         ],
         color: '#F0F7E1',
         role: 'Criador Solo',
@@ -919,8 +920,8 @@ export const moreProjects: ProjectData[] = [
         ],
         githubUrl: 'https://github.com/gusdslara/gamepadman-android',
         apkUrl: 'https://apps.gustavolara.pro/v1/gamepadman/latest-android.apk',
-        apkVersion: '1.4.0',
-        apkSize: '7.5 MB'
+        apkVersion: '1.5.0',
+        apkSize: '7.6 MB'
     },
     {
         id: 'wearphone',
