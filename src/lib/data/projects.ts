@@ -235,7 +235,7 @@ export const myApps: MyApp[] = [
         apkSize: '57.3 MB',
         apkVersion: '1.1.0',
         extraDownloads: [
-            { label: 'Windows · Linux', url: 'https://github.com/gusdslara/deadlybitez-game/releases/tag/v1.0.1', kind: 'monitor' }
+            { label: 'Windows · Linux', url: 'https://github.com/gusdslara/deadlybitez-game/releases/tag/v1.1.0', kind: 'monitor' }
         ],
         landscapeShots: true,
         additionalImages: [
