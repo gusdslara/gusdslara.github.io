@@ -164,7 +164,9 @@ export const myApps: MyApp[] = [
         apkSize: '14.6 MB',
         apkVersion: '0.2.2',
         extraDownloads: [
-            { label: 'Windows · Linux', url: 'https://github.com/gusdslara/meutempero-game/releases/tag/v0.2.1', kind: 'monitor' }
+            // o repositório é privado: links diretos, com a versão no caminho (trocar a cada versão)
+            { label: 'Windows', url: 'https://apps.gustavolara.pro/v1/meutempero/files/0.2.1/MeuTempero_0.2.1_x64-setup.exe', size: '5 MB', kind: 'monitor' },
+            { label: 'Linux', url: 'https://apps.gustavolara.pro/v1/meutempero/files/0.2.1/MeuTempero_0.2.1_amd64.AppImage', size: '85 MB', kind: 'monitor' }
         ],
         landscapeShots: true,
         additionalImages: [
