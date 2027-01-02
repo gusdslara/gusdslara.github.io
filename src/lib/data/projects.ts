@@ -287,10 +287,10 @@ export const myApps: MyApp[] = [
             'Sincronização automática e conexão com servidores TropicaliaCraft'
         ],
         background: '#FFF2EB',
-        link: 'https://tropicaliacraft.gustavolara.pro/downloads',
+        link: 'https://tropicalia.gustavolara.pro/launcher',
         apkUrl: 'https://apps.gustavolara.pro/v1/tropicalia-launcher/latest-android.apk',
-        apkVersion: '0.1.7.1',
-        apkSize: '142.2 MB',
+        apkVersion: '0.1.8',
+        apkSize: '142.1 MB',
         githubUrl: 'https://github.com/gusdslara/tropicaliacraft-launcher',
         additionalImages: [
             '/assets/img/apps/tropicalia-launcher-desktop-home.webp',
