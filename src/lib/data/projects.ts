@@ -232,8 +232,8 @@ export const myApps: MyApp[] = [
         link: 'https://bitez.gustavolara.pro/',
         // v1.0.0: app Android + desktop com o jogo inteiro embutido (joga offline)
         apkUrl: 'https://apps.gustavolara.pro/v1/deadlybitez/latest-android.apk',
-        apkSize: '57.2 MB',
-        apkVersion: '1.0.2',
+        apkSize: '57.3 MB',
+        apkVersion: '1.1.0',
         extraDownloads: [
             { label: 'Windows · Linux', url: 'https://github.com/gusdslara/deadlybitez-game/releases/tag/v1.0.1', kind: 'monitor' }
         ],
