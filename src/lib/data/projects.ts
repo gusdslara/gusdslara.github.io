@@ -235,7 +235,9 @@ export const myApps: MyApp[] = [
         apkSize: '57.3 MB',
         apkVersion: '1.1.0',
         extraDownloads: [
-            { label: 'Windows · Linux', url: 'https://github.com/gusdslara/deadlybitez-game/releases/tag/v1.1.0', kind: 'monitor' }
+            // o repositório é privado: links diretos, com a versão no caminho (trocar a cada versão)
+            { label: 'Windows', url: 'https://apps.gustavolara.pro/v1/deadlybitez/files/1.1.0/DeadlyBiteZ_1.1.0_x64-setup.exe', size: '28 MB', kind: 'monitor' },
+            { label: 'Linux', url: 'https://apps.gustavolara.pro/v1/deadlybitez/files/1.1.0/DeadlyBiteZ_1.1.0_amd64.AppImage', size: '107 MB', kind: 'monitor' }
         ],
         landscapeShots: true,
         additionalImages: [
