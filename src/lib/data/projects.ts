@@ -235,11 +235,11 @@ export const myApps: MyApp[] = [
         // v1.0.0: app Android + desktop com o jogo inteiro embutido (joga offline)
         apkUrl: 'https://apps.gustavolara.pro/v1/deadlybitez/latest-android.apk',
         apkSize: '57.3 MB',
-        apkVersion: '1.1.0',
+        apkVersion: '1.1.1',
         extraDownloads: [
             // o repositório é privado: links diretos, com a versão no caminho (trocar a cada versão)
-            { label: 'Windows', url: 'https://apps.gustavolara.pro/v1/deadlybitez/files/1.1.0/DeadlyBiteZ_1.1.0_x64-setup.exe', size: '28 MB', kind: 'monitor' },
-            { label: 'Linux', url: 'https://apps.gustavolara.pro/v1/deadlybitez/files/1.1.0/DeadlyBiteZ_1.1.0_amd64.AppImage', size: '107 MB', kind: 'monitor' }
+            { label: 'Windows', url: 'https://apps.gustavolara.pro/v1/deadlybitez/files/1.1.1/DeadlyBiteZ_1.1.1_x64-setup.exe', size: '28 MB', kind: 'monitor' },
+            { label: 'Linux', url: 'https://apps.gustavolara.pro/v1/deadlybitez/files/1.1.1/DeadlyBiteZ_1.1.1_amd64.AppImage', size: '117 MB', kind: 'monitor' }
         ],
         landscapeShots: true,
         additionalImages: [
