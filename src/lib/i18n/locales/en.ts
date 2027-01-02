@@ -485,7 +485,10 @@ export const en = {
                 "Terminal, files and git on the PC without SSH and without opening ports at home",
                 "Wear OS app with board, conversations, zoomable screenshots, voice commands, tile and complication",
                 "Accounts with roles, a panel for each machine, and the same conversation continued in the console or the terminal",
-                "Speak instead of typing messages, answers, cards and commands, transcribed on your own PC with no API key and no audio sent elsewhere"
+                "Speak instead of typing messages, answers, cards and commands, transcribed on your own PC with no API key and no audio sent elsewhere",
+                "A big request splits into parallel workstreams across machines, showing who waits for whom, and an AI that merges and tests at the end",
+                "GitHub Projects and issues connected to the Kanban: nothing starts until you release it",
+                "Installs on Linux, Windows, macOS and Android with the panel and database included, and teaches each screen with sample data"
             ]
         },
         'manilha': {

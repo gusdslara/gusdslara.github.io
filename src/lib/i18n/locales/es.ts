@@ -485,7 +485,10 @@ export const es = {
                 "Terminal, archivos y git del PC sin SSH y sin abrir puertos en casa",
                 "App de Wear OS con tablero, conversaciones, capturas con zoom, comandos de voz, tarjeta y complicación",
                 "Cuentas con roles, panel de cada máquina y la misma conversación continuada en la consola o en la terminal",
-                "Voz en lugar del teclado en mensajes, respuestas, tarjetas y comandos, transcrita en tu propio PC, sin clave y sin enviar el audio fuera"
+                "Voz en lugar del teclado en mensajes, respuestas, tarjetas y comandos, transcrita en tu propio PC, sin clave y sin enviar el audio fuera",
+                "Un pedido grande se divide en frentes en paralelo, en más de una máquina, mostrando quién espera a quién, y una IA une y prueba todo al final",
+                "GitHub Projects e issues conectados al Kanban: nada empieza sin que lo liberes",
+                "Se instala en Linux, Windows, macOS y Android con el panel y la base de datos incluidos, y enseña cada pantalla con datos de ejemplo"
             ]
         },
         'manilha': {

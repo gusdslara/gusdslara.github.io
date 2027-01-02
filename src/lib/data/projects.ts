@@ -1012,7 +1012,10 @@ export const moreProjects: ProjectData[] = [
             "Terminal, arquivos e git do PC sem SSH e sem abrir portas em casa",
             "App de Wear OS com quadro, conversas, prints com ampliação, comando por voz, bloco e complicação",
             "Contas com papéis, painel de cada máquina e a mesma conversa continuada no console ou no terminal",
-            "Voz no lugar do teclado em mensagens, respostas, cards e comandos, transcrita no próprio PC, sem chave e sem enviar o áudio para fora"
+            "Voz no lugar do teclado em mensagens, respostas, cards e comandos, transcrita no próprio PC, sem chave e sem enviar o áudio para fora",
+            "Um pedido grande vira várias frentes em paralelo, em mais de uma máquina, com quem espera quem à vista e uma IA que junta e testa no fim",
+            "GitHub Projects e issues ligados ao Kanban: nada começa sem você liberar",
+            "Instala em Linux, Windows, macOS e Android com o painel e o banco juntos, e ensina cada tela com dados de exemplo"
         ],
         githubUrl: 'https://github.com/gusdslara/project-otg',
         link: 'https://apps.gustavolara.pro/#project-otg'
